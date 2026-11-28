@@ -7885,7 +7885,7 @@
       "kind": "game",
       "folder": "Games/Mochi Pal",
       "description": "A cute virtual pet: hatch an egg and raise a squishy mochi blob. Feed it, play, bathe it, tuck it in and rub it for hearts; win coins in mini-games for treats and hats, and see which of six grown-ups it becomes. Saves itself, and you can share your pet with a code or file.",
-      "updated": "2026-11-27",
+      "updated": "2026-11-28",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -7895,12 +7895,52 @@
       ],
       "versions": [
         {
+          "version": "v0.1.11",
+          "href": "Games/Mochi Pal/Versions/v0.1.11/Mochi Pal.html"
+        },
+        {
+          "version": "v0.1.10",
+          "href": "Games/Mochi Pal/Versions/v0.1.10/Mochi Pal.html"
+        },
+        {
+          "version": "v0.1.9",
+          "href": "Games/Mochi Pal/Versions/v0.1.9/Mochi Pal.html"
+        },
+        {
+          "version": "v0.1.8",
+          "href": "Games/Mochi Pal/Versions/v0.1.8/Mochi Pal.html"
+        },
+        {
+          "version": "v0.1.7",
+          "href": "Games/Mochi Pal/Versions/v0.1.7/Mochi Pal.html"
+        },
+        {
+          "version": "v0.1.6",
+          "href": "Games/Mochi Pal/Versions/v0.1.6/Mochi Pal.html"
+        },
+        {
+          "version": "v0.1.5",
+          "href": "Games/Mochi Pal/Versions/v0.1.5/Mochi Pal.html"
+        },
+        {
+          "version": "v0.1.4",
+          "href": "Games/Mochi Pal/Versions/v0.1.4/Mochi Pal.html"
+        },
+        {
+          "version": "v0.1.3",
+          "href": "Games/Mochi Pal/Versions/v0.1.3/Mochi Pal.html"
+        },
+        {
+          "version": "v0.1.2",
+          "href": "Games/Mochi Pal/Versions/v0.1.2/Mochi Pal.html"
+        },
+        {
           "version": "v0.1.1",
-          "href": "Games/Mochi Pal/Versions/v0.1.1/Mochi Pal.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Mochi%20Pal/Versions/v0.1.1/Mochi%20Pal.html"
         },
         {
           "version": "v0.1.0",
-          "href": "Games/Mochi Pal/Versions/v0.1.0/Mochi Pal.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Mochi%20Pal/Versions/v0.1.0/Mochi%20Pal.html"
         }
       ]
     },
