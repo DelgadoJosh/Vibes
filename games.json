@@ -8088,6 +8088,86 @@
           "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.0/Rummage.html"
         }
       ]
+    },
+    {
+      "title": "Cold Start",
+      "kind": "game",
+      "folder": "Games/Cold Start",
+      "description": "Cold Start, made in Godot.",
+      "updated": "2026-11-30",
+      "model": "",
+      "context": "",
+      "images": [],
+      "versions": [
+        {
+          "version": "v0.1.16",
+          "href": "Games/Cold Start/Versions/v0.1.16/Cold Start.html"
+        },
+        {
+          "version": "v0.1.15",
+          "href": "Games/Cold Start/Versions/v0.1.15/Cold Start.html"
+        },
+        {
+          "version": "v0.1.14",
+          "href": "Games/Cold Start/Versions/v0.1.14/Cold Start.html"
+        },
+        {
+          "version": "v0.1.13",
+          "href": "Games/Cold Start/Versions/v0.1.13/Cold Start.html"
+        },
+        {
+          "version": "v0.1.12",
+          "href": "Games/Cold Start/Versions/v0.1.12/Cold Start.html"
+        },
+        {
+          "version": "v0.1.11",
+          "href": "Games/Cold Start/Versions/v0.1.11/Cold Start.html"
+        },
+        {
+          "version": "v0.1.10",
+          "href": "Games/Cold Start/Versions/v0.1.10/Cold Start.html"
+        },
+        {
+          "version": "v0.1.9",
+          "href": "Games/Cold Start/Versions/v0.1.9/Cold Start.html"
+        },
+        {
+          "version": "v0.1.8",
+          "href": "Games/Cold Start/Versions/v0.1.8/Cold Start.html"
+        },
+        {
+          "version": "v0.1.7",
+          "href": "Games/Cold Start/Versions/v0.1.7/Cold Start.html"
+        },
+        {
+          "version": "v0.1.6",
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.6/Cold%20Start.html"
+        },
+        {
+          "version": "v0.1.5",
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.5/Cold%20Start.html"
+        },
+        {
+          "version": "v0.1.4",
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.4/Cold%20Start.html"
+        },
+        {
+          "version": "v0.1.3",
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.3/Cold%20Start.html"
+        },
+        {
+          "version": "v0.1.2",
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.2/Cold%20Start.html"
+        },
+        {
+          "version": "v0.1.1",
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.1/Cold%20Start.html"
+        },
+        {
+          "version": "v0.1.0",
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.0/Cold%20Start.html"
+        }
+      ]
     }
   ]
 }
