@@ -8094,11 +8094,27 @@
       "kind": "game",
       "folder": "Games/Cold Start",
       "description": "A first-person mech sim with a big cockpit: start the reactor switch by switch, shift gears, change magazines by hand, keep the reactor cool and eject in time. A seven-mission campaign against a mercenary mech outfit, three mech classes to buy, and an opt-in Ironman mode.",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "model": "Opus 5.5",
       "context": "",
-      "images": ["Images/Cold Start Title Screenshot 2026-11-30 172500.png", "Images/Cold Start In Game 1 Screenshot 2026-11-30 172510.png", "Images/Cold Start In Game 2 Screenshot 2026-11-30 172520.png"],
+      "images": [
+        "Images/Cold Start Title Screenshot 2026-11-30 172500.png",
+        "Images/Cold Start In Game 1 Screenshot 2026-11-30 172510.png",
+        "Images/Cold Start In Game 2 Screenshot 2026-11-30 172520.png"
+      ],
       "versions": [
+        {
+          "version": "v0.1.20",
+          "href": "Games/Cold Start/Versions/v0.1.20/Cold Start.html"
+        },
+        {
+          "version": "v0.1.19",
+          "href": "Games/Cold Start/Versions/v0.1.19/Cold Start.html"
+        },
+        {
+          "version": "v0.1.18",
+          "href": "Games/Cold Start/Versions/v0.1.18/Cold Start.html"
+        },
         {
           "version": "v0.1.17",
           "href": "Games/Cold Start/Versions/v0.1.17/Cold Start.html"
@@ -8129,15 +8145,15 @@
         },
         {
           "version": "v0.1.10",
-          "href": "Games/Cold Start/Versions/v0.1.10/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.10/Cold%20Start.html"
         },
         {
           "version": "v0.1.9",
-          "href": "Games/Cold Start/Versions/v0.1.9/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.9/Cold%20Start.html"
         },
         {
           "version": "v0.1.8",
-          "href": "Games/Cold Start/Versions/v0.1.8/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.8/Cold%20Start.html"
         },
         {
           "version": "v0.1.7",
