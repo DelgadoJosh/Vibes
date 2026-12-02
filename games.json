@@ -8104,6 +8104,14 @@
       ],
       "versions": [
         {
+          "version": "v0.1.22",
+          "href": "Games/Cold Start/Versions/v0.1.22/Cold Start.html"
+        },
+        {
+          "version": "v0.1.21",
+          "href": "Games/Cold Start/Versions/v0.1.21/Cold Start.html"
+        },
+        {
           "version": "v0.1.20",
           "href": "Games/Cold Start/Versions/v0.1.20/Cold Start.html"
         },
@@ -8137,11 +8145,11 @@
         },
         {
           "version": "v0.1.12",
-          "href": "Games/Cold Start/Versions/v0.1.12/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.12/Cold%20Start.html"
         },
         {
           "version": "v0.1.11",
-          "href": "Games/Cold Start/Versions/v0.1.11/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.11/Cold%20Start.html"
         },
         {
           "version": "v0.1.10",
