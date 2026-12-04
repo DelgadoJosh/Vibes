@@ -5309,7 +5309,7 @@
       "kind": "game",
       "folder": "Games/Valet Shuffle",
       "description": "A sliding-block parking puzzle: slide the cars, buses and tow trucks along their lanes to clear a path and drive your car out of the lot in as few moves as you can. Solver-checked lots, a daily lot, rush mode and a lot editor.",
-      "updated": "2026-11-17",
+      "updated": "2026-12-03",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -5317,6 +5317,10 @@
         "Images/Valet Shuffle In Game 1 Screenshot 2026-11-09 225325.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.34",
+          "href": "Games/Valet Shuffle/Versions/v0.1.34/Valet Shuffle.html"
+        },
         {
           "version": "v0.1.33",
           "href": "Games/Valet Shuffle/Versions/v0.1.33/Valet Shuffle.html"
@@ -5355,7 +5359,7 @@
         },
         {
           "version": "v0.1.24",
-          "href": "Games/Valet Shuffle/Versions/v0.1.24/Valet Shuffle.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Valet%20Shuffle/Versions/v0.1.24/Valet%20Shuffle.html"
         },
         {
           "version": "v0.1.23",
