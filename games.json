@@ -8094,7 +8094,7 @@
       "kind": "game",
       "folder": "Games/Cold Start",
       "description": "A first-person mech sim with a big cockpit: start the reactor switch by switch, shift gears, change magazines by hand, keep the reactor cool and eject in time. A seven-mission campaign against a mercenary mech outfit, three mech classes to buy, and an opt-in Ironman mode.",
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -8103,6 +8103,10 @@
         "Images/Cold Start In Game 2 Screenshot 2026-11-30 172520.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.23",
+          "href": "Games/Cold Start/Versions/v0.1.23/Cold Start.html"
+        },
         {
           "version": "v0.1.22",
           "href": "Games/Cold Start/Versions/v0.1.22/Cold Start.html"
@@ -8141,7 +8145,7 @@
         },
         {
           "version": "v0.1.13",
-          "href": "Games/Cold Start/Versions/v0.1.13/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.13/Cold%20Start.html"
         },
         {
           "version": "v0.1.12",
