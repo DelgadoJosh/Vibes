@@ -7976,6 +7976,10 @@
       ],
       "versions": [
         {
+          "version": "v0.1.37",
+          "href": "Games/Rummage/Versions/v0.1.37/Rummage.html"
+        },
+        {
           "version": "v0.1.36",
           "href": "Games/Rummage/Versions/v0.1.36/Rummage.html"
         },
@@ -8013,7 +8017,7 @@
         },
         {
           "version": "v0.1.27",
-          "href": "Games/Rummage/Versions/v0.1.27/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.27/Rummage.html"
         },
         {
           "version": "v0.1.26",
