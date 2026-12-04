@@ -5986,7 +5986,7 @@
       "kind": "game",
       "folder": "Games/Purrfect Snip",
       "description": "Swipe to snip the ropes so a ball of yarn swings and drops into the paws of Mochi, a sleepy kitten. Grab the three fish treats on the way for stars.",
-      "updated": "2026-11-13",
+      "updated": "2026-12-04",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -5994,6 +5994,14 @@
         "Images/Purrfect Snip In Game Screenshot 2026-11-10 225925.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.62",
+          "href": "Games/Purrfect Snip/Versions/v0.1.62/Purrfect Snip.html"
+        },
+        {
+          "version": "v0.1.61",
+          "href": "Games/Purrfect Snip/Versions/v0.1.61/Purrfect Snip.html"
+        },
         {
           "version": "v0.1.60",
           "href": "Games/Purrfect Snip/Versions/v0.1.60/Purrfect Snip.html"
@@ -6028,11 +6036,11 @@
         },
         {
           "version": "v0.1.52",
-          "href": "Games/Purrfect Snip/Versions/v0.1.52/Purrfect Snip.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Purrfect%20Snip/Versions/v0.1.52/Purrfect%20Snip.html"
         },
         {
           "version": "v0.1.51",
-          "href": "Games/Purrfect Snip/Versions/v0.1.51/Purrfect Snip.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Purrfect%20Snip/Versions/v0.1.51/Purrfect%20Snip.html"
         },
         {
           "version": "v0.1.50",
