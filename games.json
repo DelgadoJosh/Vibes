@@ -6217,7 +6217,7 @@
       "kind": "game",
       "folder": "Games/Kawaii Annihilation",
       "description": "A real-time strategy game in the spirit of Beyond All Reason, played for laughs: a magical-girl Commander builds a flowing Sparkle and Moe economy and floods the field with chibi bots, cat tanks and idol flyers that pop into confetti and hearts. Skirmish AI, fog of war, two maps.",
-      "updated": "2026-11-25",
+      "updated": "2026-12-04",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -6225,6 +6225,18 @@
         "Images/Kawaii Annihilation In Game Screenshot 2026-11-10 225054.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.101",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.101/Kawaii Annihilation.html"
+        },
+        {
+          "version": "v0.1.100",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.100/Kawaii Annihilation.html"
+        },
+        {
+          "version": "v0.1.99",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.99/Kawaii Annihilation.html"
+        },
         {
           "version": "v0.1.98",
           "href": "Games/Kawaii Annihilation/Versions/v0.1.98/Kawaii Annihilation.html"
@@ -6255,15 +6267,15 @@
         },
         {
           "version": "v0.1.91",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.91/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.91/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.90",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.90/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.90/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.89",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.89/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.89/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.88",
