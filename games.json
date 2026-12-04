@@ -3832,7 +3832,7 @@
       "kind": "game",
       "folder": "Games/Infection Cleaner",
       "description": "Infection Cleaner, made in Godot.",
-      "updated": "2026-11-17",
+      "updated": "2026-12-04",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -3840,6 +3840,14 @@
         "Images/Infection Cleaner In Game Screenshot 2026-11-06 082003.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.179",
+          "href": "Games/Infection Cleaner/Versions/v0.1.179/Infection Cleaner.html"
+        },
+        {
+          "version": "v0.1.178",
+          "href": "Games/Infection Cleaner/Versions/v0.1.178/Infection Cleaner.html"
+        },
         {
           "version": "v0.1.177",
           "href": "Games/Infection Cleaner/Versions/v0.1.177/Infection Cleaner.html"
@@ -3874,11 +3882,11 @@
         },
         {
           "version": "v0.1.169",
-          "href": "Games/Infection Cleaner/Versions/v0.1.169/Infection Cleaner.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Infection%20Cleaner/Versions/v0.1.169/Infection%20Cleaner.html"
         },
         {
           "version": "v0.1.168",
-          "href": "Games/Infection Cleaner/Versions/v0.1.168/Infection Cleaner.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Infection%20Cleaner/Versions/v0.1.168/Infection%20Cleaner.html"
         },
         {
           "version": "v0.1.167",
