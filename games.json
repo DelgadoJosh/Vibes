@@ -1709,7 +1709,7 @@
       "kind": "game",
       "folder": "Games/Bloomworks",
       "description": "Bring a dead valley back to life, one belt at a time",
-      "updated": "2026-11-25",
+      "updated": "2026-12-04",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -1717,6 +1717,22 @@
         "Images/Bloomworks In Game Screenshot 2026-10-10 014450.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.353",
+          "href": "Games/Bloomworks/Versions/v0.1.353/Bloomworks.html"
+        },
+        {
+          "version": "v0.1.352",
+          "href": "Games/Bloomworks/Versions/v0.1.352/Bloomworks.html"
+        },
+        {
+          "version": "v0.1.351",
+          "href": "Games/Bloomworks/Versions/v0.1.351/Bloomworks.html"
+        },
+        {
+          "version": "v0.1.350",
+          "href": "Games/Bloomworks/Versions/v0.1.350/Bloomworks.html"
+        },
         {
           "version": "v0.1.349",
           "href": "Games/Bloomworks/Versions/v0.1.349/Bloomworks.html"
@@ -1743,19 +1759,19 @@
         },
         {
           "version": "v0.1.343",
-          "href": "Games/Bloomworks/Versions/v0.1.343/Bloomworks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.343/Bloomworks.html"
         },
         {
           "version": "v0.1.342",
-          "href": "Games/Bloomworks/Versions/v0.1.342/Bloomworks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.342/Bloomworks.html"
         },
         {
           "version": "v0.1.341",
-          "href": "Games/Bloomworks/Versions/v0.1.341/Bloomworks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.341/Bloomworks.html"
         },
         {
           "version": "v0.1.340",
-          "href": "Games/Bloomworks/Versions/v0.1.340/Bloomworks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.340/Bloomworks.html"
         },
         {
           "version": "v0.1.339",

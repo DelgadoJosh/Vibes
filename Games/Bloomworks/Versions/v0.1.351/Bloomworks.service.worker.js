@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1794045614|1769394';
+const CACHE_VERSION = '1796376327|2135768';
 /** @type {string} */
 const CACHE_PREFIX = 'Bloomworks-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
