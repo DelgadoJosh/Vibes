@@ -8069,7 +8069,7 @@
       "kind": "game",
       "folder": "Games/Mochi Pal",
       "description": "A cute virtual pet: hatch an egg and raise a squishy mochi blob. Feed it, play, bathe it, tuck it in and rub it for hearts; win coins in mini-games for treats and hats, and see which of six grown-ups it becomes. Saves itself, and you can share your pet with a code or file.",
-      "updated": "2026-11-28",
+      "updated": "2026-12-05",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -8078,6 +8078,10 @@
         "Images/Mochi Pal In Game 2 Screenshot 2026-11-27 230151.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.12",
+          "href": "Games/Mochi Pal/Versions/v0.1.12/Mochi Pal.html"
+        },
         {
           "version": "v0.1.11",
           "href": "Games/Mochi Pal/Versions/v0.1.11/Mochi Pal.html"
@@ -8116,7 +8120,7 @@
         },
         {
           "version": "v0.1.2",
-          "href": "Games/Mochi Pal/Versions/v0.1.2/Mochi Pal.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Mochi%20Pal/Versions/v0.1.2/Mochi%20Pal.html"
         },
         {
           "version": "v0.1.1",
