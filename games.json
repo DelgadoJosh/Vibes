@@ -1729,7 +1729,7 @@
       "kind": "game",
       "folder": "Games/Bloomworks",
       "description": "Bring a dead valley back to life, one belt at a time",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -1737,6 +1737,10 @@
         "Images/Bloomworks In Game Screenshot 2026-10-10 014450.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.354",
+          "href": "Games/Bloomworks/Versions/v0.1.354/Bloomworks.html"
+        },
         {
           "version": "v0.1.353",
           "href": "Games/Bloomworks/Versions/v0.1.353/Bloomworks.html"
@@ -1775,7 +1779,7 @@
         },
         {
           "version": "v0.1.344",
-          "href": "Games/Bloomworks/Versions/v0.1.344/Bloomworks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.344/Bloomworks.html"
         },
         {
           "version": "v0.1.343",
