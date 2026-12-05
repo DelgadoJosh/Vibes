@@ -1476,7 +1476,7 @@
       "kind": "game",
       "folder": "Games/Potion Maker",
       "description": "A duck alchemist (with a cute hat) brews potions to sell.",
-      "updated": "2026-11-01",
+      "updated": "2026-12-05",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -1484,6 +1484,10 @@
         "Images/Potion Maker In Game Screenshot 2026-10-08 184436.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.22",
+          "href": "Games/Potion Maker/Versions/v0.1.22/Potion Maker.html"
+        },
         {
           "version": "v0.1.21",
           "href": "Games/Potion Maker/Versions/v0.1.21/Potion Maker.html"
@@ -1522,7 +1526,7 @@
         },
         {
           "version": "v0.1.12",
-          "href": "Games/Potion Maker/Versions/v0.1.12/Potion Maker.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Potion%20Maker/Versions/v0.1.12/Potion%20Maker.html"
         },
         {
           "version": "v0.1.11",
