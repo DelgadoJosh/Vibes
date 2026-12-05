@@ -1493,6 +1493,18 @@
       ],
       "versions": [
         {
+          "version": "v0.1.25",
+          "href": "Games/Potion Maker/Versions/v0.1.25/Potion Maker.html"
+        },
+        {
+          "version": "v0.1.24",
+          "href": "Games/Potion Maker/Versions/v0.1.24/Potion Maker.html"
+        },
+        {
+          "version": "v0.1.23",
+          "href": "Games/Potion Maker/Versions/v0.1.23/Potion Maker.html"
+        },
+        {
           "version": "v0.1.22",
           "href": "Games/Potion Maker/Versions/v0.1.22/Potion Maker.html"
         },
@@ -1522,15 +1534,15 @@
         },
         {
           "version": "v0.1.15",
-          "href": "Games/Potion Maker/Versions/v0.1.15/Potion Maker.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Potion%20Maker/Versions/v0.1.15/Potion%20Maker.html"
         },
         {
           "version": "v0.1.14",
-          "href": "Games/Potion Maker/Versions/v0.1.14/Potion Maker.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Potion%20Maker/Versions/v0.1.14/Potion%20Maker.html"
         },
         {
           "version": "v0.1.13",
-          "href": "Games/Potion Maker/Versions/v0.1.13/Potion Maker.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Potion%20Maker/Versions/v0.1.13/Potion%20Maker.html"
         },
         {
           "version": "v0.1.12",
