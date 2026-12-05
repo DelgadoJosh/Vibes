@@ -4987,7 +4987,7 @@
       "kind": "game",
       "folder": "Games/Gridlock Getaway",
       "description": "Gridlock Getaway, made in Godot.",
-      "updated": "2026-11-14",
+      "updated": "2026-12-05",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -4995,6 +4995,10 @@
         "Images/Gridlock Getaway In Game 1 Screenshot 2026-11-09 225228.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.19",
+          "href": "Games/Gridlock Getaway/Versions/v0.1.19/Gridlock Getaway.html"
+        },
         {
           "version": "v0.1.18",
           "href": "Games/Gridlock Getaway/Versions/v0.1.18/Gridlock Getaway.html"
@@ -5033,7 +5037,7 @@
         },
         {
           "version": "v0.1.9",
-          "href": "Games/Gridlock Getaway/Versions/v0.1.9/Gridlock Getaway.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gridlock%20Getaway/Versions/v0.1.9/Gridlock%20Getaway.html"
         },
         {
           "version": "v0.1.8",
