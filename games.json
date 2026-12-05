@@ -4651,7 +4651,7 @@
       "kind": "game",
       "folder": "Games/Kenshilike",
       "description": "Kenshilike, made in Godot.",
-      "updated": "2026-10-23",
+      "updated": "2026-12-05",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -4659,6 +4659,18 @@
         "Images/Kenshilike In Game Screenshot 2026-11-06 082039.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.29",
+          "href": "Games/Kenshilike/Versions/v0.1.29/Kenshilike.html"
+        },
+        {
+          "version": "v0.1.28",
+          "href": "Games/Kenshilike/Versions/v0.1.28/Kenshilike.html"
+        },
+        {
+          "version": "v0.1.27",
+          "href": "Games/Kenshilike/Versions/v0.1.27/Kenshilike.html"
+        },
         {
           "version": "v0.1.26",
           "href": "Games/Kenshilike/Versions/v0.1.26/Kenshilike.html"
@@ -4689,15 +4701,15 @@
         },
         {
           "version": "v0.1.19",
-          "href": "Games/Kenshilike/Versions/v0.1.19/Kenshilike.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kenshilike/Versions/v0.1.19/Kenshilike.html"
         },
         {
           "version": "v0.1.18",
-          "href": "Games/Kenshilike/Versions/v0.1.18/Kenshilike.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kenshilike/Versions/v0.1.18/Kenshilike.html"
         },
         {
           "version": "v0.1.17",
-          "href": "Games/Kenshilike/Versions/v0.1.17/Kenshilike.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kenshilike/Versions/v0.1.17/Kenshilike.html"
         },
         {
           "version": "v0.1.16",
