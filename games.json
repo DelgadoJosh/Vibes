@@ -7442,6 +7442,14 @@
       ],
       "versions": [
         {
+          "version": "v0.1.33",
+          "href": "Games/Fire Mission/Versions/v0.1.33/Fire Mission.html"
+        },
+        {
+          "version": "v0.1.32",
+          "href": "Games/Fire Mission/Versions/v0.1.32/Fire Mission.html"
+        },
+        {
           "version": "v0.1.31",
           "href": "Games/Fire Mission/Versions/v0.1.31/Fire Mission.html"
         },
@@ -7475,11 +7483,11 @@
         },
         {
           "version": "v0.1.23",
-          "href": "Games/Fire Mission/Versions/v0.1.23/Fire Mission.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Fire%20Mission/Versions/v0.1.23/Fire%20Mission.html"
         },
         {
           "version": "v0.1.22",
-          "href": "Games/Fire Mission/Versions/v0.1.22/Fire Mission.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Fire%20Mission/Versions/v0.1.22/Fire%20Mission.html"
         },
         {
           "version": "v0.1.21",
