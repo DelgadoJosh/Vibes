@@ -6744,7 +6744,7 @@
       "kind": "game",
       "folder": "Games/Pillow Fort Panic",
       "description": "A silly bedtime tower defense: toys on the couch cushions hold the pillow fort against the things under the bed. 50 nights in 8 worlds, from the living room to a backyard campout and a night-time road trip, each with its own boss, plus the Nightmare King, Remix, Insomnia in every room, Puzzle Nights and Nightmare Night, where you send the nightmares.",
-      "updated": "2026-11-16",
+      "updated": "2026-12-05",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -6754,6 +6754,10 @@
         "Images/Pillow Fort Panic In Game 3 Screenshot 2026-11-15 185020.png"
       ],
       "versions": [
+        {
+          "version": "v0.2.22",
+          "href": "Games/Pillow Fort Panic/Versions/v0.2.22/Pillow Fort Panic.html"
+        },
         {
           "version": "v0.2.21",
           "href": "Games/Pillow Fort Panic/Versions/v0.2.21/Pillow Fort Panic.html"
@@ -6792,7 +6796,7 @@
         },
         {
           "version": "v0.2.12",
-          "href": "Games/Pillow Fort Panic/Versions/v0.2.12/Pillow Fort Panic.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pillow%20Fort%20Panic/Versions/v0.2.12/Pillow%20Fort%20Panic.html"
         },
         {
           "version": "v0.2.11",
