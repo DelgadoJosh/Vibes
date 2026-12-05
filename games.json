@@ -5082,7 +5082,7 @@
       "kind": "game",
       "folder": "Games/Senpai Alert",
       "description": "A goofy anime real-time strategy game in the spirit of Red Alert 3: build a base, harvest, and send chibi idols, school-council mecha or shrine spirits against a rival AI. Three factions with their own gimmicks, fog of war, aimed superweapons, transports, walls, and save and load.",
-      "updated": "2026-11-13",
+      "updated": "2026-12-05",
       "model": "Fable 5.1 (v0.1.0–v0.1.35); Opus 5.5 (v0.1.36+)",
       "context": "",
       "images": [
@@ -5090,6 +5090,18 @@
         "Images/Senpai Alert In Game 1 Screenshot 2026-11-09 225600.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.78",
+          "href": "Games/Senpai Alert/Versions/v0.1.78/Senpai Alert.html"
+        },
+        {
+          "version": "v0.1.77",
+          "href": "Games/Senpai Alert/Versions/v0.1.77/Senpai Alert.html"
+        },
+        {
+          "version": "v0.1.76",
+          "href": "Games/Senpai Alert/Versions/v0.1.76/Senpai Alert.html"
+        },
         {
           "version": "v0.1.75",
           "href": "Games/Senpai Alert/Versions/v0.1.75/Senpai Alert.html"
@@ -5120,15 +5132,15 @@
         },
         {
           "version": "v0.1.68",
-          "href": "Games/Senpai Alert/Versions/v0.1.68/Senpai Alert.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Senpai%20Alert/Versions/v0.1.68/Senpai%20Alert.html"
         },
         {
           "version": "v0.1.67",
-          "href": "Games/Senpai Alert/Versions/v0.1.67/Senpai Alert.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Senpai%20Alert/Versions/v0.1.67/Senpai%20Alert.html"
         },
         {
           "version": "v0.1.66",
-          "href": "Games/Senpai Alert/Versions/v0.1.66/Senpai Alert.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Senpai%20Alert/Versions/v0.1.66/Senpai%20Alert.html"
         },
         {
           "version": "v0.1.65",
