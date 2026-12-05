@@ -3904,7 +3904,7 @@
       "kind": "game",
       "folder": "Games/Infection Cleaner",
       "description": "An isometric extraction shooter: send survivors into mushroom-infected zones to scavenge, sneak and burn out spore hearts, then reclaim the world one safe zone at a time while watching everyone's infection.",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -3912,6 +3912,10 @@
         "Images/Infection Cleaner In Game Screenshot 2026-11-06 082003.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.180",
+          "href": "Games/Infection Cleaner/Versions/v0.1.180/Infection Cleaner.html"
+        },
         {
           "version": "v0.1.179",
           "href": "Games/Infection Cleaner/Versions/v0.1.179/Infection Cleaner.html"
@@ -3950,7 +3954,7 @@
         },
         {
           "version": "v0.1.170",
-          "href": "Games/Infection Cleaner/Versions/v0.1.170/Infection Cleaner.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Infection%20Cleaner/Versions/v0.1.170/Infection%20Cleaner.html"
         },
         {
           "version": "v0.1.169",
