@@ -5103,6 +5103,10 @@
       ],
       "versions": [
         {
+          "version": "v0.1.79",
+          "href": "Games/Senpai Alert/Versions/v0.1.79/Senpai Alert.html"
+        },
+        {
           "version": "v0.1.78",
           "href": "Games/Senpai Alert/Versions/v0.1.78/Senpai Alert.html"
         },
@@ -5140,7 +5144,7 @@
         },
         {
           "version": "v0.1.69",
-          "href": "Games/Senpai Alert/Versions/v0.1.69/Senpai Alert.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Senpai%20Alert/Versions/v0.1.69/Senpai%20Alert.html"
         },
         {
           "version": "v0.1.68",
