@@ -5536,7 +5536,7 @@
       "kind": "game",
       "folder": "Games/Iron Orders",
       "description": "Give your orders in secret, then watch every player's moves play out one at a time. Take regions with armies and commanders against AI or friends online, on built-in maps or ones you make.",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -5544,6 +5544,10 @@
         "Images/Iron Orders In Game 1 Screenshot 2026-11-14 214055.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.81",
+          "href": "Games/Iron Orders/Versions/v0.1.81/Iron Orders.html"
+        },
         {
           "version": "v0.1.80",
           "href": "Games/Iron Orders/Versions/v0.1.80/Iron Orders.html"
@@ -5582,7 +5586,7 @@
         },
         {
           "version": "v0.1.71",
-          "href": "Games/Iron Orders/Versions/v0.1.71/Iron Orders.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Iron%20Orders/Versions/v0.1.71/Iron%20Orders.html"
         },
         {
           "version": "v0.1.70",
