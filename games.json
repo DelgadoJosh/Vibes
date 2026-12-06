@@ -5026,7 +5026,7 @@
       "title": "Gridlock Getaway",
       "kind": "game",
       "folder": "Games/Gridlock Getaway",
-      "description": "Gridlock Getaway, made in Godot.",
+      "description": "A tap-to-clear parking jam puzzle: each car drives only the way its roof arrow points, so free the lot one car at a time without bumping. Generated, always-solvable levels with buses, tow trucks, police cars and ambulances, plus a daily lot and a one-minute Rush.",
       "updated": "2026-12-06",
       "model": "Opus 5.5",
       "context": "",
