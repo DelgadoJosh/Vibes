@@ -8173,7 +8173,7 @@
       "kind": "game",
       "folder": "Games/Sprinkle Siege",
       "description": "A bright, silly lane tower defense: kitchen critters guard a giant birthday cake from marching candies that pop down one layer at a time. Toothpick hamsters, sprinkle-shaking squirrels, toast-lobbing turtles and freezer penguins, each with goofy upgrades, against 15 rounds of the Sugar Rush and the Mega Marshmallow Blimp.",
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -8182,6 +8182,18 @@
         "Images/Sprinkle Siege In Game 2 Screenshot 2026-11-16 112124.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.17",
+          "href": "Games/Sprinkle Siege/Versions/v0.1.17/Sprinkle Siege.html"
+        },
+        {
+          "version": "v0.1.16",
+          "href": "Games/Sprinkle Siege/Versions/v0.1.16/Sprinkle Siege.html"
+        },
+        {
+          "version": "v0.1.15",
+          "href": "Games/Sprinkle Siege/Versions/v0.1.15/Sprinkle Siege.html"
+        },
         {
           "version": "v0.1.14",
           "href": "Games/Sprinkle Siege/Versions/v0.1.14/Sprinkle Siege.html"
@@ -8212,15 +8224,15 @@
         },
         {
           "version": "v0.1.7",
-          "href": "Games/Sprinkle Siege/Versions/v0.1.7/Sprinkle Siege.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sprinkle%20Siege/Versions/v0.1.7/Sprinkle%20Siege.html"
         },
         {
           "version": "v0.1.6",
-          "href": "Games/Sprinkle Siege/Versions/v0.1.6/Sprinkle Siege.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sprinkle%20Siege/Versions/v0.1.6/Sprinkle%20Siege.html"
         },
         {
           "version": "v0.1.5",
-          "href": "Games/Sprinkle Siege/Versions/v0.1.5/Sprinkle Siege.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sprinkle%20Siege/Versions/v0.1.5/Sprinkle%20Siege.html"
         },
         {
           "version": "v0.1.4",
