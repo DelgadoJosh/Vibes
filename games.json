@@ -8644,6 +8644,22 @@
           "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.0/Cold%20Start.html"
         }
       ]
+    },
+    {
+      "title": "Board Up",
+      "kind": "game",
+      "folder": "Games/Board Up",
+      "description": "First-person zombie survival in an abandoned mall: drag vending machines on an elastic tether, nail props over the doorways, hammer your barricades back together and man the turret as the waves break in.",
+      "updated": "2026-12-06",
+      "model": "",
+      "context": "",
+      "images": [],
+      "versions": [
+        {
+          "version": "v0.1.6",
+          "href": "Games/Board Up/Versions/v0.1.6/Board Up.html"
+        }
+      ]
     }
   ]
 }
