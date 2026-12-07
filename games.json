@@ -8651,9 +8651,14 @@
       "folder": "Games/Board Up",
       "description": "First-person zombie survival in an abandoned mall: drag vending machines on an elastic tether, nail props over the doorways, hammer your barricades back together and man the turret as the waves break in.",
       "updated": "2026-12-06",
-      "model": "",
+      "model": "Opus 5.5",
       "context": "",
-      "images": [],
+      "images": [
+        "Images/Board Up Title Screenshot 2026-12-07 085000.png",
+        "Images/Board Up In Game 1 Screenshot 2026-12-07 085010.png",
+        "Images/Board Up In Game 2 Screenshot 2026-12-07 085020.png",
+        "Images/Board Up In Game 3 Screenshot 2026-12-07 085030.png"
+      ],
       "versions": [
         {
           "version": "v0.1.6",
