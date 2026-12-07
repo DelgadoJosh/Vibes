@@ -75,6 +75,7 @@ SOURCES = {
     "Sprinkle Siege": {"description": "A bright, silly lane tower defense: kitchen critters guard a giant birthday cake from marching candies that pop down one layer at a time. Toothpick hamsters, sprinkle-shaking squirrels, toast-lobbing turtles and freezer penguins, each with goofy upgrades, against 15 rounds of the Sugar Rush and the Mega Marshmallow Blimp."},
     "Rummage": {},
     "Cold Start": {},
+    "Board Up": {"description": "First-person zombie survival in an abandoned mall: drag vending machines on an elastic tether, nail props over the doorways, hammer your barricades back together and man the turret as the waves break in."},
     "Delivery Driver": {"skip": True},
     "Grand Hearth": {"skip": True},  # Vintage Story mod shipped as a zip, not a web build  # single flat build, already on the site as Dangerous Delivery Driver
 }
