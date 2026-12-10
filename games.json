@@ -6429,7 +6429,7 @@
       "kind": "game",
       "folder": "Games/Kawaii Annihilation",
       "description": "A real-time strategy game in the spirit of Beyond All Reason, played for laughs: a magical-girl Commander builds a flowing Sparkle and Moe economy and floods the field with chibi bots, cat tanks and idol flyers that pop into confetti and hearts. Skirmish AI, fog of war, two maps.",
-      "updated": "2026-12-05",
+      "updated": "2026-12-10",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -6438,44 +6438,84 @@
       ],
       "versions": [
         {
+          "version": "v0.1.112",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.112/Kawaii Annihilation.html"
+        },
+        {
+          "version": "v0.1.111",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.111/Kawaii Annihilation.html"
+        },
+        {
+          "version": "v0.1.110",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.110/Kawaii Annihilation.html"
+        },
+        {
+          "version": "v0.1.109",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.109/Kawaii Annihilation.html"
+        },
+        {
+          "version": "v0.1.108",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.108/Kawaii Annihilation.html"
+        },
+        {
+          "version": "v0.1.107",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.107/Kawaii Annihilation.html"
+        },
+        {
+          "version": "v0.1.106",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.106/Kawaii Annihilation.html"
+        },
+        {
+          "version": "v0.1.105",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.105/Kawaii Annihilation.html"
+        },
+        {
+          "version": "v0.1.104",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.104/Kawaii Annihilation.html"
+        },
+        {
+          "version": "v0.1.103",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.103/Kawaii Annihilation.html"
+        },
+        {
           "version": "v0.1.102",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.102/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.102/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.101",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.101/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.101/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.100",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.100/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.100/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.99",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.99/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.99/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.98",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.98/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.98/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.97",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.97/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.97/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.96",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.96/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.96/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.95",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.95/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.95/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.94",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.94/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.94/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.93",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.93/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.93/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.92",
