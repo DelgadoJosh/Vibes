@@ -5999,7 +5999,7 @@
       "kind": "game",
       "folder": "Games/Siege Lines",
       "description": "Real-time strategy on a board of towns joined by roads: send armies to capture neutral nodes, grow your income and overrun rival capitals. Towers, barracks, airfields, fog of war, random maps, a map editor and two campaigns.",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -6007,6 +6007,30 @@
         "Images/Siege Lines In Game 1 Screenshot 2026-11-09 225803.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.41",
+          "href": "Games/Siege Lines/Versions/v0.1.41/Siege Lines.html"
+        },
+        {
+          "version": "v0.1.40",
+          "href": "Games/Siege Lines/Versions/v0.1.40/Siege Lines.html"
+        },
+        {
+          "version": "v0.1.39",
+          "href": "Games/Siege Lines/Versions/v0.1.39/Siege Lines.html"
+        },
+        {
+          "version": "v0.1.38",
+          "href": "Games/Siege Lines/Versions/v0.1.38/Siege Lines.html"
+        },
+        {
+          "version": "v0.1.37",
+          "href": "Games/Siege Lines/Versions/v0.1.37/Siege Lines.html"
+        },
+        {
+          "version": "v0.1.36",
+          "href": "Games/Siege Lines/Versions/v0.1.36/Siege Lines.html"
+        },
         {
           "version": "v0.1.35",
           "href": "Games/Siege Lines/Versions/v0.1.35/Siege Lines.html"
@@ -6025,27 +6049,27 @@
         },
         {
           "version": "v0.1.31",
-          "href": "Games/Siege Lines/Versions/v0.1.31/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.31/Siege%20Lines.html"
         },
         {
           "version": "v0.1.30",
-          "href": "Games/Siege Lines/Versions/v0.1.30/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.30/Siege%20Lines.html"
         },
         {
           "version": "v0.1.29",
-          "href": "Games/Siege Lines/Versions/v0.1.29/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.29/Siege%20Lines.html"
         },
         {
           "version": "v0.1.28",
-          "href": "Games/Siege Lines/Versions/v0.1.28/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.28/Siege%20Lines.html"
         },
         {
           "version": "v0.1.27",
-          "href": "Games/Siege Lines/Versions/v0.1.27/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.27/Siege%20Lines.html"
         },
         {
           "version": "v0.1.26",
-          "href": "Games/Siege Lines/Versions/v0.1.26/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.26/Siege%20Lines.html"
         },
         {
           "version": "v0.1.25",
