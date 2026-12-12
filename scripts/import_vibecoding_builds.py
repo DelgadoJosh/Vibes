@@ -76,6 +76,7 @@ SOURCES = {
     "Rummage": {},
     "Cold Start": {},
     "Board Up": {"description": "First-person zombie survival in an abandoned mall: drag vending machines on an elastic tether, nail props over the doorways, hammer your barricades back together and man the turret as the waves break in."},
+    "Dumpling Den": {"description": "A cozy idle clicker: tap a big squishy dumpling, hire bunny, panda, fox and otter cooks who keep steaming while you're away, and buy upgrades that make every tap count. Saves itself in your browser."},
     "Delivery Driver": {"skip": True},
     "Grand Hearth": {"skip": True},  # Vintage Story mod shipped as a zip, not a web build  # single flat build, already on the site as Dangerous Delivery Driver
 }
