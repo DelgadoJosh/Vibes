@@ -8648,6 +8648,10 @@
       ],
       "versions": [
         {
+          "version": "v0.1.36",
+          "href": "Games/Cold Start/Versions/v0.1.36/Cold Start.html"
+        },
+        {
           "version": "v0.1.35",
           "href": "Games/Cold Start/Versions/v0.1.35/Cold Start.html"
         },
@@ -8685,7 +8689,7 @@
         },
         {
           "version": "v0.1.26",
-          "href": "Games/Cold Start/Versions/v0.1.26/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.26/Cold%20Start.html"
         },
         {
           "version": "v0.1.25",
