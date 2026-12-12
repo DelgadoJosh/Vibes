@@ -8900,9 +8900,13 @@
       "folder": "Games/Dumpling Den",
       "description": "A cozy idle clicker: tap a big squishy dumpling, hire bunny, panda, fox and otter cooks who keep steaming while you're away, and buy upgrades that make every tap count. Saves itself in your browser.",
       "updated": "2026-12-12",
-      "model": "",
+      "model": "Opus 5.5",
       "context": "",
-      "images": [],
+      "images": [
+        "Images/Dumpling Den Title Screenshot 2026-12-12 145506.png",
+        "Images/Dumpling Den In Game 1 Screenshot 2026-12-12 150200.png",
+        "Images/Dumpling Den In Game 2 Screenshot 2026-12-12 150210.png"
+      ],
       "versions": [
         {
           "version": "v0.1.1",
