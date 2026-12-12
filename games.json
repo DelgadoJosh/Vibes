@@ -8893,6 +8893,26 @@
           "href": "Games/Board Up/Versions/v0.1.0/Board Up.html"
         }
       ]
+    },
+    {
+      "title": "Dumpling Den",
+      "kind": "game",
+      "folder": "Games/Dumpling Den",
+      "description": "A cozy idle clicker: tap a big squishy dumpling, hire bunny, panda, fox and otter cooks who keep steaming while you're away, and buy upgrades that make every tap count. Saves itself in your browser.",
+      "updated": "2026-12-12",
+      "model": "",
+      "context": "",
+      "images": [],
+      "versions": [
+        {
+          "version": "v0.1.1",
+          "href": "Games/Dumpling Den/Versions/v0.1.1/Dumpling Den.html"
+        },
+        {
+          "version": "v0.1.0",
+          "href": "Games/Dumpling Den/Versions/v0.1.0/Dumpling Den.html"
+        }
+      ]
     }
   ]
 }
