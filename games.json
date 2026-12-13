@@ -8854,7 +8854,7 @@
       "kind": "game",
       "folder": "Games/Board Up",
       "description": "First-person zombie survival in an abandoned mall: drag vending machines on an elastic tether, nail props over the doorways, hammer your barricades back together and man the turret as the waves break in.",
-      "updated": "2026-12-06",
+      "updated": "2026-12-13",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -8864,6 +8864,26 @@
         "Images/Board Up In Game 3 Screenshot 2026-12-07 085030.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.11",
+          "href": "Games/Board Up/Versions/v0.1.11/Board Up.html"
+        },
+        {
+          "version": "v0.1.10",
+          "href": "Games/Board Up/Versions/v0.1.10/Board Up.html"
+        },
+        {
+          "version": "v0.1.9",
+          "href": "Games/Board Up/Versions/v0.1.9/Board Up.html"
+        },
+        {
+          "version": "v0.1.8",
+          "href": "Games/Board Up/Versions/v0.1.8/Board Up.html"
+        },
+        {
+          "version": "v0.1.7",
+          "href": "Games/Board Up/Versions/v0.1.7/Board Up.html"
+        },
         {
           "version": "v0.1.6",
           "href": "Games/Board Up/Versions/v0.1.6/Board Up.html"
@@ -8886,11 +8906,11 @@
         },
         {
           "version": "v0.1.1",
-          "href": "Games/Board Up/Versions/v0.1.1/Board Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Board%20Up/Versions/v0.1.1/Board%20Up.html"
         },
         {
           "version": "v0.1.0",
-          "href": "Games/Board Up/Versions/v0.1.0/Board Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Board%20Up/Versions/v0.1.0/Board%20Up.html"
         }
       ]
     },
