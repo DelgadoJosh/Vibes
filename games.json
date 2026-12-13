@@ -8961,6 +8961,22 @@
           "href": "Games/Dumpling Den/Versions/v0.1.0/Dumpling Den.html"
         }
       ]
+    },
+    {
+      "title": "Sir Puttington",
+      "kind": "game",
+      "folder": "Games/Sir Puttington",
+      "description": "Mini golf with a sword: putt Sir Puttington across the greens like a golf ball, then drag again mid-roll to lunge, loose an arrow or hurl a fireball in slow motion. Beat every goblin, slime and shield-bearer, then sink the hole under par. Made for phones.",
+      "updated": "2026-12-13",
+      "model": "",
+      "context": "",
+      "images": [],
+      "versions": [
+        {
+          "version": "v0.1.0",
+          "href": "Games/Sir Puttington/Versions/v0.1.0/Sir Puttington.html"
+        }
+      ]
     }
   ]
 }
