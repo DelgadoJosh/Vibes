@@ -8505,7 +8505,7 @@
       "kind": "game",
       "folder": "Games/Rummage",
       "description": "Sneak through post-apocalyptic ruins and dig through containers stacked in layers of junk to reach the loot underneath. Searching fast is quicker but loud, and cameras and guards are listening.",
-      "updated": "2026-12-05",
+      "updated": "2026-12-13",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -8515,6 +8515,26 @@
         "Images/Rummage In Game 3 Screenshot 2026-12-03 202200.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.46",
+          "href": "Games/Rummage/Versions/v0.1.46/Rummage.html"
+        },
+        {
+          "version": "v0.1.45",
+          "href": "Games/Rummage/Versions/v0.1.45/Rummage.html"
+        },
+        {
+          "version": "v0.1.44",
+          "href": "Games/Rummage/Versions/v0.1.44/Rummage.html"
+        },
+        {
+          "version": "v0.1.43",
+          "href": "Games/Rummage/Versions/v0.1.43/Rummage.html"
+        },
+        {
+          "version": "v0.1.42",
+          "href": "Games/Rummage/Versions/v0.1.42/Rummage.html"
+        },
         {
           "version": "v0.1.41",
           "href": "Games/Rummage/Versions/v0.1.41/Rummage.html"
@@ -8537,23 +8557,23 @@
         },
         {
           "version": "v0.1.36",
-          "href": "Games/Rummage/Versions/v0.1.36/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.36/Rummage.html"
         },
         {
           "version": "v0.1.35",
-          "href": "Games/Rummage/Versions/v0.1.35/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.35/Rummage.html"
         },
         {
           "version": "v0.1.34",
-          "href": "Games/Rummage/Versions/v0.1.34/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.34/Rummage.html"
         },
         {
           "version": "v0.1.33",
-          "href": "Games/Rummage/Versions/v0.1.33/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.33/Rummage.html"
         },
         {
           "version": "v0.1.32",
-          "href": "Games/Rummage/Versions/v0.1.32/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.32/Rummage.html"
         },
         {
           "version": "v0.1.31",
