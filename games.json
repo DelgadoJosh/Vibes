@@ -7525,7 +7525,7 @@
       "kind": "game",
       "folder": "Games/Gravy Boat",
       "description": "A dig-and-flow physics puzzle: swipe through mashed potato to route warm gravy into the pirate peas' gravy boat, grabbing croutons for stars. Melt butter, dodge hot sauce, boil gravy into steam, ring bells and turn valves, then take on a dessert course of custard and caramel.",
-      "updated": "2026-12-05",
+      "updated": "2026-12-14",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -7533,6 +7533,10 @@
         "Images/Gravy Boat In Game Screenshot 2026-11-11 214846.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.31",
+          "href": "Games/Gravy Boat/Versions/v0.1.31/Gravy Boat.html"
+        },
         {
           "version": "v0.1.30",
           "href": "Games/Gravy Boat/Versions/v0.1.30/Gravy Boat.html"
@@ -7571,7 +7575,7 @@
         },
         {
           "version": "v0.1.21",
-          "href": "Games/Gravy Boat/Versions/v0.1.21/Gravy Boat.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gravy%20Boat/Versions/v0.1.21/Gravy%20Boat.html"
         },
         {
           "version": "v0.1.20",
