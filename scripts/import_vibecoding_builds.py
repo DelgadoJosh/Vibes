@@ -36,7 +36,7 @@ SOURCES = {
     "Puyos Revenge": {"vibes_dir": "Puyo's Revenge"},  # Godot Inventory Manager builds
     "Cooking Factory": {"vibes_dir": "Bloomworks", "title": "Bloomworks"},
     "Bloomworks": {},
-    "Deadblock": {"rename": {"v1.0.1": "v0.1.1", "v1.0.2": "v0.1.2"}},
+    "Deadblock": {"rename": {"v1.0.1": "v0.1.1", "v1.0.2": "v0.1.2", "v1.0.3": "v0.1.3"}},
     "Deadblock 3D": {},
     "Deadblock 3D 2 - Ashfall": {},
     "Potion Maker": {},
