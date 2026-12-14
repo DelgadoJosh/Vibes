@@ -53,7 +53,7 @@
       "kind": "game",
       "folder": "Games/Time Keeper",
       "description": "Keep time on your side.",
-      "updated": "2026-07-28",
+      "updated": "2026-12-14",
       "model": "Opus 5",
       "context": "",
       "images": [
@@ -61,6 +61,10 @@
         "Images/Time Keeper In Game Screenshot 2026-10-08 182852.png"
       ],
       "versions": [
+        {
+          "version": "v0.6.0",
+          "href": "Games/Time Keeper/Versions/v0.6.0/index.html"
+        },
         {
           "version": "v0.5.1",
           "href": "Games/Time Keeper/Versions/v0.5.1/index.html"
