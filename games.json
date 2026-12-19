@@ -4680,6 +4680,10 @@
       ],
       "versions": [
         {
+          "version": "v0.1.31",
+          "href": "Games/Kenshilike/Versions/v0.1.31/Kenshilike.html"
+        },
+        {
           "version": "v0.1.30",
           "href": "Games/Kenshilike/Versions/v0.1.30/Kenshilike.html"
         },
@@ -4717,7 +4721,7 @@
         },
         {
           "version": "v0.1.21",
-          "href": "Games/Kenshilike/Versions/v0.1.21/Kenshilike.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kenshilike/Versions/v0.1.21/Kenshilike.html"
         },
         {
           "version": "v0.1.20",
