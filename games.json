@@ -4671,7 +4671,7 @@
       "kind": "game",
       "folder": "Games/Kenshilike",
       "description": "A bleak desert squad sim: lead a few nobodies RTS-style, mine ore and sell loot to get by, and patch each other up when bandits and beasts leave you bleeding in the sand.",
-      "updated": "2026-12-05",
+      "updated": "2026-12-18",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -4679,6 +4679,10 @@
         "Images/Kenshilike In Game Screenshot 2026-11-06 082039.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.30",
+          "href": "Games/Kenshilike/Versions/v0.1.30/Kenshilike.html"
+        },
         {
           "version": "v0.1.29",
           "href": "Games/Kenshilike/Versions/v0.1.29/Kenshilike.html"
@@ -4717,7 +4721,7 @@
         },
         {
           "version": "v0.1.20",
-          "href": "Games/Kenshilike/Versions/v0.1.20/Kenshilike.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kenshilike/Versions/v0.1.20/Kenshilike.html"
         },
         {
           "version": "v0.1.19",
