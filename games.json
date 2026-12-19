@@ -9117,6 +9117,70 @@
           "href": "Games/Sir Puttington/Versions/v0.1.0/Sir Puttington.html"
         }
       ]
+    },
+    {
+      "title": "Lantern Riot",
+      "kind": "game",
+      "folder": "Games/Lantern Riot",
+      "description": "You're a street performer with firework powers in a city that has gone dark. Blast yourself over the rooftops, run the lantern strings, parry the gloom and build your style until the whole district lights up. Keyboard and mouse or a controller.",
+      "updated": "2026-12-19",
+      "model": "Opus 5.5",
+      "context": "Planned in one Claude Code session and built in a second, in 12 releases, with bots that run the rooftops and fight.",
+      "images": ["Images/Lantern Riot Title Screenshot 2026-12-19 143027.png", "Images/Lantern Riot In Game 1 Screenshot 2026-12-19 143027.png", "Images/Lantern Riot In Game 2 Screenshot 2026-12-19 143027.png", "Images/Lantern Riot In Game 3 Screenshot 2026-12-19 143027.png"],
+      "versions": [
+        {
+          "version": "v0.1.12",
+          "href": "Games/Lantern Riot/Versions/v0.1.12/Lantern Riot.html"
+        },
+        {
+          "version": "v0.1.11",
+          "href": "Games/Lantern Riot/Versions/v0.1.11/Lantern Riot.html"
+        },
+        {
+          "version": "v0.1.10",
+          "href": "Games/Lantern Riot/Versions/v0.1.10/Lantern Riot.html"
+        },
+        {
+          "version": "v0.1.9",
+          "href": "Games/Lantern Riot/Versions/v0.1.9/Lantern Riot.html"
+        },
+        {
+          "version": "v0.1.8",
+          "href": "Games/Lantern Riot/Versions/v0.1.8/Lantern Riot.html"
+        },
+        {
+          "version": "v0.1.7",
+          "href": "Games/Lantern Riot/Versions/v0.1.7/Lantern Riot.html"
+        },
+        {
+          "version": "v0.1.6",
+          "href": "Games/Lantern Riot/Versions/v0.1.6/Lantern Riot.html"
+        },
+        {
+          "version": "v0.1.5",
+          "href": "Games/Lantern Riot/Versions/v0.1.5/Lantern Riot.html"
+        },
+        {
+          "version": "v0.1.4",
+          "href": "Games/Lantern Riot/Versions/v0.1.4/Lantern Riot.html"
+        },
+        {
+          "version": "v0.1.3",
+          "href": "Games/Lantern Riot/Versions/v0.1.3/Lantern Riot.html"
+        },
+        {
+          "version": "v0.1.2",
+          "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.2/Lantern%20Riot.html"
+        },
+        {
+          "version": "v0.1.1",
+          "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.1/Lantern%20Riot.html"
+        },
+        {
+          "version": "v0.1.0",
+          "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.0/Lantern%20Riot.html"
+        }
+      ]
     }
   ]
 }
