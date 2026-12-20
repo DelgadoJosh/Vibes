@@ -219,6 +219,24 @@
             outline: 2px solid #bb86fc;
             outline-offset: 2px;
         }
+        .search-box {
+            max-width: 420px;
+            margin: 1rem auto 0;
+        }
+        .search-box .form-control {
+            background-color: #1e1e1e;
+            border-color: #444;
+            color: #e0e0e0;
+            border-radius: 999px;
+            padding-left: 1rem;
+        }
+        .search-box .form-control::placeholder {
+            color: #808080;
+        }
+        .search-box .form-control:focus {
+            border-color: #bb86fc;
+            box-shadow: 0 0 0 0.2rem rgba(187, 134, 252, 0.25);
+        }
         .no-match {
             color: #808080;
         }
@@ -244,6 +262,9 @@
             </div>
         </div>
         <div class="model-filter" id="model-filter" role="group" aria-label="Filter by model"></div>
+        <div class="search-box">
+            <input type="search" id="search" class="form-control form-control-sm" placeholder="Search games and apps (comma for several)" aria-label="Search games and apps by name" autocomplete="off">
+        </div>
         <p class="text-center mt-3 mb-0"><a href="versions.html" class="link-accent">Version logs for every game</a></p>
         <section>
             <h2>Games</h2>
@@ -378,6 +399,27 @@
             if (again) again.focus();
         });
 
+        // Search by name. Commas split several names: "rummage, putt" shows both.
+        // Apostrophes are ignored, since phones type curly ones.
+        let searchTerms = [];
+        const searchKey = text => text.toLowerCase().replace(/['\u2018\u2019]/g, "");
+        function matchesSearch(p) {
+            if (!searchTerms.length) return true;
+            const title = searchKey(p.title || "");
+            return searchTerms.some(t => title.includes(t));
+        }
+        const searchInput = document.getElementById("search");
+        searchInput.addEventListener("input", () => {
+            searchTerms = searchKey(searchInput.value).split(",").map(t => t.trim()).filter(Boolean);
+            if (projects.length) render(currentSort);
+        });
+        searchInput.addEventListener("keydown", e => {
+            if (e.key === "Escape" && searchInput.value) {
+                searchInput.value = "";
+                searchInput.dispatchEvent(new Event("input"));
+            }
+        });
+
         let currentSort = "default";
         function render(sort) {
             currentSort = sort;
@@ -387,10 +429,10 @@
                 list.sort((a, b) => (b.p.updated || "").localeCompare(a.p.updated || "") || a.i - b.i);
             }
             for (const kind of ["game", "app"]) {
-                const shown = list.filter(({p}) => p.kind === kind && !p.hidden && !modelsOff.has(modelKey(p)));
+                const shown = list.filter(({p}) => p.kind === kind && !p.hidden && !modelsOff.has(modelKey(p)) && matchesSearch(p));
                 document.getElementById(kind + "s").innerHTML = shown.length
                     ? shown.map(({p, i}) => card(p, i)).join("")
-                    : '<p class="no-match mt-4 mb-0">No projects match the selected models.</p>';
+                    : `<p class="no-match mt-4 mb-0">${searchTerms.length ? "No " + kind + "s match your search." : "No projects match the selected models."}</p>`;
             }
             document.querySelectorAll("[data-sort]").forEach(b => {
                 b.classList.toggle("active", b.dataset.sort === sort);
