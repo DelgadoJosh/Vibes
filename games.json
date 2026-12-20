@@ -9122,15 +9122,15 @@
       "title": "Lantern Riot",
       "kind": "game",
       "folder": "Games/Lantern Riot",
-      "description": "You're a street performer with firework powers in a city that has gone dark. Blast yourself over the rooftops, run the lantern strings, parry the gloom and build your style until the whole district lights up. Keyboard and mouse or a controller.",
+      "description": "You're a street performer with firework powers in a city that has gone dark. Blast yourself over the rooftops, run the lantern strings, parry the gloom and build your style until the whole district lights up. Three districts, time trials against your own ghost and a photo mode. Keyboard and mouse, a controller, or touch.",
       "updated": "2026-12-20",
       "model": "Opus 5.5",
-      "context": "Planned in one Claude Code session and built in a second, in 12 releases, with bots that run the rooftops and fight.",
+      "context": "Planned in one Claude Code session and built in a second, in 12 releases, then grown to three districts in 10 more, with bots that run the rooftops and fight.",
       "images": [
-        "Images/Lantern Riot Title Screenshot 2026-12-19 143027.png",
-        "Images/Lantern Riot In Game 1 Screenshot 2026-12-19 143027.png",
-        "Images/Lantern Riot In Game 2 Screenshot 2026-12-19 143027.png",
-        "Images/Lantern Riot In Game 3 Screenshot 2026-12-19 143027.png"
+        "Images/Lantern Riot Title Screenshot 2026-12-20 014800.png",
+        "Images/Lantern Riot In Game 1 Screenshot 2026-12-20 014800.png",
+        "Images/Lantern Riot In Game 2 Screenshot 2026-12-20 014800.png",
+        "Images/Lantern Riot In Game 3 Screenshot 2026-12-20 014800.png"
       ],
       "versions": [
         {
