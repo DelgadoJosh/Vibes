@@ -9134,6 +9134,10 @@
       ],
       "versions": [
         {
+          "version": "v0.1.23",
+          "href": "Games/Lantern Riot/Versions/v0.1.23/Lantern Riot.html"
+        },
+        {
           "version": "v0.1.22",
           "href": "Games/Lantern Riot/Versions/v0.1.22/Lantern Riot.html"
         },
@@ -9171,7 +9175,7 @@
         },
         {
           "version": "v0.1.13",
-          "href": "Games/Lantern Riot/Versions/v0.1.13/Lantern Riot.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.13/Lantern%20Riot.html"
         },
         {
           "version": "v0.1.12",
