@@ -80,6 +80,7 @@ SOURCES = {
     "Sir Puttington": {"description": "Mini golf with a sword: putt Sir Puttington across the greens like a golf ball, then drag again mid-roll to lunge, loose an arrow or hurl a fireball in slow motion. Beat every goblin, slime and shield-bearer, then sink the hole under par. Made for phones."},
     "Lantern Riot": {},
     "This Side Up": {},
+    "Nailed Down": {},
     "Delivery Driver": {"skip": True},
     "Grand Hearth": {"skip": True},  # Vintage Story mod shipped as a zip, not a web build  # single flat build, already on the site as Dangerous Delivery Driver
 }
