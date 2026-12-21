@@ -9306,11 +9306,16 @@
       "title": "This Side Up",
       "kind": "game",
       "folder": "Games/This Side Up",
-      "description": "This Side Up, made in Godot.",
+      "description": "Drive a pickup through a small 3D town with the keyboard while your mouse keeps the load together. Every turn, brake and bump shoves the packages around the bed; get each one to its door before the clock runs out.",
       "updated": "2026-12-21",
-      "model": "",
+      "model": "Opus 5.5",
       "context": "",
-      "images": [],
+      "images": [
+        "Images/This Side Up Title Screenshot 2026-12-21 095200.png",
+        "Images/This Side Up In Game 1 Screenshot 2026-12-21 095210.png",
+        "Images/This Side Up In Game 2 Screenshot 2026-12-21 095220.png",
+        "Images/This Side Up In Game 3 Screenshot 2026-12-21 095230.png"
+      ],
       "versions": [
         {
           "version": "v0.1.3",
