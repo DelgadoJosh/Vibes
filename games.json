@@ -9170,7 +9170,7 @@
       "kind": "game",
       "folder": "Games/Lantern Riot",
       "description": "You're a street performer with firework powers in a city that has gone dark. Blast yourself over the rooftops, run the lantern strings, parry the gloom and build your style until the whole district lights up. Three districts, time trials against your own ghost and a photo mode. Keyboard and mouse, a controller, or touch.",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "model": "Opus 5.5",
       "context": "Planned in one Claude Code session and built in a second, in 12 releases, then grown to three districts in 10 more, with bots that run the rooftops and fight.",
       "images": [
@@ -9180,6 +9180,10 @@
         "Images/Lantern Riot In Game 3 Screenshot 2026-12-20 014800.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.28",
+          "href": "Games/Lantern Riot/Versions/v0.1.28/Lantern Riot.html"
+        },
         {
           "version": "v0.1.27",
           "href": "Games/Lantern Riot/Versions/v0.1.27/Lantern Riot.html"
@@ -9218,7 +9222,7 @@
         },
         {
           "version": "v0.1.18",
-          "href": "Games/Lantern Riot/Versions/v0.1.18/Lantern Riot.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.18/Lantern%20Riot.html"
         },
         {
           "version": "v0.1.17",
