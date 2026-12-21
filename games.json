@@ -9334,6 +9334,30 @@
           "href": "Games/This Side Up/Versions/v0.1.0/This Side Up.html"
         }
       ]
+    },
+    {
+      "title": "Nailed Down",
+      "kind": "game",
+      "folder": "Games/Nailed Down",
+      "description": "Nailed Down, made in Godot.",
+      "updated": "2026-12-21",
+      "model": "",
+      "context": "",
+      "images": [],
+      "versions": [
+        {
+          "version": "v0.1.2",
+          "href": "Games/Nailed Down/Versions/v0.1.2/Nailed Down.html"
+        },
+        {
+          "version": "v0.1.1",
+          "href": "Games/Nailed Down/Versions/v0.1.1/Nailed Down.html"
+        },
+        {
+          "version": "v0.1.0",
+          "href": "Games/Nailed Down/Versions/v0.1.0/Nailed Down.html"
+        }
+      ]
     }
   ]
 }
