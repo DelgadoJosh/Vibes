@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Psst</title>
+<meta name="description" content="Pass the presenter a quiet note during a talk.">
+<meta name="theme-color" content="#ffd43b">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="lib/peerjs.min.js" defer></script>
+<script src="app.js" type="module"></script>
+</head>
+<body>
+
+<main id="home" class="narrow" hidden>
+  <h1 class="logo">Psst</h1>
+  <p class="lead">Pass the presenter a quiet note.</p>
+  <form id="join-form" class="stack">
+    <label for="join-code">Room code</label>
+    <input id="join-code" class="code-input" maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+    <p class="error" id="join-error" role="alert"></p>
+    <button class="primary">Join room</button>
+  </form>
+  <p class="foot"><a href="#present">I'm presenting</a> <button class="link" id="show-versions" type="button">Version log</button></p>
+</main>
+
+<main id="login" class="narrow" hidden>
+  <h1 class="logo">Psst</h1>
+  <p class="lead">Open your presenter view.</p>
+  <form id="login-form" class="stack">
+    <label for="login-code">Room code</label>
+    <div class="row">
+      <input id="login-code" class="code-input" name="username" maxlength="24" autocomplete="username" autocapitalize="characters" spellcheck="false" required>
+      <button type="button" id="new-code">New code</button>
+    </div>
+    <p class="hint">Keep the random one or type your own. The audience uses this to join.</p>
+    <label for="login-pass">Presenter password</label>
+    <input id="login-pass" type="password" name="password" autocomplete="current-password" minlength="6" required>
+    <p class="hint">For a new room, make one up (6 or more characters). It can't be recovered. Use the same code and password to open the room again or on another device.</p>
+    <p class="error" id="login-error" role="alert"></p>
+    <button class="primary" id="login-go">Open presenter view</button>
+  </form>
+  <p class="foot"><a href="#">I'm in the audience</a></p>
+</main>
+
+<main id="audience" class="narrow" hidden>
+  <header class="room-bar">
+    <span>Room <b id="aud-code"></b></span>
+    <a href="#" id="aud-leave">Change</a>
+  </header>
+  <p id="aud-status" class="status" role="status"></p>
+  <form id="ask-form" class="stack">
+    <fieldset>
+      <legend>What's it about? <small>optional</small></legend>
+      <div class="chips" id="cats"></div>
+    </fieldset>
+    <label for="ask-text">Message <small>optional</small></label>
+    <textarea id="ask-text" rows="3" maxlength="1000"></textarea>
+    <div class="row pair">
+      <div class="stack slide-field">
+        <label for="ask-slide">Slide <small>optional</small></label>
+        <input id="ask-slide" inputmode="numeric" maxlength="12" autocomplete="off">
+      </div>
+      <div class="stack">
+        <label for="ask-name">Your name <small>optional</small></label>
+        <input id="ask-name" maxlength="60" autocomplete="name">
+      </div>
+    </div>
+    <p class="hint">Add your name if you'd like to ask it in person.</p>
+    <div id="photo-area">
+      <label class="button" id="photo-pick"><input type="file" id="ask-photo" accept="image/*">Attach a photo</label>
+      <div id="photo-have" hidden><img id="photo-preview" alt="Your photo"><button type="button" id="photo-drop">Remove photo</button></div>
+      <p class="error" id="photo-error" role="alert"></p>
+    </div>
+    <fieldset>
+      <legend>How soon?</legend>
+      <div class="when">
+        <label><input type="radio" name="when" value="later" checked><span><b>Can wait</b>They'll see it when they check.</span></label>
+        <label class="hot"><input type="radio" name="when" value="now"><span><b>Urgent</b>Alerts the presenter right away.</span></label>
+      </div>
+    </fieldset>
+    <button class="primary" id="ask-send">Send ping</button>
+  </form>
+  <section id="sent-area" hidden>
+    <h2>Sent from this device</h2>
+    <ul id="sent-list"></ul>
+  </section>
+</main>
+
+<main id="presenter" hidden>
+  <header class="desk-bar">
+    <div class="who"><b id="pre-code"></b><span id="pre-status" class="status" role="status"></span></div>
+    <div class="row">
+      <button id="alerts" role="switch" aria-checked="true">Urgent alerts on</button>
+      <button id="show-join" class="primary">Show join screen</button>
+    </div>
+  </header>
+  <div class="desk">
+    <section class="inbox">
+      <div class="tools">
+        <div class="tabs" role="group" aria-label="Which messages">
+          <button id="tab-open" aria-pressed="true">Open</button>
+          <button id="tab-done" aria-pressed="false">Done</button>
+        </div>
+        <select id="filter-cat" aria-label="Topic"><option value="">All topics</option></select>
+        <select id="sort" aria-label="Order"><option value="new">Newest first</option><option value="slide">By slide</option></select>
+      </div>
+      <p id="empty" class="empty"></p>
+      <ul id="list"></ul>
+    </section>
+    <aside>
+      <details id="settings">
+        <summary>Alert settings</summary>
+        <div class="stack">
+          <label class="check"><input type="checkbox" id="set-desktop"><span>Desktop notification<small id="desktop-note">Reaches you while your slides are in front.</small></span></label>
+          <label class="check"><input type="checkbox" id="set-text"><span>Include the message in it<small>Leave off if your notifications could show on the projector.</small></span></label>
+          <label class="check"><input type="checkbox" id="set-sound"><span>Sound<small>Plays through this device's speakers, so the room may hear it.</small></span></label>
+          <label class="check"><input type="checkbox" id="set-awake"><span>Keep this screen on<small>Handy for a phone on the lectern.</small></span></label>
+          <button type="button" id="test-alert">Send a test alert</button>
+        </div>
+      </details>
+      <details id="more">
+        <summary>Room</summary>
+        <div class="stack">
+          <p class="hint">Messages are saved, encrypted with your password, on this device. Keep this page open while you present: it receives the messages.</p>
+          <button type="button" id="copy-text">Copy all as text</button>
+          <button type="button" id="clear-done">Delete done messages</button>
+          <button type="button" id="clear-all" class="danger">Delete everything</button>
+          <button type="button" id="lock">Lock presenter view</button>
+        </div>
+      </details>
+    </aside>
+  </div>
+</main>
+
+<dialog id="join-screen">
+  <div class="poster">
+    <div>
+      <h2>Question? Pass a note.</h2>
+      <p>Scan the code, or go to</p>
+      <p class="url" id="poster-url"></p>
+      <p>and enter</p>
+      <p class="big-code" id="poster-code"></p>
+    </div>
+    <canvas id="poster-qr" role="img" aria-label="QR code for joining the room"></canvas>
+  </div>
+  <div class="row center">
+    <button id="poster-copy">Copy link</button>
+    <button id="poster-save">Save QR image</button>
+    <button id="poster-close" class="primary">Close</button>
+  </div>
+</dialog>
+
+<dialog id="photo-view"><img id="photo-full" alt="Attached photo"><button id="photo-close" class="primary">Close</button></dialog>
+<dialog id="confirm"><p id="confirm-text"></p><div class="row"><button id="confirm-no">Cancel</button><button id="confirm-yes" class="danger"></button></div></dialog>
+<dialog id="versions"><h2>Version log</h2><div id="versions-list"></div><button id="versions-close" class="primary">Close</button></dialog>
+
+<div id="banner" role="alert" hidden><button id="banner-go"></button><button id="banner-x">Dismiss</button></div>
+<div id="toast" role="status" hidden><span id="toast-text"></span><button id="toast-undo">Undo</button></div>
+</body>
+</html>
