@@ -9339,11 +9339,14 @@
       "title": "Nailed Down",
       "kind": "game",
       "folder": "Games/Nailed Down",
-      "description": "Nailed Down, made in Godot.",
+      "description": "Look after a truck full of cargo while someone else drives, badly. Nail some of it down, brace the rest, and keep the next delivery within reach.",
       "updated": "2026-12-21",
-      "model": "",
+      "model": "Opus 5.5",
       "context": "",
-      "images": [],
+      "images": [
+        "Images/Nailed Down Title Screenshot 2026-12-21 095612.png",
+        "Images/Nailed Down In Game 1 Screenshot 2026-12-21 095612.png"
+      ],
       "versions": [
         {
           "version": "v0.1.2",
