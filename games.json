@@ -9318,6 +9318,18 @@
       ],
       "versions": [
         {
+          "version": "v0.1.10",
+          "href": "Games/This Side Up/Versions/v0.1.10/This Side Up.html"
+        },
+        {
+          "version": "v0.1.9",
+          "href": "Games/This Side Up/Versions/v0.1.9/This Side Up.html"
+        },
+        {
+          "version": "v0.1.8",
+          "href": "Games/This Side Up/Versions/v0.1.8/This Side Up.html"
+        },
+        {
           "version": "v0.1.7",
           "href": "Games/This Side Up/Versions/v0.1.7/This Side Up.html"
         },
@@ -9347,7 +9359,7 @@
         },
         {
           "version": "v0.1.0",
-          "href": "Games/This Side Up/Versions/v0.1.0/This Side Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/This%20Side%20Up/Versions/v0.1.0/This%20Side%20Up.html"
         }
       ]
     },
