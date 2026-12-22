@@ -9378,6 +9378,10 @@
       ],
       "versions": [
         {
+          "version": "v0.1.11",
+          "href": "Games/Nailed Down/Versions/v0.1.11/Nailed Down.html"
+        },
+        {
           "version": "v0.1.10",
           "href": "Games/Nailed Down/Versions/v0.1.10/Nailed Down.html"
         },
@@ -9415,7 +9419,7 @@
         },
         {
           "version": "v0.1.1",
-          "href": "Games/Nailed Down/Versions/v0.1.1/Nailed Down.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.1/Nailed%20Down.html"
         },
         {
           "version": "v0.1.0",
