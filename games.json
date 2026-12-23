@@ -9368,7 +9368,7 @@
       "kind": "game",
       "folder": "Games/Nailed Down",
       "description": "Look after a truck full of cargo while someone else drives, badly. Nail some of it down, brace the rest, and keep the next delivery within reach.",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -9377,6 +9377,10 @@
         "Images/Nailed Down Co-op Screenshot 2026-12-21 144500.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.17",
+          "href": "Games/Nailed Down/Versions/v0.1.17/Nailed Down.html"
+        },
         {
           "version": "v0.1.16",
           "href": "Games/Nailed Down/Versions/v0.1.16/Nailed Down.html"
@@ -9415,7 +9419,7 @@
         },
         {
           "version": "v0.1.7",
-          "href": "Games/Nailed Down/Versions/v0.1.7/Nailed Down.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.7/Nailed%20Down.html"
         },
         {
           "version": "v0.1.6",
