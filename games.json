@@ -8345,7 +8345,7 @@
       "kind": "game",
       "folder": "Games/Bondwright",
       "description": "A hex-grid engineering puzzle: place cranes, fusers, splitters and tinters, program each crane with a looping tape, and build the target cluster of orbs in the mold. Then shave cycles, cost and area.",
-      "updated": "2026-12-19",
+      "updated": "2026-12-21",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -8353,6 +8353,10 @@
         "Images/Bondwright In Game Screenshot 2026-11-15 121705.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.24",
+          "href": "Games/Bondwright/Versions/v0.1.24/Bondwright.html"
+        },
         {
           "version": "v0.1.23",
           "href": "Games/Bondwright/Versions/v0.1.23/Bondwright.html"
@@ -8391,7 +8395,7 @@
         },
         {
           "version": "v0.1.14",
-          "href": "Games/Bondwright/Versions/v0.1.14/Bondwright.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bondwright/Versions/v0.1.14/Bondwright.html"
         },
         {
           "version": "v0.1.13",
