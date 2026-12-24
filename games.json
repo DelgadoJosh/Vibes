@@ -4861,6 +4861,24 @@
       ]
     },
     {
+      "title": "Shelf Finder",
+      "kind": "app",
+      "folder": "Apps/Shelf Finder",
+      "description": "Which shelf is that little bottle on? Search a cabinet of tagged bottles and jars, move them around and watch the shelves notice. A demo of an RFID inventory with a simulated reader; the signal numbers are made up.",
+      "updated": "2026-12-24",
+      "model": "Claude Opus 5.6",
+      "context": "Wanted to track small bottles and containers with RFID tags underneath and an antenna on each shelf, with software that works whichever hardware gets picked.",
+      "images": [
+        "Images/Shelf Finder Title Screenshot 2026-12-24.png"
+      ],
+      "versions": [
+        {
+          "version": "v0.1.0",
+          "href": "Apps/Shelf Finder/v0.1.0/index.html"
+        }
+      ]
+    },
+    {
       "title": "Type Replay",
       "kind": "app",
       "folder": "Apps/Type Replay",
