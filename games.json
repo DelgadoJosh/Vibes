@@ -9168,7 +9168,7 @@
       "kind": "game",
       "folder": "Games/Sir Puttington",
       "description": "Mini golf with a sword: putt Sir Puttington across the greens like a golf ball, then drag again mid-roll to lunge, loose an arrow or hurl a fireball in slow motion. Beat every goblin, slime and shield-bearer, then sink the hole under par. Made for phones.",
-      "updated": "2026-12-19",
+      "updated": "2026-12-25",
       "model": "Opus 5.5",
       "context": "Built in one Claude Code session: rules, six holes and Time Trial, with a bot that proves every hole can be beaten.",
       "images": [
@@ -9177,6 +9177,10 @@
         "Images/Sir Puttington In Game 2 Screenshot 2026-12-13 142828.png"
       ],
       "versions": [
+        {
+          "version": "v0.2.1",
+          "href": "Games/Sir Puttington/Versions/v0.2.1/Sir Puttington.html"
+        },
         {
           "version": "v0.2.0",
           "href": "Games/Sir Puttington/Versions/v0.2.0/Sir Puttington.html"
