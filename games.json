@@ -9466,7 +9466,7 @@
       "kind": "game",
       "folder": "Games/Nailed Down",
       "description": "Look after a truck full of cargo while someone else drives, badly. There's more on the dock than fits: pillows pay little, nitro pays well, and what you risk is up to you. Pianos, bees, foam, a canoe. Solo, or with a friend on one screen or online. Used to be called Nailed Down.",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -9476,6 +9476,18 @@
         "Images/Handle With Panic Co-op Screenshot 2026-12-23 121000.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.58",
+          "href": "Games/Nailed Down/Versions/v0.1.58/Nailed Down.html"
+        },
+        {
+          "version": "v0.1.57",
+          "href": "Games/Nailed Down/Versions/v0.1.57/Nailed Down.html"
+        },
+        {
+          "version": "v0.1.56",
+          "href": "Games/Nailed Down/Versions/v0.1.56/Nailed Down.html"
+        },
         {
           "version": "v0.1.55",
           "href": "Games/Nailed Down/Versions/v0.1.55/Nailed Down.html"
@@ -9506,15 +9518,15 @@
         },
         {
           "version": "v0.1.48",
-          "href": "Games/Nailed Down/Versions/v0.1.48/Nailed Down.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.48/Nailed%20Down.html"
         },
         {
           "version": "v0.1.47",
-          "href": "Games/Nailed Down/Versions/v0.1.47/Nailed Down.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.47/Nailed%20Down.html"
         },
         {
           "version": "v0.1.46",
-          "href": "Games/Nailed Down/Versions/v0.1.46/Nailed Down.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.46/Nailed%20Down.html"
         },
         {
           "version": "v0.1.45",
