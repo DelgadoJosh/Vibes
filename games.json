@@ -9168,7 +9168,7 @@
       "kind": "game",
       "folder": "Games/Sir Puttington",
       "description": "Mini golf with a sword: putt Sir Puttington across the greens like a golf ball, then drag again mid-roll to lunge, loose an arrow or hurl a fireball in slow motion. Beat every goblin, slime and archer, then sink the hole. Sixteen holes up to the Goblin King, a new Daily Green every day, and a level editor. Made for phones.",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "model": "Opus 5.5",
       "context": "Built in one Claude Code session: rules, sixteen holes, Time Trial, an editor and a Daily Green, with a bot that proves every hole can be beaten.",
       "images": [
@@ -9177,6 +9177,18 @@
         "Images/Sir Puttington In Game 2 Screenshot 2026-12-26 204300.png"
       ],
       "versions": [
+        {
+          "version": "v0.2.14",
+          "href": "Games/Sir Puttington/Versions/v0.2.14/Sir Puttington.html"
+        },
+        {
+          "version": "v0.2.13",
+          "href": "Games/Sir Puttington/Versions/v0.2.13/Sir Puttington.html"
+        },
+        {
+          "version": "v0.2.12",
+          "href": "Games/Sir Puttington/Versions/v0.2.12/Sir Puttington.html"
+        },
         {
           "version": "v0.2.11",
           "href": "Games/Sir Puttington/Versions/v0.2.11/Sir Puttington.html"
@@ -9207,15 +9219,15 @@
         },
         {
           "version": "v0.2.4",
-          "href": "Games/Sir Puttington/Versions/v0.2.4/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.4/Sir%20Puttington.html"
         },
         {
           "version": "v0.2.3",
-          "href": "Games/Sir Puttington/Versions/v0.2.3/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.3/Sir%20Puttington.html"
         },
         {
           "version": "v0.2.2",
-          "href": "Games/Sir Puttington/Versions/v0.2.2/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.2/Sir%20Puttington.html"
         },
         {
           "version": "v0.2.1",
