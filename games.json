@@ -9178,6 +9178,22 @@
       ],
       "versions": [
         {
+          "version": "v0.2.11",
+          "href": "Games/Sir Puttington/Versions/v0.2.11/Sir Puttington.html"
+        },
+        {
+          "version": "v0.2.10",
+          "href": "Games/Sir Puttington/Versions/v0.2.10/Sir Puttington.html"
+        },
+        {
+          "version": "v0.2.9",
+          "href": "Games/Sir Puttington/Versions/v0.2.9/Sir Puttington.html"
+        },
+        {
+          "version": "v0.2.8",
+          "href": "Games/Sir Puttington/Versions/v0.2.8/Sir Puttington.html"
+        },
+        {
           "version": "v0.2.7",
           "href": "Games/Sir Puttington/Versions/v0.2.7/Sir Puttington.html"
         },
@@ -9203,11 +9219,11 @@
         },
         {
           "version": "v0.2.1",
-          "href": "Games/Sir Puttington/Versions/v0.2.1/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.1/Sir%20Puttington.html"
         },
         {
           "version": "v0.2.0",
-          "href": "Games/Sir Puttington/Versions/v0.2.0/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.0/Sir%20Puttington.html"
         },
         {
           "version": "v0.1.5",
@@ -9215,7 +9231,7 @@
         },
         {
           "version": "v0.1.4",
-          "href": "Games/Sir Puttington/Versions/v0.1.4/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.1.4/Sir%20Puttington.html"
         },
         {
           "version": "v0.1.3",
