@@ -9722,7 +9722,7 @@
       "title": "Heavy Stride",
       "kind": "game",
       "folder": "Games/Heavy Stride",
-      "description": "Pilot a walking war machine from inside its cockpit: steer the legs and torso separately, wire lasers, autocannons and missiles into your own weapon groups, and watch your heat on real gauges instead of a HUD.",
+      "description": "Pilot a walking war machine from inside its cockpit: steer the legs and torso separately, wire lasers, autocannons and missiles into your own weapon groups, and watch your heat on real gauges instead of a HUD. Fly single missions, or run a company that lives off contracts, repairs and salvage.",
       "updated": "2026-12-27",
       "model": "Opus 5.6",
       "context": "",
@@ -9730,7 +9730,9 @@
         "Images/Heavy Stride Title Screenshot 2026-12-26.png",
         "Images/Heavy Stride In Game 1 Screenshot 2026-12-27.png",
         "Images/Heavy Stride In Game 2 Screenshot 2026-12-27.png",
-        "Images/Heavy Stride In Game 3 Screenshot 2026-12-27.png"
+        "Images/Heavy Stride In Game 3 Screenshot 2026-12-27.png",
+        "Images/Heavy Stride Career Screenshot 2026-12-27.png",
+        "Images/Heavy Stride Salvage Screenshot 2026-12-27.png"
       ],
       "versions": [
         {
