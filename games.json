@@ -9658,11 +9658,16 @@
       "title": "Heavy Stride",
       "kind": "game",
       "folder": "Games/Heavy Stride",
-      "description": "Heavy Stride, made in Godot.",
+      "description": "Pilot a walking war machine from inside its cockpit: steer the legs and torso separately, wire lasers, autocannons and missiles into your own weapon groups, and watch your heat on real gauges instead of a HUD.",
       "updated": "2026-12-26",
-      "model": "",
+      "model": "Opus 5.6",
       "context": "",
-      "images": [],
+      "images": [
+        "Images/Heavy Stride Title Screenshot 2026-12-26.png",
+        "Images/Heavy Stride In Game 1 Screenshot 2026-12-26.png",
+        "Images/Heavy Stride In Game 2 Screenshot 2026-12-26.png",
+        "Images/Heavy Stride In Game 3 Screenshot 2026-12-26.png"
+      ],
       "versions": [
         {
           "version": "v0.1.8",
