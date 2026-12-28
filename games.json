@@ -6116,7 +6116,7 @@
       "kind": "game",
       "folder": "Games/Siege Lines",
       "description": "Real-time strategy on a board of towns joined by roads: send armies to capture neutral nodes, grow your income and overrun rival capitals. Towers, barracks, airfields, fog of war, random maps, a map editor and two campaigns.",
-      "updated": "2026-12-19",
+      "updated": "2026-12-27",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -6124,6 +6124,10 @@
         "Images/Siege Lines In Game 1 Screenshot 2026-11-09 225803.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.51",
+          "href": "Games/Siege Lines/Versions/v0.1.51/Siege Lines.html"
+        },
         {
           "version": "v0.1.50",
           "href": "Games/Siege Lines/Versions/v0.1.50/Siege Lines.html"
@@ -6162,7 +6166,7 @@
         },
         {
           "version": "v0.1.41",
-          "href": "Games/Siege Lines/Versions/v0.1.41/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.41/Siege%20Lines.html"
         },
         {
           "version": "v0.1.40",
