@@ -10003,11 +10003,16 @@
       "title": "Three Knocks",
       "kind": "game",
       "folder": "Games/Three Knocks",
-      "description": "Three Knocks, made in Godot.",
+      "description": "A first-person horror game inside a walk-around mining drill. You're alone in a cramped cab deep underground with a debt to dig off, a radar, a night desk on the terminal, and nothing on the screen to tell you how any of it works. Your radar ping is a knock on the rock, and something down there knocks back. The first of five shifts is playable, with mouse and keys.",
       "updated": "2026-12-28",
-      "model": "",
+      "model": "Opus 5.6",
       "context": "",
-      "images": [],
+      "images": [
+        "Images/Three Knocks Title Screenshot 2026-12-28.png",
+        "Images/Three Knocks In Game 1 Screenshot 2026-12-28.png",
+        "Images/Three Knocks In Game 2 Screenshot 2026-12-28.png",
+        "Images/Three Knocks In Game 3 Screenshot 2026-12-28.png"
+      ],
       "versions": [
         {
           "version": "v0.1.5",
