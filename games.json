@@ -8713,6 +8713,14 @@
       ],
       "versions": [
         {
+          "version": "v0.1.66",
+          "href": "Games/Rummage/Versions/v0.1.66/Rummage.html"
+        },
+        {
+          "version": "v0.1.65",
+          "href": "Games/Rummage/Versions/v0.1.65/Rummage.html"
+        },
+        {
           "version": "v0.1.64",
           "href": "Games/Rummage/Versions/v0.1.64/Rummage.html"
         },
@@ -8746,11 +8754,11 @@
         },
         {
           "version": "v0.1.56",
-          "href": "Games/Rummage/Versions/v0.1.56/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.56/Rummage.html"
         },
         {
           "version": "v0.1.55",
-          "href": "Games/Rummage/Versions/v0.1.55/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.55/Rummage.html"
         },
         {
           "version": "v0.1.54",
