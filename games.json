@@ -7945,7 +7945,7 @@
       "kind": "game",
       "folder": "Games/Bunny Patch",
       "description": "A cozy logic garden: put one bunny in every row, column and flower bed, with no two touching. A new Daily Garden every day with a streak, hints that explain the next step, three garden packs and endless puzzles.",
-      "updated": "2026-12-12",
+      "updated": "2026-12-27",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -7953,6 +7953,10 @@
         "Images/Bunny Patch In Game Screenshot 2026-11-14 212033.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.6",
+          "href": "Games/Bunny Patch/Versions/v0.1.6/Bunny Patch.html"
+        },
         {
           "version": "v0.1.5",
           "href": "Games/Bunny Patch/Versions/v0.1.5/Bunny Patch.html"
