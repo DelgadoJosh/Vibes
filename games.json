@@ -1649,6 +1649,25 @@
       ]
     },
     {
+      "title": "Tube Guy Simulator",
+      "kind": "app",
+      "folder": "Apps/Tube Guy Simulator",
+      "description": "The inflatable tube guy outside a car dealership, as a real physics simulation: cloth held up by moving air, so every flop is worked out rather than animated. Grab him, poke him, cut the fan or send a gust, and change his size, fabric, fan and weather.",
+      "updated": "2026-12-28",
+      "model": "Claude Opus 5.6",
+      "context": "Wanted a realistic simulator of the waving, flopping tube guys in front of car dealerships.",
+      "images": [
+        "Images/Tube Guy Simulator Title Screenshot 2026-12-28.png",
+        "Images/Tube Guy Simulator In Use Screenshot 2026-12-28.png"
+      ],
+      "versions": [
+        {
+          "version": "v0.1.0",
+          "href": "Apps/Tube Guy Simulator/v0.1.0/index.html"
+        }
+      ]
+    },
+    {
       "title": "DnD Initiative Tracker",
       "kind": "app",
       "folder": "Apps/Dnd Initiative Tracker",
