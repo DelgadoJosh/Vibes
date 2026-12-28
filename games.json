@@ -8702,7 +8702,7 @@
       "kind": "game",
       "folder": "Games/Rummage",
       "description": "Sneak through post-apocalyptic ruins and dig through containers stacked in layers of junk to reach the loot underneath. Searching fast is quicker but loud, and cameras and guards are listening.",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -8712,6 +8712,18 @@
         "Images/Rummage In Game 3 Screenshot 2026-12-20 134717.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.69",
+          "href": "Games/Rummage/Versions/v0.1.69/Rummage.html"
+        },
+        {
+          "version": "v0.1.68",
+          "href": "Games/Rummage/Versions/v0.1.68/Rummage.html"
+        },
+        {
+          "version": "v0.1.67",
+          "href": "Games/Rummage/Versions/v0.1.67/Rummage.html"
+        },
         {
           "version": "v0.1.66",
           "href": "Games/Rummage/Versions/v0.1.66/Rummage.html"
@@ -8742,15 +8754,15 @@
         },
         {
           "version": "v0.1.59",
-          "href": "Games/Rummage/Versions/v0.1.59/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.59/Rummage.html"
         },
         {
           "version": "v0.1.58",
-          "href": "Games/Rummage/Versions/v0.1.58/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.58/Rummage.html"
         },
         {
           "version": "v0.1.57",
-          "href": "Games/Rummage/Versions/v0.1.57/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.57/Rummage.html"
         },
         {
           "version": "v0.1.56",
