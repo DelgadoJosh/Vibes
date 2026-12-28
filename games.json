@@ -9815,7 +9815,7 @@
       "kind": "game",
       "folder": "Games/Heavy Stride",
       "description": "Pilot a walking war machine from inside its cockpit: steer the legs and torso separately, wire lasers, autocannons and missiles into your own weapon groups, and watch your heat on real gauges instead of a HUD. Fly single missions, or run a company that lives off contracts, repairs and salvage. Fight by day, at night or in snow, with mouse and keys, a controller, or touch.",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "model": "Opus 5.6",
       "context": "",
       "images": [
@@ -9830,6 +9830,10 @@
         "Images/Heavy Stride Phone Screenshot 2026-12-27.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.26",
+          "href": "Games/Heavy Stride/Versions/v0.1.26/Heavy Stride.html"
+        },
         {
           "version": "v0.1.25",
           "href": "Games/Heavy Stride/Versions/v0.1.25/Heavy Stride.html"
@@ -9868,7 +9872,7 @@
         },
         {
           "version": "v0.1.16",
-          "href": "Games/Heavy Stride/Versions/v0.1.16/Heavy Stride.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Heavy%20Stride/Versions/v0.1.16/Heavy%20Stride.html"
         },
         {
           "version": "v0.1.15",
