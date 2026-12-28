@@ -6618,7 +6618,7 @@
       "kind": "game",
       "folder": "Games/Kawaii Annihilation",
       "description": "A real-time strategy game in the spirit of Beyond All Reason, played for laughs: a magical-girl Commander builds a flowing Sparkle and Moe economy and floods the field with chibi bots, cat tanks and idol flyers that pop into confetti and hearts. Skirmish AI, fog of war, two maps.",
-      "updated": "2026-12-10",
+      "updated": "2026-12-27",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -6626,6 +6626,10 @@
         "Images/Kawaii Annihilation In Game Screenshot 2026-11-10 225054.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.113",
+          "href": "Games/Kawaii Annihilation/Versions/v0.1.113/Kawaii Annihilation.html"
+        },
         {
           "version": "v0.1.112",
           "href": "Games/Kawaii Annihilation/Versions/v0.1.112/Kawaii Annihilation.html"
@@ -6664,7 +6668,7 @@
         },
         {
           "version": "v0.1.103",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.103/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.103/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.102",
