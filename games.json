@@ -4699,57 +4699,57 @@
       ]
     },
     {
-      "title": "Kenshilike",
+      "title": "Dustborne",
       "kind": "game",
-      "folder": "Games/Kenshilike",
-      "description": "A bleak desert squad sim: lead a few nobodies RTS-style, mine ore and sell loot to get by, and patch each other up when bandits and beasts leave you bleeding in the sand.",
+      "folder": "Games/Dustborne",
+      "description": "A bleak desert squad sim: lead a few nobodies RTS-style, mine ore and sell loot to get by, and patch each other up when bandits and beasts leave you bleeding in the sand. Used to be called Kenshilike.",
       "updated": "2026-12-18",
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Kenshilike Title Screenshot 2026-11-06 082023.png",
-        "Images/Kenshilike In Game Screenshot 2026-11-06 082039.png"
+        "Images/Dustborne Title Screenshot 2026-11-06 082023.png",
+        "Images/Dustborne In Game Screenshot 2026-11-06 082039.png"
       ],
       "versions": [
         {
           "version": "v0.1.31",
-          "href": "Games/Kenshilike/Versions/v0.1.31/Kenshilike.html"
+          "href": "Games/Dustborne/Versions/v0.1.31/Kenshilike.html"
         },
         {
           "version": "v0.1.30",
-          "href": "Games/Kenshilike/Versions/v0.1.30/Kenshilike.html"
+          "href": "Games/Dustborne/Versions/v0.1.30/Kenshilike.html"
         },
         {
           "version": "v0.1.29",
-          "href": "Games/Kenshilike/Versions/v0.1.29/Kenshilike.html"
+          "href": "Games/Dustborne/Versions/v0.1.29/Kenshilike.html"
         },
         {
           "version": "v0.1.28",
-          "href": "Games/Kenshilike/Versions/v0.1.28/Kenshilike.html"
+          "href": "Games/Dustborne/Versions/v0.1.28/Kenshilike.html"
         },
         {
           "version": "v0.1.27",
-          "href": "Games/Kenshilike/Versions/v0.1.27/Kenshilike.html"
+          "href": "Games/Dustborne/Versions/v0.1.27/Kenshilike.html"
         },
         {
           "version": "v0.1.26",
-          "href": "Games/Kenshilike/Versions/v0.1.26/Kenshilike.html"
+          "href": "Games/Dustborne/Versions/v0.1.26/Kenshilike.html"
         },
         {
           "version": "v0.1.25",
-          "href": "Games/Kenshilike/Versions/v0.1.25/Kenshilike.html"
+          "href": "Games/Dustborne/Versions/v0.1.25/Kenshilike.html"
         },
         {
           "version": "v0.1.24",
-          "href": "Games/Kenshilike/Versions/v0.1.24/Kenshilike.html"
+          "href": "Games/Dustborne/Versions/v0.1.24/Kenshilike.html"
         },
         {
           "version": "v0.1.23",
-          "href": "Games/Kenshilike/Versions/v0.1.23/Kenshilike.html"
+          "href": "Games/Dustborne/Versions/v0.1.23/Kenshilike.html"
         },
         {
           "version": "v0.1.22",
-          "href": "Games/Kenshilike/Versions/v0.1.22/Kenshilike.html"
+          "href": "Games/Dustborne/Versions/v0.1.22/Kenshilike.html"
         },
         {
           "version": "v0.1.21",

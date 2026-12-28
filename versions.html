@@ -475,7 +475,8 @@
 
         // #game opens that game; #game-v1.2.3 opens the version inside it too.
         function goToHash() {
-            const id = decodeURIComponent(location.hash.slice(1));
+            let id = decodeURIComponent(location.hash.slice(1));
+            id = id.replace(/^kenshilike(?=$|-v)/, "dustborne");  // renamed 12-28
             const el = id && document.getElementById(id);
             if (!el || !el.matches(".game, .ver")) return;
             if (el.hidden || el.closest(".game").hidden) { $("search").value = ""; search(); }

@@ -43,7 +43,9 @@ SOURCES = {
     "Time Keeper": {},
     "Honk Raid": {},
     "Top Down Mech": {},
-    "Kenshilike": {},
+    # Renamed from Kenshilike at v0.1.32 (12-28): Exports/ and Games/ folders both moved; old URLs redirect
+    # from Games/Kenshilike/ (stubs, not in games.json). v0.1.0-v0.1.21 stay on R2 under Games/Kenshilike/.
+    "Dustborne": {},
     "Infection Cleaner": {},
     # Imported 2026-10-27 from VibeCoding-2-Extra-Vibes; already on the site, folder names match.
     "BeltAndSteam": {},
