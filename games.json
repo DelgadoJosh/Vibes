@@ -9421,7 +9421,7 @@
       "kind": "game",
       "folder": "Games/This Side Up",
       "description": "Drive a pickup through a small 3D town with the keyboard while your mouse keeps the load together. Chickens hop, balloons float off, and soda must never meet vinegar: get every package to its door over ten days of traffic, potholes and ramps, and spend your pay on a better truck.",
-      "updated": "2026-12-21",
+      "updated": "2026-12-27",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -9431,6 +9431,10 @@
         "Images/This Side Up In Game 3 Screenshot 2026-12-21 223730.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.11",
+          "href": "Games/This Side Up/Versions/v0.1.11/This Side Up.html"
+        },
         {
           "version": "v0.1.10",
           "href": "Games/This Side Up/Versions/v0.1.10/This Side Up.html"
@@ -9469,7 +9473,7 @@
         },
         {
           "version": "v0.1.1",
-          "href": "Games/This Side Up/Versions/v0.1.1/This Side Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/This%20Side%20Up/Versions/v0.1.1/This%20Side%20Up.html"
         },
         {
           "version": "v0.1.0",
