@@ -9831,6 +9831,10 @@
       ],
       "versions": [
         {
+          "version": "v0.1.25",
+          "href": "Games/Heavy Stride/Versions/v0.1.25/Heavy Stride.html"
+        },
+        {
           "version": "v0.1.24",
           "href": "Games/Heavy Stride/Versions/v0.1.24/Heavy Stride.html"
         },
@@ -9868,7 +9872,7 @@
         },
         {
           "version": "v0.1.15",
-          "href": "Games/Heavy Stride/Versions/v0.1.15/Heavy Stride.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Heavy%20Stride/Versions/v0.1.15/Heavy%20Stride.html"
         },
         {
           "version": "v0.1.14",
