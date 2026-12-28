@@ -9190,6 +9190,10 @@
       ],
       "versions": [
         {
+          "version": "v0.2.15",
+          "href": "Games/Sir Puttington/Versions/v0.2.15/Sir Puttington.html"
+        },
+        {
           "version": "v0.2.14",
           "href": "Games/Sir Puttington/Versions/v0.2.14/Sir Puttington.html"
         },
@@ -9227,7 +9231,7 @@
         },
         {
           "version": "v0.2.5",
-          "href": "Games/Sir Puttington/Versions/v0.2.5/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.5/Sir%20Puttington.html"
         },
         {
           "version": "v0.2.4",
