@@ -8275,7 +8275,7 @@
       "kind": "game",
       "folder": "Games/Hex Rails",
       "description": "A hex-grid train puzzle: lay straight, gentle and sharp track to join the start station to the end, route it through towns for extra stars, then run the train and see if your line holds. Eight hand-made levels with par and three stars each.",
-      "updated": "2026-12-23",
+      "updated": "2026-12-27",
       "model": "Opus 5.5",
       "context": "",
       "images": [
@@ -8284,6 +8284,10 @@
         "Images/Hex Rails In Game 2 Screenshot 2026-11-15 121729.png"
       ],
       "versions": [
+        {
+          "version": "v0.1.20",
+          "href": "Games/Hex Rails/Versions/v0.1.20/Hex Rails.html"
+        },
         {
           "version": "v0.1.19",
           "href": "Games/Hex Rails/Versions/v0.1.19/Hex Rails.html"
@@ -8322,7 +8326,7 @@
         },
         {
           "version": "v0.1.10",
-          "href": "Games/Hex Rails/Versions/v0.1.10/Hex Rails.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hex%20Rails/Versions/v0.1.10/Hex%20Rails.html"
         },
         {
           "version": "v0.1.9",
