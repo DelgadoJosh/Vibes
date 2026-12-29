@@ -10354,15 +10354,17 @@
       "kind": "game",
       "genre": "Strategy and factories",
       "folder": "Games/Hold Till Dawn",
-      "description": "A real-time strategy game in an infected valley. Hordes come from every nest at night, and the sun burns them at dawn, so by day you build, rescue survivors and lead squads out to burn nests, and get home before dark.",
+      "description": "A real-time strategy game on two maps: an infected valley, and a city where zombies wait out the day in the shade of the towers. Hordes come from every nest at night, and the sun burns them at dawn, so by day you build, rescue survivors and lead squads out to burn nests, and get home before dark.",
       "updated": "2026-12-29",
       "model": "Opus 5.6",
       "context": "",
       "images": [
         "Images/Hold Till Dawn Title Screenshot 2026-12-28 234500.webp",
+        "Images/Hold Till Dawn In Game 4 Screenshot 2026-12-29 024500.webp",
         "Images/Hold Till Dawn In Game 1 Screenshot 2026-12-28 234500.webp",
         "Images/Hold Till Dawn In Game 2 Screenshot 2026-12-28 234500.webp",
-        "Images/Hold Till Dawn In Game 3 Screenshot 2026-12-28 234500.webp"
+        "Images/Hold Till Dawn In Game 3 Screenshot 2026-12-28 234500.webp",
+        "Images/Hold Till Dawn In Game 5 Screenshot 2026-12-29 024500.webp"
       ],
       "versions": [
         {
