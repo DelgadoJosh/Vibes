@@ -12,7 +12,11 @@ All card content lives in [`games.json`](games.json); `index.html` renders it. E
 - `model` – what made it (shown as a tag), `context` – why it was made (shown under "Why I made this")
 - `images` – screenshots shown in the card gallery, first one is the cover (e.g. `Images/Time Keeper Title Screenshot.webp`); empty uses the placeholder
 - `updated`, `historyPage` (optional), `versions` (newest first; optional `label` per version)
+- `genre` (games) – the group in the "By type" layout. The list is `GROUPS` in `index.html`; `Apps` puts it with the apps, and a game without one shows under "Not sorted yet"
+- `starter` (optional number) – puts it in "Start here", in that order. `phone: true` (has touch controls) and `multiplayer: true` (online or same-device) feed the filters. `series` keeps related games side by side. `shortName` is the name shown on the By type tiles (Deadblock 3D 2 shows as Ashfall); links and scripts still use `title`
 - `hidden: true` (optional) – leaves the card off the home page and the version logs, but its files are still deployed
+
+The home page has two layouts, picked with a switch at the top: **Classic** (default) and **By type** (Start here, New and updated, then groups of small cards that open the full card). The choice is saved in localStorage under `vibes-layout`; `?layout=types` opens it directly.
 
 The home page's model filter builds one toggle per distinct `model` string at load time (a leading "Claude " is ignored, so "Claude Opus 5.5" and "Opus 5.5" share a toggle; an empty model shows as "Unknown"). Each viewer's turned-off models are saved in localStorage under `vibes-models-off`, so new models show by default.
 

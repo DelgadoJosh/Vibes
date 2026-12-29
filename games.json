@@ -35,7 +35,8 @@
           "version": "v1.0.0",
           "href": "https://builds.joshdelgado.fyi/Games/Puyo%27s%20Revenge/Versions/v1.0.0/Godot%20Inventory%20Manager%20v1.0.0.html"
         }
-      ]
+      ],
+      "genre": "Puzzle"
     },
     {
       "title": "Dangerous Delivery Driver",
@@ -54,7 +55,8 @@
           "version": "v0.1.0",
           "href": "Games/Dangerous Delivery Driver/Versions/v0.1.0/v0.1.0/Godot Delivery Truck v0.1.0.html"
         }
-      ]
+      ],
+      "genre": "Action, mechs and driving"
     },
     {
       "title": "Time Keeper",
@@ -115,7 +117,10 @@
           "version": "v0.1.0",
           "href": "Games/Time Keeper/Versions/v0.1.0/index.html"
         }
-      ]
+      ],
+      "genre": "Cozy and quick",
+      "phone": true,
+      "starter": 5
     },
     {
       "title": "Deadblock",
@@ -146,7 +151,10 @@
           "version": "v0.1.1",
           "href": "https://builds.joshdelgado.fyi/Games/Deadblock/Versions/v0.1.1/Deadblock%20%E2%80%94%20Open%20World%20Survival.html"
         }
-      ]
+      ],
+      "genre": "Survival and looting",
+      "phone": true,
+      "series": "Deadblock"
     },
     {
       "title": "Deadblock 3D",
@@ -185,7 +193,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D/Versions/v0.1.0/v0.1.0/Deadblock%203D%20%E2%80%94%20The%20Quiet%20After.html"
         }
-      ]
+      ],
+      "genre": "Survival and looting",
+      "series": "Deadblock"
     },
     {
       "title": "Deadblock 3D 2",
@@ -1501,7 +1511,13 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D%202%20-%20Ashfall/Versions/v0.1.0/Deadblock%203D%202%20%E2%80%94%20Ashfall.html"
         }
-      ]
+      ],
+      "genre": "Survival and looting",
+      "phone": true,
+      "multiplayer": true,
+      "starter": 2,
+      "shortName": "Ashfall",
+      "series": "Deadblock"
     },
     {
       "title": "Potion Maker",
@@ -1624,7 +1640,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Potion%20Maker/Versions/v0.1.0/Potion%20Maker.html"
         }
-      ]
+      ],
+      "genre": "Cozy and quick",
+      "phone": true
     },
     {
       "title": "Dead City Survival",
@@ -1654,7 +1672,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Dead%20City%20Survival/Versions/v0.1.0/index.html"
         }
-      ]
+      ],
+      "genre": "Survival and looting",
+      "series": "Dead City"
     },
     {
       "title": "Tube Guy Simulator",
@@ -1771,7 +1791,8 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/BeltAndSteam/Versions/v0.1.0/index.html"
         }
-      ]
+      ],
+      "genre": "Strategy and factories"
     },
     {
       "title": "Dead City Survival 2D",
@@ -1793,7 +1814,9 @@
           "version": "v0.1.0",
           "href": "Games/Dead City Survival 2D/Versions/v0.1.0/index.html"
         }
-      ]
+      ],
+      "genre": "Survival and looting",
+      "series": "Dead City"
     },
     {
       "title": "Bloomworks",
@@ -3236,7 +3259,11 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.0/Cooking%20Factory.html"
         }
-      ]
+      ],
+      "genre": "Strategy and factories",
+      "phone": true,
+      "multiplayer": true,
+      "starter": 1
     },
     {
       "title": "Multiplayer Tech Demo",
@@ -3274,7 +3301,10 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Multiplayer%20Tech%20Demo/Versions/v0.1.0/WebRTC%20Zombies.html"
         }
-      ]
+      ],
+      "genre": "Apps",
+      "phone": true,
+      "multiplayer": true
     },
     {
       "title": "Honk Raid",
@@ -3650,7 +3680,10 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Honk%20Raid/Versions/v0.1.0/Honk%20Raid.html"
         }
-      ]
+      ],
+      "genre": "Survival and looting",
+      "phone": true,
+      "multiplayer": true
     },
     {
       "title": "Top Down Mech",
@@ -3937,7 +3970,10 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Top%20Down%20Mech/Versions/v0.1.0/Top%20Down%20Mech.html"
         }
-      ]
+      ],
+      "genre": "Action, mechs and driving",
+      "phone": true,
+      "multiplayer": true
     },
     {
       "title": "ForgeGrid",
@@ -3963,7 +3999,8 @@
           "version": "v0.1.0",
           "href": "Games/ForgeGrid/Versions/v0.1.0/index.html"
         }
-      ]
+      ],
+      "genre": "Strategy and factories"
     },
     {
       "title": "CrowdRunner",
@@ -3988,7 +4025,9 @@
           "version": "v0.1.0",
           "href": "Games/CrowdRunner/Versions/v0.1.0/index.html"
         }
-      ]
+      ],
+      "genre": "Cozy and quick",
+      "phone": true
     },
     {
       "title": "Infection Cleaner",
@@ -4727,7 +4766,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Infection%20Cleaner/Versions/v0.1.0/Infection%20Cleaner.html"
         }
-      ]
+      ],
+      "genre": "Survival and looting",
+      "phone": true
     },
     {
       "title": "Dustborne",
@@ -4874,7 +4915,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Kenshilike/Versions/v0.1.0/Kenshilike.html"
         }
-      ]
+      ],
+      "genre": "Strategy and factories",
+      "phone": true
     },
     {
       "title": "Psst",
@@ -5051,7 +5094,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Hookpin%20Heist/Versions/v0.1.0/Hookpin%20Heist.html"
         }
-      ]
+      ],
+      "genre": "Puzzle",
+      "phone": true
     },
     {
       "title": "Chomp Tower",
@@ -5084,7 +5129,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Chomp%20Tower/Versions/v0.1.0/Chomp%20Tower.html"
         }
-      ]
+      ],
+      "genre": "Cozy and quick",
+      "phone": true
     },
     {
       "title": "Pour Decisions",
@@ -5180,7 +5227,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Pour%20Decisions/Versions/v0.1.0/Pour%20Decisions.html"
         }
-      ]
+      ],
+      "genre": "Puzzle",
+      "phone": true
     },
     {
       "title": "Gridlock Getaway",
@@ -5283,7 +5332,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Gridlock%20Getaway/Versions/v0.1.0/Gridlock%20Getaway.html"
         }
-      ]
+      ],
+      "genre": "Puzzle",
+      "phone": true
     },
     {
       "title": "Senpai Alert",
@@ -5618,7 +5669,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Senpai%20Alert/Versions/v0.1.0/Senpai%20Alert.html"
         }
-      ]
+      ],
+      "genre": "Strategy and factories",
+      "phone": true
     },
     {
       "title": "Valet Shuffle",
@@ -5805,7 +5858,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Valet%20Shuffle/Versions/v0.1.0/Valet%20Shuffle.html"
         }
-      ]
+      ],
+      "genre": "Puzzle",
+      "phone": true
     },
     {
       "title": "Iron Orders",
@@ -6152,7 +6207,10 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Iron%20Orders/Versions/v0.1.0/Iron%20Orders.html"
         }
-      ]
+      ],
+      "genre": "Strategy and factories",
+      "phone": true,
+      "multiplayer": true
     },
     {
       "title": "Siege Lines",
@@ -6375,7 +6433,10 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.0/Siege%20Lines.html"
         }
-      ]
+      ],
+      "genre": "Strategy and factories",
+      "phone": true,
+      "multiplayer": true
     },
     {
       "title": "Purrfect Snip",
@@ -6650,7 +6711,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Purrfect%20Snip/Versions/v0.1.0/Purrfect%20Snip.html"
         }
-      ]
+      ],
+      "genre": "Puzzle",
+      "phone": true
     },
     {
       "title": "Kawaii Annihilation",
@@ -7121,7 +7184,10 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.0/Kawaii%20Annihilation.html"
         }
-      ]
+      ],
+      "genre": "Strategy and factories",
+      "phone": true,
+      "multiplayer": true
     },
     {
       "title": "Pillow Fort Panic",
@@ -7682,7 +7748,10 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Pillow%20Fort%20Panic/Versions/v0.1.0/Pillow%20Fort%20Panic.html"
         }
-      ]
+      ],
+      "genre": "Strategy and factories",
+      "phone": true,
+      "starter": 3
     },
     {
       "title": "Gravy Boat",
@@ -7829,7 +7898,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Gravy%20Boat/Versions/v0.1.0/Gravy%20Boat.html"
         }
-      ]
+      ],
+      "genre": "Puzzle",
+      "phone": true
     },
     {
       "title": "Fire Mission",
@@ -7989,7 +8060,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Fire%20Mission/Versions/v0.1.0/Fire%20Mission.html"
         }
-      ]
+      ],
+      "genre": "Action, mechs and driving",
+      "phone": true
     },
     {
       "title": "Bunny Patch",
@@ -8032,7 +8105,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Bunny%20Patch/Versions/v0.1.0/Bunny%20Patch.html"
         }
-      ]
+      ],
+      "genre": "Puzzle",
+      "phone": true
     },
     {
       "title": "Starline Command",
@@ -8247,7 +8322,10 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Starline%20Command/Versions/v0.1.0/Starline%20Command.html"
         }
-      ]
+      ],
+      "genre": "Strategy and factories",
+      "phone": true,
+      "multiplayer": true
     },
     {
       "title": "Dead Aim",
@@ -8339,7 +8417,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Dead%20Aim/Versions/v0.1.0/Dead%20Aim.html"
         }
-      ]
+      ],
+      "genre": "Survival and looting",
+      "phone": true
     },
     {
       "title": "Hex Rails",
@@ -8439,7 +8519,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Hex%20Rails/Versions/v0.1.0/Hex%20Rails.html"
         }
-      ]
+      ],
+      "genre": "Puzzle",
+      "phone": true
     },
     {
       "title": "Bondwright",
@@ -8562,7 +8644,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Bondwright/Versions/v0.1.0/Bondwright.html"
         }
-      ]
+      ],
+      "genre": "Puzzle",
+      "phone": true
     },
     {
       "title": "Sprinkle Siege",
@@ -8650,7 +8734,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Sprinkle%20Siege/Versions/v0.1.0/Sprinkle%20Siege.html"
         }
-      ]
+      ],
+      "genre": "Strategy and factories",
+      "phone": true
     },
     {
       "title": "Mochi Pal",
@@ -8730,7 +8816,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Mochi%20Pal/Versions/v0.1.0/Mochi%20Pal.html"
         }
-      ]
+      ],
+      "genre": "Cozy and quick",
+      "phone": true
     },
     {
       "title": "Rummage",
@@ -9039,7 +9127,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.0/Rummage.html"
         }
-      ]
+      ],
+      "genre": "Survival and looting",
+      "phone": true
     },
     {
       "title": "Cold Start",
@@ -9207,7 +9297,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.0/Cold%20Start.html"
         }
-      ]
+      ],
+      "genre": "Action, mechs and driving",
+      "phone": true
     },
     {
       "title": "Board Up",
@@ -9272,7 +9364,8 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Board%20Up/Versions/v0.1.0/Board%20Up.html"
         }
-      ]
+      ],
+      "genre": "Survival and looting"
     },
     {
       "title": "Dumpling Den",
@@ -9300,7 +9393,9 @@
           "version": "v0.1.0",
           "href": "Games/Dumpling Den/Versions/v0.1.0/Dumpling Den.html"
         }
-      ]
+      ],
+      "genre": "Cozy and quick",
+      "phone": true
     },
     {
       "title": "Sir Puttington",
@@ -9404,7 +9499,10 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.1.0/Sir%20Puttington.html"
         }
-      ]
+      ],
+      "genre": "Cozy and quick",
+      "phone": true,
+      "multiplayer": true
     },
     {
       "title": "Lantern Riot",
@@ -9541,7 +9639,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.0/Lantern%20Riot.html"
         }
-      ]
+      ],
+      "genre": "Action, mechs and driving",
+      "phone": true
     },
     {
       "title": "This Side Up",
@@ -9606,7 +9706,8 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/This%20Side%20Up/Versions/v0.1.0/This%20Side%20Up.html"
         }
-      ]
+      ],
+      "genre": "Action, mechs and driving"
     },
     {
       "title": "Handle With Panic",
@@ -9867,7 +9968,10 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.0/Nailed%20Down.html"
         }
-      ]
+      ],
+      "genre": "Action, mechs and driving",
+      "phone": true,
+      "multiplayer": true
     },
     {
       "title": "Heavy Stride",
@@ -10009,7 +10113,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Heavy%20Stride/Versions/v0.1.0/Heavy%20Stride.html"
         }
-      ]
+      ],
+      "genre": "Action, mechs and driving",
+      "phone": true
     },
     {
       "title": "Three Knocks",
@@ -10066,7 +10172,9 @@
           "version": "v0.1.0",
           "href": "https://builds.joshdelgado.fyi/Games/Three%20Knocks/Versions/v0.1.0/Three%20Knocks.html"
         }
-      ]
+      ],
+      "genre": "Action, mechs and driving",
+      "starter": 4
     }
   ]
 }

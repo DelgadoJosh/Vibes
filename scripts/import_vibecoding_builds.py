@@ -199,6 +199,7 @@ def check(data):
                                  ("PNG screenshots: run scripts/shrink_images.py",
                                   any(i.endswith(".png") for i in p.get("images") or [])),
                                  ("placeholder description", p.get("description", "").endswith(", made in Godot.")),
+                                 ("no genre", p["kind"] == "game" and not p.get("genre")),
                                  ("no model", not p.get("model"))) if bad]
         if gaps:
             print(f"Card needs details: {p['title']} ({', '.join(gaps)}); see README#screenshots")

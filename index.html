@@ -240,6 +240,122 @@
         .no-match {
             color: #808080;
         }
+        /* "By type" layout: compact cards in groups. body.by-type is set by setLayout(). */
+        .classic-only, .types-only { display: block; }
+        .by-type .classic-only, body:not(.by-type) .types-only { display: none; }
+        .by-type .container { margin-top: 40px; }
+        .jump {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.4rem;
+            margin-top: 1rem;
+        }
+        .jump a, .more-filters summary, .flag-chip {
+            border: 1px solid #444;
+            background: none;
+            color: #b0b0b0;
+            border-radius: 999px;
+            padding: 0.3rem 0.8rem;
+            font-size: 0.85rem;
+            text-decoration: none;
+        }
+        .jump a:hover, .more-filters summary:hover, .flag-chip:hover {
+            border-color: #03dac6;
+            color: #03dac6;
+        }
+        .flag-chip[aria-pressed="true"] {
+            background-color: rgba(3, 218, 198, 0.15);
+            border-color: #03dac6;
+            color: #03dac6;
+        }
+        .more-filters { margin-top: 0.75rem; text-align: center; }
+        .more-filters summary { display: inline-block; cursor: pointer; }
+        .flags { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; margin-top: 0.75rem; }
+        .group { scroll-margin-top: 16px; }
+        .group h2 { margin-top: 40px; }
+        .group h2 small { color: #808080; font-size: 0.9rem; font-weight: 400; margin-left: 0.4rem; }
+        .tiles {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 14px;
+        }
+        /* Five starters: the first is double width until all five fit in one row. */
+        .tiles.starters .tile:first-child { grid-column: span 2; }
+        @media (min-width: 768px) { .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+        @media (min-width: 992px) {
+            .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+            .tiles.starters { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+            .tiles.starters .tile:first-child { grid-column: auto; }
+            .tiles.newest { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+        }
+        .tile {
+            background-color: #1e1e1e;
+            border-radius: 12px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+        }
+        .tile-open {
+            background: none;
+            border: none;
+            padding: 0;
+            color: inherit;
+            text-align: left;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+        .tile-open img { transition: opacity 0.15s; }
+        .tile-open:hover img { opacity: 0.8; }
+        .tile-name { display: block; color: #fff; font-weight: 500; margin-top: 8px; line-height: 1.25; }
+        .tile-open:hover .tile-name { color: #03dac6; }
+        .tile-text {
+            color: #b0b0b0;
+            font-size: 0.85rem;
+            line-height: 1.35;
+            margin-top: 4px;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+            overflow: hidden;
+        }
+        .tile .btn { margin-top: 10px; }
+        .tile-open:focus-visible, .tile .btn:focus-visible, .jump a:focus-visible,
+        .flag-chip:focus-visible, .more-filters summary:focus-visible {
+            outline: 2px solid #bb86fc;
+            outline-offset: 2px;
+        }
+        .details {
+            width: min(560px, calc(100vw - 24px));
+            max-height: calc(100dvh - 24px);
+            background-color: #1e1e1e;
+            color: #e0e0e0;
+            border: 1px solid #444;
+            border-radius: 12px;
+            padding: 0;
+        }
+        .details::backdrop { background-color: rgba(0, 0, 0, 0.7); }
+        .details .row { margin: 0; }
+        .details .row > * { width: 100%; padding: 0; margin: 0 !important; }
+        .details .card, .details .card:hover { transform: none; box-shadow: none; }
+        .details-close {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            z-index: 20;
+            width: 2.25rem;
+            height: 2.25rem;
+            border-radius: 50%;
+            border: none;
+            background-color: #121212;
+            color: #fff;
+            font-size: 1.3rem;
+            line-height: 1;
+        }
+        .details-close:hover { background-color: #bb86fc; color: #000; }
         .version-menu {
             max-height: 260px;
             overflow-y: auto;
@@ -255,27 +371,48 @@
 <body>
     <div class="container">
         <h1>Vibes</h1>
-        <div class="d-flex justify-content-center">
+        <div class="text-center mb-3">
+            <div class="btn-group btn-group-sm sort-toggle" role="group" aria-label="Page layout">
+                <button type="button" class="btn btn-outline-secondary" data-layout="classic">Classic layout</button>
+                <button type="button" class="btn btn-outline-secondary" data-layout="types">By type</button>
+            </div>
+        </div>
+        <div class="classic-only text-center">
             <div class="btn-group btn-group-sm sort-toggle" role="group" aria-label="Sort order">
                 <button type="button" class="btn btn-outline-secondary" data-sort="default">Default order</button>
                 <button type="button" class="btn btn-outline-secondary" data-sort="updated">Recently updated</button>
             </div>
         </div>
-        <div class="model-filter" id="model-filter" role="group" aria-label="Filter by model"></div>
+        <div id="model-spot"><div class="model-filter" id="model-filter" role="group" aria-label="Filter by model"></div></div>
         <div class="search-box">
             <input type="search" id="search" class="form-control form-control-sm" placeholder="Search games and apps (comma for several)" aria-label="Search games and apps by name" autocomplete="off">
         </div>
+        <div class="types-only">
+            <nav class="jump" id="jump" aria-label="Jump to a type"></nav>
+            <details class="more-filters" id="more-filters">
+                <summary id="more-label">More filters</summary>
+                <div class="flags" role="group" aria-label="Show only">
+                    <button type="button" class="flag-chip" data-flag="phone" aria-pressed="false">Works on phone</button>
+                    <button type="button" class="flag-chip" data-flag="multiplayer" aria-pressed="false">Multiplayer</button>
+                </div>
+            </details>
+        </div>
         <p class="text-center mt-3 mb-0"><a href="versions.html" class="link-accent">Version logs for every game</a></p>
-        <section>
+        <div class="types-only" id="groups"></div>
+        <section class="classic-only">
             <h2>Games</h2>
             <div class="row" id="games"></div>
         </section>
-        <section>
+        <section class="classic-only">
             <h2>Apps</h2>
             <div class="row" id="apps"></div>
         </section>
         <p class="footnote">"Opus" means the newest Opus model at the time it was made.</p>
     </div>
+    <dialog class="details" id="details" aria-label="Game details">
+        <button type="button" class="details-close" aria-label="Close">&times;</button>
+        <div class="row" id="details-body"></div>
+    </dialog>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
     <script>
         // All card content lives in games.json; scripts/import_godot_build.py keeps it up to date.
@@ -336,7 +473,7 @@
                     <div class="card-body d-flex flex-column">
                         ${gallery(p, i)}
                         <div class="d-flex justify-content-between align-items-center mb-2">
-                            <h5 class="card-title mb-0">${esc(p.title)}</h5>
+                            <h5 class="card-title mb-0">${esc(layout === "types" ? nameOf(p) : p.title)}</h5>
                             <div class="d-flex align-items-center gap-2 flex-shrink-0">
                                 ${p.model ? `<button class="info-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#${modelId}" aria-expanded="false" aria-controls="${modelId}" aria-label="Show model used" title="Model used">i</button>` : ""}
                                 <span class="badge rounded-pill">${esc(p.versions[0].version)}</span>
@@ -406,7 +543,10 @@
         function matchesSearch(p) {
             if (!searchTerms.length) return true;
             const title = searchKey(p.title || "");
-            return searchTerms.some(t => title.includes(t));
+            if (layout !== "types") return searchTerms.some(t => title.includes(t));
+            // By type, the type and description count too, from the start of a word ("rts" isn't in "alerts").
+            const more = " " + searchKey([p.shortName, groupOf(p), p.description].join(" ")).replace(/[^\p{L}\p{N}]+/gu, " ");
+            return searchTerms.some(t => title.includes(t) || more.includes(" " + t.replace(/[^\p{L}\p{N}]+/gu, " ")));
         }
         const searchInput = document.getElementById("search");
         searchInput.addEventListener("input", () => {
@@ -420,10 +560,130 @@
             }
         });
 
+        // "By type" layout. A game's group is its genre in games.json; one without a genre shows under OTHER.
+        const GROUPS = ["Puzzle", "Cozy and quick", "Strategy and factories", "Survival and looting", "Action, mechs and driving"];
+        const OTHER = "Not sorted yet";
+        const APPS = "Apps";
+        const NEWEST = 6;
+        const groupOf = p => p.kind === "app" || p.genre === APPS ? APPS : GROUPS.includes(p.genre) ? p.genre : OTHER;
+        const nameOf = p => p.shortName || p.title;
+        const byUpdated = (a, b) => (b.p.updated || "").localeCompare(a.p.updated || "") || b.i - a.i;
+        const flags = new Set();
+        let layout = "classic";
+
+        function tile({p, i}, {text = true} = {}) {
+            // Title menus look alike this small, so show the first gameplay shot (images are title first).
+            const image = (p.images && (p.images[1] || p.images[0])) || PLACEHOLDER;
+            return `<div class="tile">
+                <button type="button" class="tile-open" data-details="${i}" aria-haspopup="dialog">
+                    <img class="card-thumb w-100" src="${esc(image)}" alt="" loading="lazy">
+                    <span class="tile-name">${esc(nameOf(p))}</span>
+                    ${text ? `<span class="tile-text">${esc(p.description)}</span>` : `<span class="tile-text">${p.updated ? fmtDate(p.updated) : ""}</span>`}
+                </button>
+                <a href="${esc(p.versions[0].href)}" class="btn btn-primary btn-sm" aria-label="${p.kind === "app" ? "Open" : "Play"} ${esc(nameOf(p))}">${p.kind === "app" ? "Open" : "Play"}</a>
+            </div>`;
+        }
+
+        // Newest first, but games of one series stay together, at the place of the series' newest game.
+        function seriesTogether(list) {
+            const sorted = [...list].sort(byUpdated);
+            const key = x => x.p.series || "#" + x.i;
+            return [...new Set(sorted.map(key))].flatMap(k => sorted.filter(x => key(x) === k));
+        }
+
+        function renderTypes() {
+            const all = projects.map((p, i) => ({p, i})).filter(({p}) => !p.hidden);
+            const shown = all.filter(({p}) => !modelsOff.has(modelKey(p)) && [...flags].every(f => p[f]) && matchesSearch(p));
+            const section = (id, name, tiles, cls = "", count = "") => tiles
+                ? `<section class="group" id="${id}"><h2>${esc(name)}${count ? `<small>${count}</small>` : ""}</h2><div class="tiles ${cls}">${tiles}</div></section>` : "";
+            let html = "";
+            // The two top rows repeat games from the groups below, so they step aside while you narrow things down.
+            if (shown.length === all.length) {
+                const starters = all.filter(({p}) => p.starter).sort((a, b) => a.p.starter - b.p.starter);
+                const newest = all.filter(({p}) => groupOf(p) !== APPS && !p.starter).sort(byUpdated).slice(0, NEWEST);
+                html += section("start-here", "Start here", starters.map(x => tile(x)).join(""), "starters")
+                    + section("new", "New and updated", newest.map(x => tile(x, {text: false})).join(""), "newest");
+            }
+            const jumps = [];
+            for (const g of [...GROUPS, OTHER, APPS]) {
+                const list = seriesTogether(shown.filter(({p}) => groupOf(p) === g));
+                if (!list.length) continue;
+                const id = "type-" + slug(g);
+                html += section(id, g, list.map(x => tile(x)).join(""), "", list.length);
+                jumps.push(`<a href="#${id}">${esc(g)} (${list.length})</a>`);
+            }
+            document.getElementById("groups").innerHTML = html || '<p class="no-match mt-4 mb-0 text-center">Nothing matches your search and filters.</p>';
+            document.getElementById("jump").innerHTML = jumps.join("");
+            const on = flags.size + (modelsOff.size ? 1 : 0);
+            document.getElementById("more-label").textContent = "More filters" + (on ? ` (${on} on)` : "");
+        }
+
+        document.querySelectorAll("[data-flag]").forEach(b => b.addEventListener("click", () => {
+            const f = b.dataset.flag;
+            if (!flags.delete(f)) flags.add(f);
+            b.setAttribute("aria-pressed", flags.has(f));
+            render(currentSort);
+        }));
+
+        // A tile opens the full classic card in a dialog.
+        const details = document.getElementById("details");
+        document.getElementById("groups").addEventListener("click", e => {
+            const btn = e.target.closest("[data-details]");
+            if (!btn) return;
+            const i = Number(btn.dataset.details);
+            document.getElementById("details-body").innerHTML = card(projects[i], i);
+            details.setAttribute("aria-label", nameOf(projects[i]) + " details");
+            details.showModal();
+            details.scrollTop = 0;
+        });
+        details.addEventListener("click", e => {
+            if (e.target === details || e.target.closest(".details-close")) details.close();
+        });
+
+        // Emptied on close so the card's ids don't clash with the classic cards.
+        details.addEventListener("close", () => { document.getElementById("details-body").innerHTML = ""; });
+
+        // The layout is remembered per browser; ?layout=types or ?layout=classic in the link wins for that visit.
+        function setLayout(name) {
+            layout = name === "types" ? "types" : "classic";
+            const types = layout === "types";
+            document.body.classList.toggle("by-type", types);
+            document.querySelectorAll("[data-layout]").forEach(b => {
+                b.classList.toggle("active", b.dataset.layout === layout);
+                b.setAttribute("aria-pressed", b.dataset.layout === layout);
+            });
+            document.getElementById(types ? "more-filters" : "model-spot").append(document.getElementById("model-filter"));
+            searchInput.placeholder = types ? "Search names, types and descriptions" : "Search games and apps (comma for several)";
+            searchInput.setAttribute("aria-label", types ? "Search games and apps" : "Search games and apps by name");
+        }
+        function savedLayout() {
+            const asked = new URLSearchParams(location.search).get("layout");
+            if (asked) return asked;
+            try { return localStorage.getItem("vibes-layout"); } catch { return null; }
+        }
+        document.querySelectorAll("[data-layout]").forEach(b => b.addEventListener("click", () => {
+            try { localStorage.setItem("vibes-layout", b.dataset.layout); } catch {}
+            const url = new URL(location.href);
+            if (url.searchParams.has("layout")) {
+                url.searchParams.delete("layout");
+                history.replaceState(null, "", url);
+            }
+            setLayout(b.dataset.layout);
+            if (projects.length) render(currentSort);
+        }));
+        setLayout(savedLayout());
+
         let currentSort = "default";
         function render(sort) {
             currentSort = sort;
             renderFilter();
+            // Only the layout on screen is in the page, so cards' ids stay unique.
+            if (layout === "types") {
+                document.getElementById("games").innerHTML = document.getElementById("apps").innerHTML = "";
+                renderTypes();
+                return;
+            }
+            document.getElementById("groups").innerHTML = "";
             const list = projects.map((p, i) => ({p, i}));
             if (sort === "updated") {
                 list.sort((a, b) => (b.p.updated || "").localeCompare(a.p.updated || "") || a.i - b.i);
@@ -453,7 +713,7 @@
             .then(r => r.json())
             .then(data => { projects = data.projects; render(savedSort()); })
             .catch(() => {
-                document.getElementById("games").innerHTML =
+                document.getElementById(layout === "types" ? "groups" : "games").innerHTML =
                     '<p class="mt-4 text-center">Couldn\'t load games.json. If you opened this file directly, serve the folder instead: <code>python3 -m http.server</code></p>';
             });
     </script>
