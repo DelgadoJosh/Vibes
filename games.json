@@ -10189,6 +10189,34 @@
       ],
       "genre": "Action, mechs and driving",
       "starter": 4
+    },
+    {
+      "title": "Thin Air",
+      "kind": "game",
+      "folder": "Games/Thin Air",
+      "description": "Thin Air, made in Godot.",
+      "updated": "2026-12-28",
+      "model": "",
+      "context": "",
+      "images": [],
+      "versions": [
+        {
+          "version": "v0.1.3",
+          "href": "Games/Thin Air/Versions/v0.1.3/Thin Air.html"
+        },
+        {
+          "version": "v0.1.2",
+          "href": "Games/Thin Air/Versions/v0.1.2/Thin Air.html"
+        },
+        {
+          "version": "v0.1.1",
+          "href": "Games/Thin Air/Versions/v0.1.1/Thin Air.html"
+        },
+        {
+          "version": "v0.1.0",
+          "href": "https://builds.joshdelgado.fyi/Games/Thin%20Air/Versions/v0.1.0/Thin%20Air.html"
+        }
+      ]
     }
   ]
 }
