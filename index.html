@@ -281,13 +281,17 @@
             gap: 14px;
             margin-top: 14px;
         }
+        /* Nine starters fill their rows at every width: 2 across with a double first tile, 3 x 3, then 5 across with a double first tile. */
+        .tiles.starters .tile:first-child { grid-column: span 2; }
         @media (min-width: 768px) {
             .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-            /* Two or four across, so eight starters fill their rows at every width. */
-            .tiles.starters { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+            .tiles.starters .tile:first-child { grid-column: auto; }
         }
         @media (min-width: 992px) {
             .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+            .tiles.starters { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+            .tiles.starters .tile:first-child { grid-column: span 2; }
+            .tiles.starters .tile:first-child img { aspect-ratio: auto; flex: 1 1 0; height: 0; min-height: 0; }
             .tiles.newest { grid-template-columns: repeat(6, minmax(0, 1fr)); }
         }
         .tile {
