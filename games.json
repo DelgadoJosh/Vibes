@@ -1515,7 +1515,7 @@
       "genre": "Survival and looting",
       "phone": true,
       "multiplayer": true,
-      "starter": 2,
+      "starter": 7,
       "shortName": "Ashfall",
       "series": "Deadblock"
     },
@@ -7758,7 +7758,7 @@
       ],
       "genre": "Strategy and factories",
       "phone": true,
-      "starter": 3
+      "starter": 9
     },
     {
       "title": "Gravy Boat",
@@ -9654,7 +9654,7 @@
       ],
       "genre": "Action, mechs and driving",
       "phone": true,
-      "starter": 7
+      "starter": 2
     },
     {
       "title": "This Side Up",
@@ -10130,7 +10130,7 @@
       ],
       "genre": "Action, mechs and driving",
       "phone": true,
-      "starter": 9
+      "starter": 3
     },
     {
       "title": "Three Knocks",
