@@ -4027,7 +4027,8 @@
         }
       ],
       "genre": "Cozy and quick",
-      "phone": true
+      "phone": true,
+      "mobile": true
     },
     {
       "title": "Infection Cleaner",
@@ -5096,7 +5097,8 @@
         }
       ],
       "genre": "Puzzle",
-      "phone": true
+      "phone": true,
+      "mobile": true
     },
     {
       "title": "Chomp Tower",
@@ -5131,7 +5133,8 @@
         }
       ],
       "genre": "Cozy and quick",
-      "phone": true
+      "phone": true,
+      "mobile": true
     },
     {
       "title": "Pour Decisions",
@@ -5229,7 +5232,8 @@
         }
       ],
       "genre": "Puzzle",
-      "phone": true
+      "phone": true,
+      "mobile": true
     },
     {
       "title": "Gridlock Getaway",
@@ -5334,7 +5338,8 @@
         }
       ],
       "genre": "Puzzle",
-      "phone": true
+      "phone": true,
+      "mobile": true
     },
     {
       "title": "Senpai Alert",
@@ -5860,7 +5865,8 @@
         }
       ],
       "genre": "Puzzle",
-      "phone": true
+      "phone": true,
+      "mobile": true
     },
     {
       "title": "Iron Orders",
@@ -6713,7 +6719,8 @@
         }
       ],
       "genre": "Puzzle",
-      "phone": true
+      "phone": true,
+      "mobile": true
     },
     {
       "title": "Kawaii Annihilation",
@@ -7900,7 +7907,8 @@
         }
       ],
       "genre": "Puzzle",
-      "phone": true
+      "phone": true,
+      "mobile": true
     },
     {
       "title": "Fire Mission",
@@ -8107,7 +8115,8 @@
         }
       ],
       "genre": "Puzzle",
-      "phone": true
+      "phone": true,
+      "mobile": true
     },
     {
       "title": "Starline Command",
@@ -8818,7 +8827,8 @@
         }
       ],
       "genre": "Cozy and quick",
-      "phone": true
+      "phone": true,
+      "mobile": true
     },
     {
       "title": "Rummage",
@@ -9502,7 +9512,8 @@
       ],
       "genre": "Cozy and quick",
       "phone": true,
-      "multiplayer": true
+      "multiplayer": true,
+      "mobile": true
     },
     {
       "title": "Lantern Riot",

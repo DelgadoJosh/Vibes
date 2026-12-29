@@ -392,7 +392,7 @@
             <details class="more-filters" id="more-filters">
                 <summary id="more-label">More filters</summary>
                 <div class="flags" role="group" aria-label="Show only">
-                    <button type="button" class="flag-chip" data-flag="phone" aria-pressed="false">Works on phone</button>
+                    <button type="button" class="flag-chip" data-flag="phone" aria-pressed="false">Touch controls</button>
                     <button type="button" class="flag-chip" data-flag="multiplayer" aria-pressed="false">Multiplayer</button>
                 </div>
             </details>
@@ -545,7 +545,7 @@
             const title = searchKey(p.title || "");
             if (layout !== "types") return searchTerms.some(t => title.includes(t));
             // By type, the type and description count too, from the start of a word ("rts" isn't in "alerts").
-            const more = " " + searchKey([p.shortName, groupOf(p), p.description].join(" ")).replace(/[^\p{L}\p{N}]+/gu, " ");
+            const more = " " + searchKey([p.shortName, groupOf(p), p.mobile ? MOBILE : "", p.description].join(" ")).replace(/[^\p{L}\p{N}]+/gu, " ");
             return searchTerms.some(t => title.includes(t) || more.includes(" " + t.replace(/[^\p{L}\p{N}]+/gu, " ")));
         }
         const searchInput = document.getElementById("search");
@@ -564,6 +564,7 @@
         const GROUPS = ["Puzzle", "Cozy and quick", "Strategy and factories", "Survival and looting", "Action, mechs and driving"];
         const OTHER = "Not sorted yet";
         const APPS = "Apps";
+        const MOBILE = "Mobile friendly";  // An extra section: its games are in their own group too.
         const NEWEST = 6;
         const groupOf = p => p.kind === "app" || p.genre === APPS ? APPS : GROUPS.includes(p.genre) ? p.genre : OTHER;
         const nameOf = p => p.shortName || p.title;
@@ -597,14 +598,19 @@
             const section = (id, name, tiles, cls = "", count = "") => tiles
                 ? `<section class="group" id="${id}"><h2>${esc(name)}${count ? `<small>${count}</small>` : ""}</h2><div class="tiles ${cls}">${tiles}</div></section>` : "";
             let html = "";
-            // The two top rows repeat games from the groups below, so they step aside while you narrow things down.
+            const jumps = [];
+            // The top sections repeat games from the groups below, so they step aside while you narrow things down.
             if (shown.length === all.length) {
                 const starters = all.filter(({p}) => p.starter).sort((a, b) => a.p.starter - b.p.starter);
                 const newest = all.filter(({p}) => groupOf(p) !== APPS && !p.starter).sort(byUpdated).slice(0, NEWEST);
                 html += section("start-here", "Start here", starters.map(x => tile(x)).join(""), "starters")
                     + section("new", "New and updated", newest.map(x => tile(x, {text: false})).join(""), "newest");
+                const mobile = all.filter(({p}) => p.mobile).sort(byUpdated);
+                if (mobile.length) {
+                    html += section("mobile", MOBILE, mobile.map(x => tile(x)).join(""), "", mobile.length);
+                    jumps.push(`<a href="#mobile">${MOBILE} (${mobile.length})</a>`);
+                }
             }
-            const jumps = [];
             for (const g of [...GROUPS, OTHER, APPS]) {
                 const list = seriesTogether(shown.filter(({p}) => groupOf(p) === g));
                 if (!list.length) continue;
