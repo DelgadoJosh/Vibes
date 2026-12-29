@@ -3263,7 +3263,7 @@
       "genre": "Strategy and factories",
       "phone": true,
       "multiplayer": true,
-      "starter": 1
+      "starter": 4
     },
     {
       "title": "Multiplayer Tech Demo",
@@ -10237,7 +10237,7 @@
         }
       ],
       "genre": "Action, mechs and driving",
-      "starter": 4
+      "starter": 1
     },
     {
       "title": "Thin Air",
