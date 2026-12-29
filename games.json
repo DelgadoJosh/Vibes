@@ -9652,7 +9652,8 @@
         }
       ],
       "genre": "Action, mechs and driving",
-      "phone": true
+      "phone": true,
+      "starter": 7
     },
     {
       "title": "This Side Up",
@@ -9982,7 +9983,8 @@
       ],
       "genre": "Action, mechs and driving",
       "phone": true,
-      "multiplayer": true
+      "multiplayer": true,
+      "starter": 6
     },
     {
       "title": "Heavy Stride",

@@ -281,13 +281,17 @@
             gap: 14px;
             margin-top: 14px;
         }
-        /* Five starters: the first is double width until all five fit in one row. */
+        /* Sized for seven starters: the big first tile makes the rows come out even at every width. */
         .tiles.starters .tile:first-child { grid-column: span 2; }
-        @media (min-width: 768px) { .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+        @media (min-width: 768px) {
+            .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+            .tiles.starters .tile:first-child { grid-column: span 3; }
+        }
         @media (min-width: 992px) {
             .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
             .tiles.starters { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-            .tiles.starters .tile:first-child { grid-column: auto; }
+            .tiles.starters .tile:first-child { grid-column: span 2; grid-row: span 2; }
+            .tiles.starters .tile:first-child img { flex: 1; min-height: 0; }
             .tiles.newest { grid-template-columns: repeat(6, minmax(0, 1fr)); }
         }
         .tile {
