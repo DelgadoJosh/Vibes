@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Slipgrid</title>
+<meta name="description" content="A hands-on instrument for special relativity. Turn the crank to change your speed: events slide, light stays put.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-tab="learn" data-left="learn">
+<header id="top">
+  <img src="icon.svg" alt="" width="30" height="30"><h1>Slipgrid</h1><p>Turn space-time. Light stays put.</p>
+  <button id="b-settings">Settings</button>
+</header>
+
+<main id="stage">
+  <canvas id="globe" role="img" aria-label="Space-time globe: time runs up, space runs across"></canvas>
+  <input id="speed" type="range" min="-1.83" max="1.83" step="0.01" value="0" aria-label="Your speed">
+  <div id="you"><b id="y-speed">0</b><span id="y-way"></span><span id="y-gamma"></span></div>
+  <div id="acts"><button id="b-rest">At rest</button><button id="b-play">Play</button></div>
+  <p id="hint" hidden></p>
+</main>
+
+<nav id="tabs" aria-label="Panels">
+  <button data-go="learn">Lessons</button><button data-go="build">Build</button><button data-go="read">Readings</button><button data-go="show">Show</button>
+</nav>
+
+<aside id="left" class="panel">
+  <section data-tab="learn" aria-label="Lessons"><div id="learn"></div></section>
+  <section data-tab="build" aria-label="Build">
+    <div id="card" hidden><b id="card-name"></b><p id="card-note"></p></div>
+    <h2>Add to the globe</h2><div id="tools" class="grid2"></div>
+    <p id="tool-say" class="say"></p>
+    <h2>Ready-made setups</h2><div id="presets" class="chips"></div>
+    <h2>Edit</h2><div class="chips"><button id="b-undo">Undo</button><button id="b-redo">Redo</button><button id="b-clear">Clear all</button></div>
+    <h2>Share this scenario</h2>
+    <label class="field">Name<input id="sc-name" type="text" autocomplete="off" placeholder="Optional"></label>
+    <label class="field">What to look for<textarea id="sc-note" rows="3" placeholder="Optional: a hint for whoever opens it"></textarea></label>
+    <div class="chips"><button id="b-share">Copy a link</button><button id="b-export">Save to a file</button><button id="b-import">Open a file</button></div>
+    <p class="say">To open someone else’s, you can also drop the file here or paste their link.</p><input id="sc-file" type="file" accept=".json,application/json" hidden>
+  </section>
+</aside>
+<aside id="right" class="panel">
+  <section data-tab="read" aria-label="Readings"><h2 id="r-title">Readings</h2><div id="read"></div></section>
+  <section data-tab="show" aria-label="Show"><h2>Show on the globe</h2><div id="show"></div></section>
+</aside>
+
+<dialog id="settings" aria-labelledby="set-title">
+  <header><h2 id="set-title">Settings</h2><button class="icon" id="settings-close" aria-label="Close">×</button></header>
+  <div class="scroll">
+    <h3>Sound</h3><div id="s-sound"></div>
+    <h3>Display</h3><div id="s-display"></div>
+    <h3>Keys</h3><div id="s-play"></div><div id="s-keys"></div>
+    <h3>Version log</h3><div id="log"></div>
+    <button id="reset-all" class="danger">Reset all settings</button>
+  </div>
+</dialog>
+<div id="toast" role="status"></div><p id="live" class="unseen" aria-live="polite"></p>
+<script type="module" src="main.js"></script>
+</body>
+</html>
