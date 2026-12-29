@@ -10328,12 +10328,18 @@
     {
       "title": "Hold Till Dawn",
       "kind": "game",
+      "genre": "Strategy and factories",
       "folder": "Games/Hold Till Dawn",
-      "description": "Hold Till Dawn, made in Godot.",
+      "description": "A real-time strategy game in an infected valley. Hordes come from every nest at night, and the sun burns them at dawn, so by day you build, rescue survivors and lead squads out to burn nests, and get home before dark.",
       "updated": "2026-12-28",
-      "model": "",
+      "model": "Opus 5.6",
       "context": "",
-      "images": [],
+      "images": [
+        "Images/Hold Till Dawn Title Screenshot 2026-12-28 234500.webp",
+        "Images/Hold Till Dawn In Game 1 Screenshot 2026-12-28 234500.webp",
+        "Images/Hold Till Dawn In Game 2 Screenshot 2026-12-28 234500.webp",
+        "Images/Hold Till Dawn In Game 3 Screenshot 2026-12-28 234500.webp"
+      ],
       "versions": [
         {
           "version": "v0.1.6",
