@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tube Guy Simulator</title>
+<meta name="description" content="A physics simulator of the inflatable tube guy outside a car dealership.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="3D view of an inflatable tube guy at a car dealership"></canvas>
+
+<div id="ui">
+  <section id="gauges" aria-label="Live readings">
+    <div><span>Pressure</span><b id="g-p">0</b><i>Pa</i></div>
+    <div><span>Airflow</span><b id="g-q">0</b><i>m³/s</i></div>
+    <div><span>Head height</span><b id="g-h">0</b><i>m</i></div>
+    <canvas id="trace" width="440" height="88" aria-hidden="true"></canvas>
+  </section>
+
+  <aside id="panel" aria-label="Controls">
+    <header><h1>Tube Guy Simulator</h1><button id="panel-close" class="icon" aria-label="Hide controls">×</button></header>
+    <div class="scroll">
+      <h2>Setups</h2><div id="presets" class="chips"></div>
+      <h2>Air</h2><div id="s-air"></div>
+      <h2>Tube guy</h2><div id="s-body"></div>
+      <h2>Weather</h2><div id="s-weather"></div>
+      <h2>Look</h2>
+      <div class="row"><span>Fabric</span><div id="colors" class="swatches"></div></div>
+      <div class="row"><span>Trim</span><div id="trims" class="swatches"></div></div>
+      <div class="row"><span>Face</span><div id="faces" class="chips"></div></div>
+      <div class="row"><span>How many</span><div id="counts" class="chips"></div></div>
+      <div class="row"><span>Time</span><div id="times" class="chips"></div></div>
+    </div>
+  </aside>
+
+  <nav id="bar" aria-label="Actions">
+    <button id="b-fan" class="primary"></button>
+    <button id="b-gust">Gust</button>
+    <button id="b-slow">Slow-mo</button>
+    <button id="b-xray">Air pressure</button>
+    <button id="b-reset">Stand up</button>
+    <button id="b-panel">Controls</button>
+    <button id="b-settings">Settings</button>
+  </nav>
+  <p id="hint">Drag the tube guy to pull him around. Click to poke. Drag the background to look around.</p>
+</div>
+<button id="b-show" hidden>Show controls</button>
+<div id="toast" role="status"></div>
+
+<dialog id="settings">
+  <header><h2>Settings</h2><button class="icon" id="settings-close" aria-label="Close">×</button></header>
+  <div class="scroll">
+    <h3>Sound</h3><div id="s-sound"></div>
+    <h3>Display</h3><div id="s-display"></div>
+    <h3>Keys</h3><div id="s-keys"></div>
+    <h3>Version log</h3><div id="log"></div>
+    <button id="reset-all" class="danger">Reset all settings</button>
+  </div>
+</dialog>
+<div id="fail" hidden><p></p></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1670,6 +1670,10 @@
       ],
       "versions": [
         {
+          "version": "v0.1.1",
+          "href": "Apps/Tube Guy Simulator/v0.1.1/index.html"
+        },
+        {
           "version": "v0.1.0",
           "href": "Apps/Tube Guy Simulator/v0.1.0/index.html"
         }
