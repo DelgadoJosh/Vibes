@@ -12,8 +12,8 @@ folder is removed from the repo. Engines/ is uploaded too, so each build's relat
 
 Without --apply it only prints the plan. With --apply it uploads (rclone, keys from the Keychain
 via r2_env.sh), checks every upload, and only then rewrites games.json, `git rm`s the folders and
-rebuilds version_logs.json. It never deletes from R2, never commits and never pushes. It exits 1
-if the site would be over SIZE_LIMIT_MB afterwards.
+rebuilds version_logs.json. It never deletes from R2, never commits and never pushes. It warns
+when the site would be over SIZE_WARN_MB afterwards, and exits 1 over SIZE_LIMIT_MB.
 
 GAME filters by project title or folder name (case-insensitive). --verify checks that every
 relative href exists and that a sample of R2 hrefs answers 200. Settings: scripts/r2_config.json.
@@ -34,7 +34,8 @@ VIBES = Path(__file__).resolve().parent.parent
 GAMES_JSON = VIBES / "games.json"
 CONFIG = VIBES / "scripts" / "r2_config.json"
 ENV_SH = VIBES / "scripts" / "r2_env.sh"
-KEEP_NEWEST = 10
+KEEP_NEWEST = 3  # was 10 until 2026-12-28, when 48 games x 10 builds had filled the site to 885 MB
+SIZE_WARN_MB = 750
 SIZE_LIMIT_MB = 900
 CACHE_HEADER = "Cache-Control: public, max-age=31536000, immutable"
 FOLDER_RE = re.compile(r"^(Games/[^/]+/Versions/[^/]+)/")
@@ -187,6 +188,9 @@ def main():
     if after > SIZE_LIMIT_MB * 1e6:
         print(f"Site would be {mb(after)}, over {SIZE_LIMIT_MB} MB. Don't push.")
         return 1
+    if after > SIZE_WARN_MB * 1e6:
+        print(f"WARNING: Vibes is at {mb(after)}; publishing stops at {SIZE_LIMIT_MB} MB. Tell Josh, and see "
+              "../VibeCoding/docs/vibes-hosting.md#second-squeeze-2026-12-28 for ways to shrink it.")
     return 0 if ok else 1
 
 

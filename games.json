@@ -9,9 +9,9 @@
       "model": "Gemini 3.1 Pro",
       "context": "Built as a proof of concept.",
       "images": [
-        "Images/Puyos Revenge Title Screenshot 2026-10-08 182518.png",
-        "Images/Puyos Revenge In Game 1 Screenshot 2026-10-08 182528.png",
-        "Images/Puyos Revenge In Game 2 Screenshot 2026-10-08 182541.png"
+        "Images/Puyos Revenge Title Screenshot 2026-10-08 182518.webp",
+        "Images/Puyos Revenge In Game 1 Screenshot 2026-10-08 182528.webp",
+        "Images/Puyos Revenge In Game 2 Screenshot 2026-10-08 182541.webp"
       ],
       "historyPage": "puyos_revenge_versions.html",
       "versions": [
@@ -26,6 +26,14 @@
         {
           "version": "v1.0.2",
           "href": "Games/Puyo's Revenge/Versions/v1.0.2/Godot Inventory Manager v1.0.2.html"
+        },
+        {
+          "version": "v1.0.1",
+          "href": "https://builds.joshdelgado.fyi/Games/Puyo%27s%20Revenge/Versions/v1.0.1/Godot%20Inventory%20Manager%20v1.0.1.html"
+        },
+        {
+          "version": "v1.0.0",
+          "href": "https://builds.joshdelgado.fyi/Games/Puyo%27s%20Revenge/Versions/v1.0.0/Godot%20Inventory%20Manager%20v1.0.0.html"
         }
       ]
     },
@@ -38,8 +46,8 @@
       "model": "Gemini 3.1 Pro",
       "context": "",
       "images": [
-        "Images/Dangerous Delivery Driver Title Screenshot 2026-10-08 182750.png",
-        "Images/Dangerous Delivery Driver In Game Screenshot 2026-10-08 182802.png"
+        "Images/Dangerous Delivery Driver Title Screenshot 2026-10-08 182750.webp",
+        "Images/Dangerous Delivery Driver In Game Screenshot 2026-10-08 182802.webp"
       ],
       "versions": [
         {
@@ -57,8 +65,8 @@
       "model": "Opus 5",
       "context": "",
       "images": [
-        "Images/Time Keeper Title Screenshot 2026-10-08 182840.png",
-        "Images/Time Keeper In Game Screenshot 2026-10-08 182852.png"
+        "Images/Time Keeper Title Screenshot 2026-10-08 182840.webp",
+        "Images/Time Keeper In Game Screenshot 2026-10-08 182852.webp"
       ],
       "versions": [
         {
@@ -81,19 +89,19 @@
         },
         {
           "version": "v0.4.3",
-          "href": "Games/Time Keeper/Versions/v0.4.3/index.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Time%20Keeper/Versions/v0.4.3/index.html"
         },
         {
           "version": "v0.4.2",
-          "href": "Games/Time Keeper/Versions/v0.4.2/index.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Time%20Keeper/Versions/v0.4.2/index.html"
         },
         {
           "version": "v0.4.1",
-          "href": "Games/Time Keeper/Versions/v0.4.1/index.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Time%20Keeper/Versions/v0.4.1/index.html"
         },
         {
           "version": "v0.4.0",
-          "href": "Games/Time Keeper/Versions/v0.4.0/index.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Time%20Keeper/Versions/v0.4.0/index.html"
         },
         {
           "version": "v0.3.0",
@@ -118,8 +126,8 @@
       "model": "Opus (likely 5)",
       "context": "",
       "images": [
-        "Images/Deadblock Title Screenshot 2026-10-08 182927.png",
-        "Images/Deadblock In Game Screenshot 2026-10-08 182936.png"
+        "Images/Deadblock Title Screenshot 2026-10-08 182927.webp",
+        "Images/Deadblock In Game Screenshot 2026-10-08 182936.webp"
       ],
       "versions": [
         {
@@ -136,7 +144,7 @@
         },
         {
           "version": "v0.1.1",
-          "href": "Games/Deadblock/Versions/v0.1.1/Deadblock — Open World Survival.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Deadblock/Versions/v0.1.1/Deadblock%20%E2%80%94%20Open%20World%20Survival.html"
         }
       ]
     },
@@ -149,8 +157,8 @@
       "model": "GPT 6 Astra",
       "context": "Made to test GPT 6 Astra's 3D abilities.",
       "images": [
-        "Images/Deadblock 3D Title Screenshot 2026-10-08 183014.png",
-        "Images/Deadblock 3D In Game Screenshot 2026-10-08 183026.png"
+        "Images/Deadblock 3D Title Screenshot 2026-10-08 183014.webp",
+        "Images/Deadblock 3D In Game Screenshot 2026-10-08 183026.webp"
       ],
       "versions": [
         {
@@ -167,15 +175,15 @@
         },
         {
           "version": "v0.1.2",
-          "href": "Games/Deadblock 3D/Versions/v0.1.2/Deadblock 3D — The Quiet After.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D/Versions/v0.1.2/Deadblock%203D%20%E2%80%94%20The%20Quiet%20After.html"
         },
         {
           "version": "v0.1.1",
-          "href": "Games/Deadblock 3D/Versions/v0.1.1/Deadblock 3D — The Quiet After.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D/Versions/v0.1.1/Deadblock%203D%20%E2%80%94%20The%20Quiet%20After.html"
         },
         {
           "version": "v0.1.0",
-          "href": "Games/Deadblock 3D/Versions/v0.1.0/v0.1.0/Deadblock 3D — The Quiet After.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D/Versions/v0.1.0/v0.1.0/Deadblock%203D%20%E2%80%94%20The%20Quiet%20After.html"
         }
       ]
     },
@@ -188,13 +196,13 @@
       "model": "Opus 5.5",
       "context": "Made to test Opus 5.5's 3D abilities.",
       "images": [
-        "Images/Deadblock 3D 2 Title Screenshot 2026-10-08 183154.png",
-        "Images/Deadblock 3D 2 In Game Screenshot 2026-10-08 183618.png",
-        "Images/Deadblock 3D 2 In Game 2 Screenshot 2026-10-08 183713.png",
-        "Images/Deadblock 3D 2 In Game 3 Screenshot 2026-10-08 184026.png",
-        "Images/Deadblock 3D 2 In Game 4 Screenshot 2026-10-08 184035.png",
-        "Images/Deadblock 3D 2 In Game 5 Screenshot 2026-10-08 184048.png",
-        "Images/Deadblock 3D 2 In Game 6 Screenshot 2026-10-08 184202.png"
+        "Images/Deadblock 3D 2 Title Screenshot 2026-10-08 183154.webp",
+        "Images/Deadblock 3D 2 In Game Screenshot 2026-10-08 183618.webp",
+        "Images/Deadblock 3D 2 In Game 2 Screenshot 2026-10-08 183713.webp",
+        "Images/Deadblock 3D 2 In Game 3 Screenshot 2026-10-08 184026.webp",
+        "Images/Deadblock 3D 2 In Game 4 Screenshot 2026-10-08 184035.webp",
+        "Images/Deadblock 3D 2 In Game 5 Screenshot 2026-10-08 184048.webp",
+        "Images/Deadblock 3D 2 In Game 6 Screenshot 2026-10-08 184202.webp"
       ],
       "versions": [
         {
@@ -211,31 +219,31 @@
         },
         {
           "version": "v0.13.224",
-          "href": "Games/Deadblock 3D 2 - Ashfall/Versions/v0.13.224/Deadblock 3D 2 — Ashfall.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D%202%20-%20Ashfall/Versions/v0.13.224/Deadblock%203D%202%20%E2%80%94%20Ashfall.html"
         },
         {
           "version": "v0.13.223",
-          "href": "Games/Deadblock 3D 2 - Ashfall/Versions/v0.13.223/Deadblock 3D 2 — Ashfall.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D%202%20-%20Ashfall/Versions/v0.13.223/Deadblock%203D%202%20%E2%80%94%20Ashfall.html"
         },
         {
           "version": "v0.13.222",
-          "href": "Games/Deadblock 3D 2 - Ashfall/Versions/v0.13.222/Deadblock 3D 2 — Ashfall.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D%202%20-%20Ashfall/Versions/v0.13.222/Deadblock%203D%202%20%E2%80%94%20Ashfall.html"
         },
         {
           "version": "v0.13.221",
-          "href": "Games/Deadblock 3D 2 - Ashfall/Versions/v0.13.221/Deadblock 3D 2 — Ashfall.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D%202%20-%20Ashfall/Versions/v0.13.221/Deadblock%203D%202%20%E2%80%94%20Ashfall.html"
         },
         {
           "version": "v0.13.220",
-          "href": "Games/Deadblock 3D 2 - Ashfall/Versions/v0.13.220/Deadblock 3D 2 — Ashfall.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D%202%20-%20Ashfall/Versions/v0.13.220/Deadblock%203D%202%20%E2%80%94%20Ashfall.html"
         },
         {
           "version": "v0.13.219",
-          "href": "Games/Deadblock 3D 2 - Ashfall/Versions/v0.13.219/Deadblock 3D 2 — Ashfall.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D%202%20-%20Ashfall/Versions/v0.13.219/Deadblock%203D%202%20%E2%80%94%20Ashfall.html"
         },
         {
           "version": "v0.13.218",
-          "href": "Games/Deadblock 3D 2 - Ashfall/Versions/v0.13.218/Deadblock 3D 2 — Ashfall.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D%202%20-%20Ashfall/Versions/v0.13.218/Deadblock%203D%202%20%E2%80%94%20Ashfall.html"
         },
         {
           "version": "v0.13.217",
@@ -1504,8 +1512,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Potion Maker Title Screenshot 2026-10-08 184358.png",
-        "Images/Potion Maker In Game Screenshot 2026-10-08 184436.png"
+        "Images/Potion Maker Title Screenshot 2026-10-08 184358.webp",
+        "Images/Potion Maker In Game Screenshot 2026-10-08 184436.webp"
       ],
       "versions": [
         {
@@ -1522,31 +1530,31 @@
         },
         {
           "version": "v0.1.23",
-          "href": "Games/Potion Maker/Versions/v0.1.23/Potion Maker.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Potion%20Maker/Versions/v0.1.23/Potion%20Maker.html"
         },
         {
           "version": "v0.1.22",
-          "href": "Games/Potion Maker/Versions/v0.1.22/Potion Maker.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Potion%20Maker/Versions/v0.1.22/Potion%20Maker.html"
         },
         {
           "version": "v0.1.21",
-          "href": "Games/Potion Maker/Versions/v0.1.21/Potion Maker.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Potion%20Maker/Versions/v0.1.21/Potion%20Maker.html"
         },
         {
           "version": "v0.1.20",
-          "href": "Games/Potion Maker/Versions/v0.1.20/Potion Maker.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Potion%20Maker/Versions/v0.1.20/Potion%20Maker.html"
         },
         {
           "version": "v0.1.19",
-          "href": "Games/Potion Maker/Versions/v0.1.19/Potion Maker.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Potion%20Maker/Versions/v0.1.19/Potion%20Maker.html"
         },
         {
           "version": "v0.1.18",
-          "href": "Games/Potion Maker/Versions/v0.1.18/Potion Maker.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Potion%20Maker/Versions/v0.1.18/Potion%20Maker.html"
         },
         {
           "version": "v0.1.17",
-          "href": "Games/Potion Maker/Versions/v0.1.17/Potion Maker.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Potion%20Maker/Versions/v0.1.17/Potion%20Maker.html"
         },
         {
           "version": "v0.1.16",
@@ -1627,7 +1635,7 @@
       "model": "Muse Spark 1.3",
       "context": "",
       "images": [
-        "Images/Dead City Survival In Game Screenshot 2026-10-08 184558.png"
+        "Images/Dead City Survival In Game Screenshot 2026-10-08 184558.webp"
       ],
       "versions": [
         {
@@ -1644,7 +1652,7 @@
         },
         {
           "version": "v0.1.0",
-          "href": "Games/Dead City Survival/Versions/v0.1.0/index.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dead%20City%20Survival/Versions/v0.1.0/index.html"
         }
       ]
     },
@@ -1657,8 +1665,8 @@
       "model": "Claude Opus 5.6",
       "context": "Wanted a realistic simulator of the waving, flopping tube guys in front of car dealerships.",
       "images": [
-        "Images/Tube Guy Simulator Title Screenshot 2026-12-28.png",
-        "Images/Tube Guy Simulator In Use Screenshot 2026-12-28.png"
+        "Images/Tube Guy Simulator Title Screenshot 2026-12-28.webp",
+        "Images/Tube Guy Simulator In Use Screenshot 2026-12-28.webp"
       ],
       "versions": [
         {
@@ -1676,7 +1684,7 @@
       "model": "Opus (likely 4.8)",
       "context": "",
       "images": [
-        "Images/Dnd Turn Manager Title Screenshot 2026-10-08 184628.png"
+        "Images/Dnd Turn Manager Title Screenshot 2026-10-08 184628.webp"
       ],
       "versions": [
         {
@@ -1698,7 +1706,7 @@
       "model": "Claude Opus 5.5",
       "context": "Wanted the Initiative Tracker's DM and player views for the rest of the game: stats, HP and loot, in a file format that isn't locked in.",
       "images": [
-        "Images/Dnd Party Manager Title Screenshot 2026-10-26.png"
+        "Images/Dnd Party Manager Title Screenshot 2026-10-26.webp"
       ],
       "versions": [
         {
@@ -1720,7 +1728,7 @@
       "model": "Muse Spark 1.3 (v0.1.0–v0.1.3); Muse Spark 1.3 + Muse Wonder (v0.1.4+)",
       "context": "",
       "images": [
-        "Images/BeltAndSteam In Game Screenshot 2026-10-08 184752.png"
+        "Images/BeltAndSteam In Game Screenshot 2026-10-08 184752.webp"
       ],
       "versions": [
         {
@@ -1737,27 +1745,27 @@
         },
         {
           "version": "v0.1.5",
-          "href": "Games/BeltAndSteam/Versions/v0.1.5/index.html"
+          "href": "https://builds.joshdelgado.fyi/Games/BeltAndSteam/Versions/v0.1.5/index.html"
         },
         {
           "version": "v0.1.4",
-          "href": "Games/BeltAndSteam/Versions/v0.1.4/index.html"
+          "href": "https://builds.joshdelgado.fyi/Games/BeltAndSteam/Versions/v0.1.4/index.html"
         },
         {
           "version": "v0.1.3",
-          "href": "Games/BeltAndSteam/Versions/v0.1.3/index.html"
+          "href": "https://builds.joshdelgado.fyi/Games/BeltAndSteam/Versions/v0.1.3/index.html"
         },
         {
           "version": "v0.1.2",
-          "href": "Games/BeltAndSteam/Versions/v0.1.2/index.html"
+          "href": "https://builds.joshdelgado.fyi/Games/BeltAndSteam/Versions/v0.1.2/index.html"
         },
         {
           "version": "v0.1.1",
-          "href": "Games/BeltAndSteam/Versions/v0.1.1/index.html"
+          "href": "https://builds.joshdelgado.fyi/Games/BeltAndSteam/Versions/v0.1.1/index.html"
         },
         {
           "version": "v0.1.0",
-          "href": "Games/BeltAndSteam/Versions/v0.1.0/index.html"
+          "href": "https://builds.joshdelgado.fyi/Games/BeltAndSteam/Versions/v0.1.0/index.html"
         }
       ]
     },
@@ -1770,7 +1778,7 @@
       "model": "Muse Spark 1.3",
       "context": "",
       "images": [
-        "Images/Dead City Survival 2D Screenshot 2026-10-08 184922.png"
+        "Images/Dead City Survival 2D Screenshot 2026-10-08 184922.webp"
       ],
       "versions": [
         {
@@ -1792,8 +1800,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Bloomworks Title Screenshot 2026-10-10 083118.png",
-        "Images/Bloomworks In Game Screenshot 2026-10-10 014450.png"
+        "Images/Bloomworks Title Screenshot 2026-10-10 083118.webp",
+        "Images/Bloomworks In Game Screenshot 2026-10-10 014450.webp"
       ],
       "versions": [
         {
@@ -1810,31 +1818,31 @@
         },
         {
           "version": "v0.1.353",
-          "href": "Games/Bloomworks/Versions/v0.1.353/Bloomworks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.353/Bloomworks.html"
         },
         {
           "version": "v0.1.352",
-          "href": "Games/Bloomworks/Versions/v0.1.352/Bloomworks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.352/Bloomworks.html"
         },
         {
           "version": "v0.1.351",
-          "href": "Games/Bloomworks/Versions/v0.1.351/Bloomworks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.351/Bloomworks.html"
         },
         {
           "version": "v0.1.350",
-          "href": "Games/Bloomworks/Versions/v0.1.350/Bloomworks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.350/Bloomworks.html"
         },
         {
           "version": "v0.1.349",
-          "href": "Games/Bloomworks/Versions/v0.1.349/Bloomworks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.349/Bloomworks.html"
         },
         {
           "version": "v0.1.348",
-          "href": "Games/Bloomworks/Versions/v0.1.348/Bloomworks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.348/Bloomworks.html"
         },
         {
           "version": "v0.1.347",
-          "href": "Games/Bloomworks/Versions/v0.1.347/Bloomworks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.347/Bloomworks.html"
         },
         {
           "version": "v0.1.346",
@@ -3235,7 +3243,7 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Multiplayer Tech Demo In Game Screenshot 2026-10-10 192807.png"
+        "Images/Multiplayer Tech Demo In Game Screenshot 2026-10-10 192807.webp"
       ],
       "versions": [
         {
@@ -3252,15 +3260,15 @@
         },
         {
           "version": "v0.1.2",
-          "href": "Games/Multiplayer Tech Demo/Versions/v0.1.2/WebRTC Zombies.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Multiplayer%20Tech%20Demo/Versions/v0.1.2/WebRTC%20Zombies.html"
         },
         {
           "version": "v0.1.1",
-          "href": "Games/Multiplayer Tech Demo/Versions/v0.1.1/WebRTC Zombies.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Multiplayer%20Tech%20Demo/Versions/v0.1.1/WebRTC%20Zombies.html"
         },
         {
           "version": "v0.1.0",
-          "href": "Games/Multiplayer Tech Demo/Versions/v0.1.0/WebRTC Zombies.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Multiplayer%20Tech%20Demo/Versions/v0.1.0/WebRTC%20Zombies.html"
         }
       ]
     },
@@ -3273,9 +3281,9 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Honk Raid Title Screenshot 2026-10-17 231606.png",
-        "Images/Honk Raid In Game 1 Screenshot 2026-10-17 231633.png",
-        "Images/Honk Raid In Game 2 Screenshot 2026-10-17 231644.png"
+        "Images/Honk Raid Title Screenshot 2026-10-17 231606.webp",
+        "Images/Honk Raid In Game 1 Screenshot 2026-10-17 231633.webp",
+        "Images/Honk Raid In Game 2 Screenshot 2026-10-17 231644.webp"
       ],
       "versions": [
         {
@@ -3292,31 +3300,31 @@
         },
         {
           "version": "v0.1.86",
-          "href": "Games/Honk Raid/Versions/v0.1.86/Honk Raid.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Honk%20Raid/Versions/v0.1.86/Honk%20Raid.html"
         },
         {
           "version": "v0.1.85",
-          "href": "Games/Honk Raid/Versions/v0.1.85/Honk Raid.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Honk%20Raid/Versions/v0.1.85/Honk%20Raid.html"
         },
         {
           "version": "v0.1.84",
-          "href": "Games/Honk Raid/Versions/v0.1.84/Honk Raid.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Honk%20Raid/Versions/v0.1.84/Honk%20Raid.html"
         },
         {
           "version": "v0.1.83",
-          "href": "Games/Honk Raid/Versions/v0.1.83/Honk Raid.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Honk%20Raid/Versions/v0.1.83/Honk%20Raid.html"
         },
         {
           "version": "v0.1.82",
-          "href": "Games/Honk Raid/Versions/v0.1.82/Honk Raid.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Honk%20Raid/Versions/v0.1.82/Honk%20Raid.html"
         },
         {
           "version": "v0.1.81",
-          "href": "Games/Honk Raid/Versions/v0.1.81/Honk Raid.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Honk%20Raid/Versions/v0.1.81/Honk%20Raid.html"
         },
         {
           "version": "v0.1.80",
-          "href": "Games/Honk Raid/Versions/v0.1.80/Honk Raid.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Honk%20Raid/Versions/v0.1.80/Honk%20Raid.html"
         },
         {
           "version": "v0.1.79",
@@ -3649,8 +3657,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Top Down Mech Title Screenshot 2026-10-17 231932.png",
-        "Images/Top Down Mech In Game 1 Screenshot 2026-10-17 232822.png"
+        "Images/Top Down Mech Title Screenshot 2026-10-17 231932.webp",
+        "Images/Top Down Mech In Game 1 Screenshot 2026-10-17 232822.webp"
       ],
       "versions": [
         {
@@ -3667,31 +3675,31 @@
         },
         {
           "version": "v0.1.64",
-          "href": "Games/Top Down Mech/Versions/v0.1.64/Top Down Mech.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Top%20Down%20Mech/Versions/v0.1.64/Top%20Down%20Mech.html"
         },
         {
           "version": "v0.1.63",
-          "href": "Games/Top Down Mech/Versions/v0.1.63/Top Down Mech.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Top%20Down%20Mech/Versions/v0.1.63/Top%20Down%20Mech.html"
         },
         {
           "version": "v0.1.62",
-          "href": "Games/Top Down Mech/Versions/v0.1.62/Top Down Mech.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Top%20Down%20Mech/Versions/v0.1.62/Top%20Down%20Mech.html"
         },
         {
           "version": "v0.1.61",
-          "href": "Games/Top Down Mech/Versions/v0.1.61/Top Down Mech.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Top%20Down%20Mech/Versions/v0.1.61/Top%20Down%20Mech.html"
         },
         {
           "version": "v0.1.60",
-          "href": "Games/Top Down Mech/Versions/v0.1.60/Top Down Mech.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Top%20Down%20Mech/Versions/v0.1.60/Top%20Down%20Mech.html"
         },
         {
           "version": "v0.1.59",
-          "href": "Games/Top Down Mech/Versions/v0.1.59/Top Down Mech.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Top%20Down%20Mech/Versions/v0.1.59/Top%20Down%20Mech.html"
         },
         {
           "version": "v0.1.58",
-          "href": "Games/Top Down Mech/Versions/v0.1.58/Top Down Mech.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Top%20Down%20Mech/Versions/v0.1.58/Top%20Down%20Mech.html"
         },
         {
           "version": "v0.1.57",
@@ -3936,7 +3944,7 @@
       "model": "Muse Wonder",
       "context": "",
       "images": [
-        "Images/ForgeGrid In Game 1 Screenshot 2026-10-17 232932.png"
+        "Images/ForgeGrid In Game 1 Screenshot 2026-10-17 232932.webp"
       ],
       "versions": [
         {
@@ -3962,10 +3970,10 @@
       "model": "Muse Wonder",
       "context": "",
       "images": [
-        "Images/CrowdRunner Title Screenshot 2026-10-17 233056.png",
-        "Images/CrowdRunner In Game 1 Screenshot 2026-10-17 233104.png",
-        "Images/CrowdRunner In Game 2 Screenshot 2026-10-17 233140.png",
-        "Images/CrowdRunner In Game 3 Screenshot 2026-10-17 233238.png"
+        "Images/CrowdRunner Title Screenshot 2026-10-17 233056.webp",
+        "Images/CrowdRunner In Game 1 Screenshot 2026-10-17 233104.webp",
+        "Images/CrowdRunner In Game 2 Screenshot 2026-10-17 233140.webp",
+        "Images/CrowdRunner In Game 3 Screenshot 2026-10-17 233238.webp"
       ],
       "versions": [
         {
@@ -3987,8 +3995,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Infection Cleaner Title Screenshot 2026-11-06 081919.png",
-        "Images/Infection Cleaner In Game Screenshot 2026-11-06 082003.png"
+        "Images/Infection Cleaner Title Screenshot 2026-11-06 081919.webp",
+        "Images/Infection Cleaner In Game Screenshot 2026-11-06 082003.webp"
       ],
       "versions": [
         {
@@ -4005,31 +4013,31 @@
         },
         {
           "version": "v0.1.177",
-          "href": "Games/Infection Cleaner/Versions/v0.1.177/Infection Cleaner.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Infection%20Cleaner/Versions/v0.1.177/Infection%20Cleaner.html"
         },
         {
           "version": "v0.1.176",
-          "href": "Games/Infection Cleaner/Versions/v0.1.176/Infection Cleaner.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Infection%20Cleaner/Versions/v0.1.176/Infection%20Cleaner.html"
         },
         {
           "version": "v0.1.175",
-          "href": "Games/Infection Cleaner/Versions/v0.1.175/Infection Cleaner.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Infection%20Cleaner/Versions/v0.1.175/Infection%20Cleaner.html"
         },
         {
           "version": "v0.1.174",
-          "href": "Games/Infection Cleaner/Versions/v0.1.174/Infection Cleaner.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Infection%20Cleaner/Versions/v0.1.174/Infection%20Cleaner.html"
         },
         {
           "version": "v0.1.173",
-          "href": "Games/Infection Cleaner/Versions/v0.1.173/Infection Cleaner.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Infection%20Cleaner/Versions/v0.1.173/Infection%20Cleaner.html"
         },
         {
           "version": "v0.1.172",
-          "href": "Games/Infection Cleaner/Versions/v0.1.172/Infection Cleaner.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Infection%20Cleaner/Versions/v0.1.172/Infection%20Cleaner.html"
         },
         {
           "version": "v0.1.171",
-          "href": "Games/Infection Cleaner/Versions/v0.1.171/Infection Cleaner.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Infection%20Cleaner/Versions/v0.1.171/Infection%20Cleaner.html"
         },
         {
           "version": "v0.1.170",
@@ -4726,8 +4734,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Dustborne Title Screenshot 2026-11-06 082023.png",
-        "Images/Dustborne In Game Screenshot 2026-11-06 082039.png"
+        "Images/Dustborne Title Screenshot 2026-11-06 082023.webp",
+        "Images/Dustborne In Game Screenshot 2026-11-06 082039.webp"
       ],
       "versions": [
         {
@@ -4744,31 +4752,31 @@
         },
         {
           "version": "v0.1.29",
-          "href": "Games/Dustborne/Versions/v0.1.29/Kenshilike.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dustborne/Versions/v0.1.29/Kenshilike.html"
         },
         {
           "version": "v0.1.28",
-          "href": "Games/Dustborne/Versions/v0.1.28/Kenshilike.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dustborne/Versions/v0.1.28/Kenshilike.html"
         },
         {
           "version": "v0.1.27",
-          "href": "Games/Dustborne/Versions/v0.1.27/Kenshilike.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dustborne/Versions/v0.1.27/Kenshilike.html"
         },
         {
           "version": "v0.1.26",
-          "href": "Games/Dustborne/Versions/v0.1.26/Kenshilike.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dustborne/Versions/v0.1.26/Kenshilike.html"
         },
         {
           "version": "v0.1.25",
-          "href": "Games/Dustborne/Versions/v0.1.25/Kenshilike.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dustborne/Versions/v0.1.25/Kenshilike.html"
         },
         {
           "version": "v0.1.24",
-          "href": "Games/Dustborne/Versions/v0.1.24/Kenshilike.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dustborne/Versions/v0.1.24/Kenshilike.html"
         },
         {
           "version": "v0.1.23",
-          "href": "Games/Dustborne/Versions/v0.1.23/Kenshilike.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dustborne/Versions/v0.1.23/Kenshilike.html"
         },
         {
           "version": "v0.1.22",
@@ -4873,8 +4881,8 @@
       "model": "Claude Opus 5.5",
       "context": "Wanted a way for people in a talk to flag a typo or ask something without interrupting, and for the presenter to choose when to look.",
       "images": [
-        "Images/Psst Title Screenshot 2026-12-21.png",
-        "Images/Psst Join Screen Screenshot 2026-12-21.png"
+        "Images/Psst Title Screenshot 2026-12-21.webp",
+        "Images/Psst Join Screen Screenshot 2026-12-21.webp"
       ],
       "versions": [
         {
@@ -4896,7 +4904,7 @@
       "model": "Claude Opus 5.6",
       "context": "Wanted to track small bottles and containers with RFID tags underneath and an antenna on each shelf, with software that works whichever hardware gets picked.",
       "images": [
-        "Images/Shelf Finder Title Screenshot 2026-12-24.png"
+        "Images/Shelf Finder Title Screenshot 2026-12-24.webp"
       ],
       "versions": [
         {
@@ -4914,7 +4922,7 @@
       "model": "Claude Opus 5.5",
       "context": "Wanted to see not just how fast I type, but which keys I hit and when.",
       "images": [
-        "Images/Type Replay Title Screenshot 2026-10-25.png"
+        "Images/Type Replay Title Screenshot 2026-10-25.webp"
       ],
       "versions": [
         {
@@ -4948,7 +4956,7 @@
       "model": "Claude Opus 5.5",
       "context": "First game for the Ray-Ban Display glasses, and a way to measure gesture latency before building a rhythm game.",
       "images": [
-        "Images/Reaction Duel Title Screenshot 2026-11-27.png"
+        "Images/Reaction Duel Title Screenshot 2026-11-27.webp"
       ],
       "versions": [
         {
@@ -4966,9 +4974,9 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Hookpin Heist Title Screenshot 2026-11-06 082103.png",
-        "Images/Hookpin Heist In Game 1 Screenshot 2026-11-06 082138.png",
-        "Images/Hookpin Heist In Game 2 Screenshot 2026-11-06 082129.png"
+        "Images/Hookpin Heist Title Screenshot 2026-11-06 082103.webp",
+        "Images/Hookpin Heist In Game 1 Screenshot 2026-11-06 082138.webp",
+        "Images/Hookpin Heist In Game 2 Screenshot 2026-11-06 082129.webp"
       ],
       "versions": [
         {
@@ -4985,31 +4993,31 @@
         },
         {
           "version": "v0.1.13",
-          "href": "Games/Hookpin Heist/Versions/v0.1.13/Hookpin Heist.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hookpin%20Heist/Versions/v0.1.13/Hookpin%20Heist.html"
         },
         {
           "version": "v0.1.12",
-          "href": "Games/Hookpin Heist/Versions/v0.1.12/Hookpin Heist.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hookpin%20Heist/Versions/v0.1.12/Hookpin%20Heist.html"
         },
         {
           "version": "v0.1.11",
-          "href": "Games/Hookpin Heist/Versions/v0.1.11/Hookpin Heist.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hookpin%20Heist/Versions/v0.1.11/Hookpin%20Heist.html"
         },
         {
           "version": "v0.1.10",
-          "href": "Games/Hookpin Heist/Versions/v0.1.10/Hookpin Heist.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hookpin%20Heist/Versions/v0.1.10/Hookpin%20Heist.html"
         },
         {
           "version": "v0.1.9",
-          "href": "Games/Hookpin Heist/Versions/v0.1.9/Hookpin Heist.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hookpin%20Heist/Versions/v0.1.9/Hookpin%20Heist.html"
         },
         {
           "version": "v0.1.8",
-          "href": "Games/Hookpin Heist/Versions/v0.1.8/Hookpin Heist.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hookpin%20Heist/Versions/v0.1.8/Hookpin%20Heist.html"
         },
         {
           "version": "v0.1.7",
-          "href": "Games/Hookpin Heist/Versions/v0.1.7/Hookpin Heist.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hookpin%20Heist/Versions/v0.1.7/Hookpin%20Heist.html"
         },
         {
           "version": "v0.1.6",
@@ -5050,10 +5058,10 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Chomp Tower Title Screenshot 2026-11-06 185128.png",
-        "Images/Chomp Tower In Game 1 Screenshot 2026-11-06 185141.png",
-        "Images/Chomp Tower In Game 3 Screenshot 2026-11-06 185217.png",
-        "Images/Chomp Tower In Game 2 Screenshot 2026-11-06 185146.png"
+        "Images/Chomp Tower Title Screenshot 2026-11-06 185128.webp",
+        "Images/Chomp Tower In Game 1 Screenshot 2026-11-06 185141.webp",
+        "Images/Chomp Tower In Game 3 Screenshot 2026-11-06 185217.webp",
+        "Images/Chomp Tower In Game 2 Screenshot 2026-11-06 185146.webp"
       ],
       "versions": [
         {
@@ -5070,7 +5078,7 @@
         },
         {
           "version": "v0.1.0",
-          "href": "Games/Chomp Tower/Versions/v0.1.0/Chomp Tower.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Chomp%20Tower/Versions/v0.1.0/Chomp%20Tower.html"
         }
       ]
     },
@@ -5083,9 +5091,9 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Pour Decisions Title Screenshot 2026-11-14 210827.png",
-        "Images/Pour Decisions In Game 1 Screenshot 2026-11-06 190110.png",
-        "Images/Pour Decisions In Game 2 Screenshot 2026-11-06 190126.png"
+        "Images/Pour Decisions Title Screenshot 2026-11-14 210827.webp",
+        "Images/Pour Decisions In Game 1 Screenshot 2026-11-06 190110.webp",
+        "Images/Pour Decisions In Game 2 Screenshot 2026-11-06 190126.webp"
       ],
       "versions": [
         {
@@ -5102,31 +5110,31 @@
         },
         {
           "version": "v0.1.16",
-          "href": "Games/Pour Decisions/Versions/v0.1.16/Pour Decisions.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pour%20Decisions/Versions/v0.1.16/Pour%20Decisions.html"
         },
         {
           "version": "v0.1.15",
-          "href": "Games/Pour Decisions/Versions/v0.1.15/Pour Decisions.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pour%20Decisions/Versions/v0.1.15/Pour%20Decisions.html"
         },
         {
           "version": "v0.1.14",
-          "href": "Games/Pour Decisions/Versions/v0.1.14/Pour Decisions.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pour%20Decisions/Versions/v0.1.14/Pour%20Decisions.html"
         },
         {
           "version": "v0.1.13",
-          "href": "Games/Pour Decisions/Versions/v0.1.13/Pour Decisions.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pour%20Decisions/Versions/v0.1.13/Pour%20Decisions.html"
         },
         {
           "version": "v0.1.12",
-          "href": "Games/Pour Decisions/Versions/v0.1.12/Pour Decisions.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pour%20Decisions/Versions/v0.1.12/Pour%20Decisions.html"
         },
         {
           "version": "v0.1.11",
-          "href": "Games/Pour Decisions/Versions/v0.1.11/Pour Decisions.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pour%20Decisions/Versions/v0.1.11/Pour%20Decisions.html"
         },
         {
           "version": "v0.1.10",
-          "href": "Games/Pour Decisions/Versions/v0.1.10/Pour Decisions.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pour%20Decisions/Versions/v0.1.10/Pour%20Decisions.html"
         },
         {
           "version": "v0.1.9",
@@ -5179,8 +5187,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Gridlock Getaway Title Screenshot 2026-11-09 225216.png",
-        "Images/Gridlock Getaway In Game 1 Screenshot 2026-11-09 225228.png"
+        "Images/Gridlock Getaway Title Screenshot 2026-11-09 225216.webp",
+        "Images/Gridlock Getaway In Game 1 Screenshot 2026-11-09 225228.webp"
       ],
       "versions": [
         {
@@ -5197,31 +5205,31 @@
         },
         {
           "version": "v0.1.18",
-          "href": "Games/Gridlock Getaway/Versions/v0.1.18/Gridlock Getaway.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gridlock%20Getaway/Versions/v0.1.18/Gridlock%20Getaway.html"
         },
         {
           "version": "v0.1.17",
-          "href": "Games/Gridlock Getaway/Versions/v0.1.17/Gridlock Getaway.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gridlock%20Getaway/Versions/v0.1.17/Gridlock%20Getaway.html"
         },
         {
           "version": "v0.1.16",
-          "href": "Games/Gridlock Getaway/Versions/v0.1.16/Gridlock Getaway.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gridlock%20Getaway/Versions/v0.1.16/Gridlock%20Getaway.html"
         },
         {
           "version": "v0.1.15",
-          "href": "Games/Gridlock Getaway/Versions/v0.1.15/Gridlock Getaway.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gridlock%20Getaway/Versions/v0.1.15/Gridlock%20Getaway.html"
         },
         {
           "version": "v0.1.14",
-          "href": "Games/Gridlock Getaway/Versions/v0.1.14/Gridlock Getaway.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gridlock%20Getaway/Versions/v0.1.14/Gridlock%20Getaway.html"
         },
         {
           "version": "v0.1.13",
-          "href": "Games/Gridlock Getaway/Versions/v0.1.13/Gridlock Getaway.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gridlock%20Getaway/Versions/v0.1.13/Gridlock%20Getaway.html"
         },
         {
           "version": "v0.1.12",
-          "href": "Games/Gridlock Getaway/Versions/v0.1.12/Gridlock Getaway.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gridlock%20Getaway/Versions/v0.1.12/Gridlock%20Getaway.html"
         },
         {
           "version": "v0.1.11",
@@ -5282,8 +5290,8 @@
       "model": "Fable 5.1 (v0.1.0–v0.1.35); Opus 5.5 (v0.1.36+)",
       "context": "",
       "images": [
-        "Images/Senpai Alert Title Screenshot 2026-11-09 225346.png",
-        "Images/Senpai Alert In Game 1 Screenshot 2026-11-09 225600.png"
+        "Images/Senpai Alert Title Screenshot 2026-11-09 225346.webp",
+        "Images/Senpai Alert In Game 1 Screenshot 2026-11-09 225600.webp"
       ],
       "versions": [
         {
@@ -5300,31 +5308,31 @@
         },
         {
           "version": "v0.1.76",
-          "href": "Games/Senpai Alert/Versions/v0.1.76/Senpai Alert.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Senpai%20Alert/Versions/v0.1.76/Senpai%20Alert.html"
         },
         {
           "version": "v0.1.75",
-          "href": "Games/Senpai Alert/Versions/v0.1.75/Senpai Alert.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Senpai%20Alert/Versions/v0.1.75/Senpai%20Alert.html"
         },
         {
           "version": "v0.1.74",
-          "href": "Games/Senpai Alert/Versions/v0.1.74/Senpai Alert.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Senpai%20Alert/Versions/v0.1.74/Senpai%20Alert.html"
         },
         {
           "version": "v0.1.73",
-          "href": "Games/Senpai Alert/Versions/v0.1.73/Senpai Alert.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Senpai%20Alert/Versions/v0.1.73/Senpai%20Alert.html"
         },
         {
           "version": "v0.1.72",
-          "href": "Games/Senpai Alert/Versions/v0.1.72/Senpai Alert.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Senpai%20Alert/Versions/v0.1.72/Senpai%20Alert.html"
         },
         {
           "version": "v0.1.71",
-          "href": "Games/Senpai Alert/Versions/v0.1.71/Senpai Alert.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Senpai%20Alert/Versions/v0.1.71/Senpai%20Alert.html"
         },
         {
           "version": "v0.1.70",
-          "href": "Games/Senpai Alert/Versions/v0.1.70/Senpai Alert.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Senpai%20Alert/Versions/v0.1.70/Senpai%20Alert.html"
         },
         {
           "version": "v0.1.69",
@@ -5617,8 +5625,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Valet Shuffle Title Screenshot 2026-11-09 225257.png",
-        "Images/Valet Shuffle In Game 1 Screenshot 2026-11-09 225325.png"
+        "Images/Valet Shuffle Title Screenshot 2026-11-09 225257.webp",
+        "Images/Valet Shuffle In Game 1 Screenshot 2026-11-09 225325.webp"
       ],
       "versions": [
         {
@@ -5635,31 +5643,31 @@
         },
         {
           "version": "v0.1.39",
-          "href": "Games/Valet Shuffle/Versions/v0.1.39/Valet Shuffle.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Valet%20Shuffle/Versions/v0.1.39/Valet%20Shuffle.html"
         },
         {
           "version": "v0.1.38",
-          "href": "Games/Valet Shuffle/Versions/v0.1.38/Valet Shuffle.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Valet%20Shuffle/Versions/v0.1.38/Valet%20Shuffle.html"
         },
         {
           "version": "v0.1.37",
-          "href": "Games/Valet Shuffle/Versions/v0.1.37/Valet Shuffle.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Valet%20Shuffle/Versions/v0.1.37/Valet%20Shuffle.html"
         },
         {
           "version": "v0.1.36",
-          "href": "Games/Valet Shuffle/Versions/v0.1.36/Valet Shuffle.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Valet%20Shuffle/Versions/v0.1.36/Valet%20Shuffle.html"
         },
         {
           "version": "v0.1.35",
-          "href": "Games/Valet Shuffle/Versions/v0.1.35/Valet Shuffle.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Valet%20Shuffle/Versions/v0.1.35/Valet%20Shuffle.html"
         },
         {
           "version": "v0.1.34",
-          "href": "Games/Valet Shuffle/Versions/v0.1.34/Valet Shuffle.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Valet%20Shuffle/Versions/v0.1.34/Valet%20Shuffle.html"
         },
         {
           "version": "v0.1.33",
-          "href": "Games/Valet Shuffle/Versions/v0.1.33/Valet Shuffle.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Valet%20Shuffle/Versions/v0.1.33/Valet%20Shuffle.html"
         },
         {
           "version": "v0.1.32",
@@ -5804,8 +5812,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Iron Orders Title Screenshot 2026-11-14 214055.png",
-        "Images/Iron Orders In Game 1 Screenshot 2026-11-14 214055.png"
+        "Images/Iron Orders Title Screenshot 2026-11-14 214055.webp",
+        "Images/Iron Orders In Game 1 Screenshot 2026-11-14 214055.webp"
       ],
       "versions": [
         {
@@ -5822,31 +5830,31 @@
         },
         {
           "version": "v0.1.79",
-          "href": "Games/Iron Orders/Versions/v0.1.79/Iron Orders.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Iron%20Orders/Versions/v0.1.79/Iron%20Orders.html"
         },
         {
           "version": "v0.1.78",
-          "href": "Games/Iron Orders/Versions/v0.1.78/Iron Orders.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Iron%20Orders/Versions/v0.1.78/Iron%20Orders.html"
         },
         {
           "version": "v0.1.77",
-          "href": "Games/Iron Orders/Versions/v0.1.77/Iron Orders.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Iron%20Orders/Versions/v0.1.77/Iron%20Orders.html"
         },
         {
           "version": "v0.1.76",
-          "href": "Games/Iron Orders/Versions/v0.1.76/Iron Orders.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Iron%20Orders/Versions/v0.1.76/Iron%20Orders.html"
         },
         {
           "version": "v0.1.75",
-          "href": "Games/Iron Orders/Versions/v0.1.75/Iron Orders.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Iron%20Orders/Versions/v0.1.75/Iron%20Orders.html"
         },
         {
           "version": "v0.1.74",
-          "href": "Games/Iron Orders/Versions/v0.1.74/Iron Orders.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Iron%20Orders/Versions/v0.1.74/Iron%20Orders.html"
         },
         {
           "version": "v0.1.73",
-          "href": "Games/Iron Orders/Versions/v0.1.73/Iron Orders.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Iron%20Orders/Versions/v0.1.73/Iron%20Orders.html"
         },
         {
           "version": "v0.1.72",
@@ -6151,8 +6159,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Siege Lines Title Screenshot 2026-11-14 223921.png",
-        "Images/Siege Lines In Game 1 Screenshot 2026-11-09 225803.png"
+        "Images/Siege Lines Title Screenshot 2026-11-14 223921.webp",
+        "Images/Siege Lines In Game 1 Screenshot 2026-11-09 225803.webp"
       ],
       "versions": [
         {
@@ -6169,31 +6177,31 @@
         },
         {
           "version": "v0.1.48",
-          "href": "Games/Siege Lines/Versions/v0.1.48/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.48/Siege%20Lines.html"
         },
         {
           "version": "v0.1.47",
-          "href": "Games/Siege Lines/Versions/v0.1.47/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.47/Siege%20Lines.html"
         },
         {
           "version": "v0.1.46",
-          "href": "Games/Siege Lines/Versions/v0.1.46/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.46/Siege%20Lines.html"
         },
         {
           "version": "v0.1.45",
-          "href": "Games/Siege Lines/Versions/v0.1.45/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.45/Siege%20Lines.html"
         },
         {
           "version": "v0.1.44",
-          "href": "Games/Siege Lines/Versions/v0.1.44/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.44/Siege%20Lines.html"
         },
         {
           "version": "v0.1.43",
-          "href": "Games/Siege Lines/Versions/v0.1.43/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.43/Siege%20Lines.html"
         },
         {
           "version": "v0.1.42",
-          "href": "Games/Siege Lines/Versions/v0.1.42/Siege Lines.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.42/Siege%20Lines.html"
         },
         {
           "version": "v0.1.41",
@@ -6374,8 +6382,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Purrfect Snip Title Screenshot 2026-11-10 225913.png",
-        "Images/Purrfect Snip In Game Screenshot 2026-11-10 225925.png"
+        "Images/Purrfect Snip Title Screenshot 2026-11-10 225913.webp",
+        "Images/Purrfect Snip In Game Screenshot 2026-11-10 225925.webp"
       ],
       "versions": [
         {
@@ -6392,31 +6400,31 @@
         },
         {
           "version": "v0.1.61",
-          "href": "Games/Purrfect Snip/Versions/v0.1.61/Purrfect Snip.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Purrfect%20Snip/Versions/v0.1.61/Purrfect%20Snip.html"
         },
         {
           "version": "v0.1.60",
-          "href": "Games/Purrfect Snip/Versions/v0.1.60/Purrfect Snip.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Purrfect%20Snip/Versions/v0.1.60/Purrfect%20Snip.html"
         },
         {
           "version": "v0.1.59",
-          "href": "Games/Purrfect Snip/Versions/v0.1.59/Purrfect Snip.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Purrfect%20Snip/Versions/v0.1.59/Purrfect%20Snip.html"
         },
         {
           "version": "v0.1.58",
-          "href": "Games/Purrfect Snip/Versions/v0.1.58/Purrfect Snip.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Purrfect%20Snip/Versions/v0.1.58/Purrfect%20Snip.html"
         },
         {
           "version": "v0.1.57",
-          "href": "Games/Purrfect Snip/Versions/v0.1.57/Purrfect Snip.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Purrfect%20Snip/Versions/v0.1.57/Purrfect%20Snip.html"
         },
         {
           "version": "v0.1.56",
-          "href": "Games/Purrfect Snip/Versions/v0.1.56/Purrfect Snip.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Purrfect%20Snip/Versions/v0.1.56/Purrfect%20Snip.html"
         },
         {
           "version": "v0.1.55",
-          "href": "Games/Purrfect Snip/Versions/v0.1.55/Purrfect Snip.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Purrfect%20Snip/Versions/v0.1.55/Purrfect%20Snip.html"
         },
         {
           "version": "v0.1.54",
@@ -6649,8 +6657,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Kawaii Annihilation Title Screenshot 2026-11-10 225034.png",
-        "Images/Kawaii Annihilation In Game Screenshot 2026-11-10 225054.png"
+        "Images/Kawaii Annihilation Title Screenshot 2026-11-10 225034.webp",
+        "Images/Kawaii Annihilation In Game Screenshot 2026-11-10 225054.webp"
       ],
       "versions": [
         {
@@ -6667,31 +6675,31 @@
         },
         {
           "version": "v0.1.110",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.110/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.110/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.109",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.109/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.109/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.108",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.108/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.108/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.107",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.107/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.107/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.106",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.106/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.106/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.105",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.105/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.105/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.104",
-          "href": "Games/Kawaii Annihilation/Versions/v0.1.104/Kawaii Annihilation.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Kawaii%20Annihilation/Versions/v0.1.104/Kawaii%20Annihilation.html"
         },
         {
           "version": "v0.1.103",
@@ -7120,10 +7128,10 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Pillow Fort Panic Title Screenshot 2026-11-15 185020.png",
-        "Images/Pillow Fort Panic In Game 1 Screenshot 2026-11-15 185020.png",
-        "Images/Pillow Fort Panic In Game 2 Screenshot 2026-11-15 185020.png",
-        "Images/Pillow Fort Panic In Game 3 Screenshot 2026-11-15 185020.png"
+        "Images/Pillow Fort Panic Title Screenshot 2026-11-15 185020.webp",
+        "Images/Pillow Fort Panic In Game 1 Screenshot 2026-11-15 185020.webp",
+        "Images/Pillow Fort Panic In Game 2 Screenshot 2026-11-15 185020.webp",
+        "Images/Pillow Fort Panic In Game 3 Screenshot 2026-11-15 185020.webp"
       ],
       "versions": [
         {
@@ -7140,31 +7148,31 @@
         },
         {
           "version": "v0.2.23",
-          "href": "Games/Pillow Fort Panic/Versions/v0.2.23/Pillow Fort Panic.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pillow%20Fort%20Panic/Versions/v0.2.23/Pillow%20Fort%20Panic.html"
         },
         {
           "version": "v0.2.22",
-          "href": "Games/Pillow Fort Panic/Versions/v0.2.22/Pillow Fort Panic.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pillow%20Fort%20Panic/Versions/v0.2.22/Pillow%20Fort%20Panic.html"
         },
         {
           "version": "v0.2.21",
-          "href": "Games/Pillow Fort Panic/Versions/v0.2.21/Pillow Fort Panic.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pillow%20Fort%20Panic/Versions/v0.2.21/Pillow%20Fort%20Panic.html"
         },
         {
           "version": "v0.2.20",
-          "href": "Games/Pillow Fort Panic/Versions/v0.2.20/Pillow Fort Panic.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pillow%20Fort%20Panic/Versions/v0.2.20/Pillow%20Fort%20Panic.html"
         },
         {
           "version": "v0.2.19",
-          "href": "Games/Pillow Fort Panic/Versions/v0.2.19/Pillow Fort Panic.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pillow%20Fort%20Panic/Versions/v0.2.19/Pillow%20Fort%20Panic.html"
         },
         {
           "version": "v0.2.18",
-          "href": "Games/Pillow Fort Panic/Versions/v0.2.18/Pillow Fort Panic.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pillow%20Fort%20Panic/Versions/v0.2.18/Pillow%20Fort%20Panic.html"
         },
         {
           "version": "v0.2.17",
-          "href": "Games/Pillow Fort Panic/Versions/v0.2.17/Pillow Fort Panic.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Pillow%20Fort%20Panic/Versions/v0.2.17/Pillow%20Fort%20Panic.html"
         },
         {
           "version": "v0.2.16",
@@ -7681,8 +7689,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Gravy Boat Title Screenshot 2026-11-11 214742.png",
-        "Images/Gravy Boat In Game Screenshot 2026-11-11 214846.png"
+        "Images/Gravy Boat Title Screenshot 2026-11-11 214742.webp",
+        "Images/Gravy Boat In Game Screenshot 2026-11-11 214846.webp"
       ],
       "versions": [
         {
@@ -7699,31 +7707,31 @@
         },
         {
           "version": "v0.1.29",
-          "href": "Games/Gravy Boat/Versions/v0.1.29/Gravy Boat.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gravy%20Boat/Versions/v0.1.29/Gravy%20Boat.html"
         },
         {
           "version": "v0.1.28",
-          "href": "Games/Gravy Boat/Versions/v0.1.28/Gravy Boat.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gravy%20Boat/Versions/v0.1.28/Gravy%20Boat.html"
         },
         {
           "version": "v0.1.27",
-          "href": "Games/Gravy Boat/Versions/v0.1.27/Gravy Boat.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gravy%20Boat/Versions/v0.1.27/Gravy%20Boat.html"
         },
         {
           "version": "v0.1.26",
-          "href": "Games/Gravy Boat/Versions/v0.1.26/Gravy Boat.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gravy%20Boat/Versions/v0.1.26/Gravy%20Boat.html"
         },
         {
           "version": "v0.1.25",
-          "href": "Games/Gravy Boat/Versions/v0.1.25/Gravy Boat.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gravy%20Boat/Versions/v0.1.25/Gravy%20Boat.html"
         },
         {
           "version": "v0.1.24",
-          "href": "Games/Gravy Boat/Versions/v0.1.24/Gravy Boat.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gravy%20Boat/Versions/v0.1.24/Gravy%20Boat.html"
         },
         {
           "version": "v0.1.23",
-          "href": "Games/Gravy Boat/Versions/v0.1.23/Gravy Boat.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Gravy%20Boat/Versions/v0.1.23/Gravy%20Boat.html"
         },
         {
           "version": "v0.1.22",
@@ -7828,9 +7836,9 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Fire Mission Title Screenshot 2026-11-13 043808.png",
-        "Images/Fire Mission In Game 1 Screenshot 2026-11-13 043808.png",
-        "Images/Fire Mission In Game 2 Screenshot 2026-11-13 043808.png"
+        "Images/Fire Mission Title Screenshot 2026-11-13 043808.webp",
+        "Images/Fire Mission In Game 1 Screenshot 2026-11-13 043808.webp",
+        "Images/Fire Mission In Game 2 Screenshot 2026-11-13 043808.webp"
       ],
       "versions": [
         {
@@ -7847,31 +7855,31 @@
         },
         {
           "version": "v0.1.32",
-          "href": "Games/Fire Mission/Versions/v0.1.32/Fire Mission.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Fire%20Mission/Versions/v0.1.32/Fire%20Mission.html"
         },
         {
           "version": "v0.1.31",
-          "href": "Games/Fire Mission/Versions/v0.1.31/Fire Mission.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Fire%20Mission/Versions/v0.1.31/Fire%20Mission.html"
         },
         {
           "version": "v0.1.30",
-          "href": "Games/Fire Mission/Versions/v0.1.30/Fire Mission.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Fire%20Mission/Versions/v0.1.30/Fire%20Mission.html"
         },
         {
           "version": "v0.1.29",
-          "href": "Games/Fire Mission/Versions/v0.1.29/Fire Mission.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Fire%20Mission/Versions/v0.1.29/Fire%20Mission.html"
         },
         {
           "version": "v0.1.28",
-          "href": "Games/Fire Mission/Versions/v0.1.28/Fire Mission.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Fire%20Mission/Versions/v0.1.28/Fire%20Mission.html"
         },
         {
           "version": "v0.1.27",
-          "href": "Games/Fire Mission/Versions/v0.1.27/Fire Mission.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Fire%20Mission/Versions/v0.1.27/Fire%20Mission.html"
         },
         {
           "version": "v0.1.26",
-          "href": "Games/Fire Mission/Versions/v0.1.26/Fire Mission.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Fire%20Mission/Versions/v0.1.26/Fire%20Mission.html"
         },
         {
           "version": "v0.1.25",
@@ -7988,8 +7996,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Bunny Patch Title Screenshot 2026-11-14 212008.png",
-        "Images/Bunny Patch In Game Screenshot 2026-11-14 212033.png"
+        "Images/Bunny Patch Title Screenshot 2026-11-14 212008.webp",
+        "Images/Bunny Patch In Game Screenshot 2026-11-14 212033.webp"
       ],
       "versions": [
         {
@@ -8006,19 +8014,19 @@
         },
         {
           "version": "v0.1.3",
-          "href": "Games/Bunny Patch/Versions/v0.1.3/Bunny Patch.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bunny%20Patch/Versions/v0.1.3/Bunny%20Patch.html"
         },
         {
           "version": "v0.1.2",
-          "href": "Games/Bunny Patch/Versions/v0.1.2/Bunny Patch.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bunny%20Patch/Versions/v0.1.2/Bunny%20Patch.html"
         },
         {
           "version": "v0.1.1",
-          "href": "Games/Bunny Patch/Versions/v0.1.1/Bunny Patch.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bunny%20Patch/Versions/v0.1.1/Bunny%20Patch.html"
         },
         {
           "version": "v0.1.0",
-          "href": "Games/Bunny Patch/Versions/v0.1.0/Bunny Patch.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bunny%20Patch/Versions/v0.1.0/Bunny%20Patch.html"
         }
       ]
     },
@@ -8031,8 +8039,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Starline Command Title Screenshot 2026-11-14 224100.png",
-        "Images/Starline Command In Game Screenshot 2026-11-14 224220.png"
+        "Images/Starline Command Title Screenshot 2026-11-14 224100.webp",
+        "Images/Starline Command In Game Screenshot 2026-11-14 224220.webp"
       ],
       "versions": [
         {
@@ -8049,31 +8057,31 @@
         },
         {
           "version": "v0.1.46",
-          "href": "Games/Starline Command/Versions/v0.1.46/Starline Command.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Starline%20Command/Versions/v0.1.46/Starline%20Command.html"
         },
         {
           "version": "v0.1.45",
-          "href": "Games/Starline Command/Versions/v0.1.45/Starline Command.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Starline%20Command/Versions/v0.1.45/Starline%20Command.html"
         },
         {
           "version": "v0.1.44",
-          "href": "Games/Starline Command/Versions/v0.1.44/Starline Command.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Starline%20Command/Versions/v0.1.44/Starline%20Command.html"
         },
         {
           "version": "v0.1.43",
-          "href": "Games/Starline Command/Versions/v0.1.43/Starline Command.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Starline%20Command/Versions/v0.1.43/Starline%20Command.html"
         },
         {
           "version": "v0.1.42",
-          "href": "Games/Starline Command/Versions/v0.1.42/Starline Command.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Starline%20Command/Versions/v0.1.42/Starline%20Command.html"
         },
         {
           "version": "v0.1.41",
-          "href": "Games/Starline Command/Versions/v0.1.41/Starline Command.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Starline%20Command/Versions/v0.1.41/Starline%20Command.html"
         },
         {
           "version": "v0.1.40",
-          "href": "Games/Starline Command/Versions/v0.1.40/Starline Command.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Starline%20Command/Versions/v0.1.40/Starline%20Command.html"
         },
         {
           "version": "v0.1.39",
@@ -8246,9 +8254,9 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Dead Aim Title Screenshot 2026-11-15 121500.png",
-        "Images/Dead Aim In Game 1 Screenshot 2026-11-15 121500.png",
-        "Images/Dead Aim In Game 2 Screenshot 2026-11-15 121500.png"
+        "Images/Dead Aim Title Screenshot 2026-11-15 121500.webp",
+        "Images/Dead Aim In Game 1 Screenshot 2026-11-15 121500.webp",
+        "Images/Dead Aim In Game 2 Screenshot 2026-11-15 121500.webp"
       ],
       "versions": [
         {
@@ -8265,31 +8273,31 @@
         },
         {
           "version": "v0.1.15",
-          "href": "Games/Dead Aim/Versions/v0.1.15/Dead Aim.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dead%20Aim/Versions/v0.1.15/Dead%20Aim.html"
         },
         {
           "version": "v0.1.14",
-          "href": "Games/Dead Aim/Versions/v0.1.14/Dead Aim.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dead%20Aim/Versions/v0.1.14/Dead%20Aim.html"
         },
         {
           "version": "v0.1.13",
-          "href": "Games/Dead Aim/Versions/v0.1.13/Dead Aim.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dead%20Aim/Versions/v0.1.13/Dead%20Aim.html"
         },
         {
           "version": "v0.1.12",
-          "href": "Games/Dead Aim/Versions/v0.1.12/Dead Aim.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dead%20Aim/Versions/v0.1.12/Dead%20Aim.html"
         },
         {
           "version": "v0.1.11",
-          "href": "Games/Dead Aim/Versions/v0.1.11/Dead Aim.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dead%20Aim/Versions/v0.1.11/Dead%20Aim.html"
         },
         {
           "version": "v0.1.10",
-          "href": "Games/Dead Aim/Versions/v0.1.10/Dead Aim.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dead%20Aim/Versions/v0.1.10/Dead%20Aim.html"
         },
         {
           "version": "v0.1.9",
-          "href": "Games/Dead Aim/Versions/v0.1.9/Dead Aim.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Dead%20Aim/Versions/v0.1.9/Dead%20Aim.html"
         },
         {
           "version": "v0.1.8",
@@ -8338,9 +8346,9 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Hex Rails Title Screenshot 2026-11-15 121606.png",
-        "Images/Hex Rails In Game 1 Screenshot 2026-11-15 121829.png",
-        "Images/Hex Rails In Game 2 Screenshot 2026-11-15 121729.png"
+        "Images/Hex Rails Title Screenshot 2026-11-15 121606.webp",
+        "Images/Hex Rails In Game 1 Screenshot 2026-11-15 121829.webp",
+        "Images/Hex Rails In Game 2 Screenshot 2026-11-15 121729.webp"
       ],
       "versions": [
         {
@@ -8357,31 +8365,31 @@
         },
         {
           "version": "v0.1.17",
-          "href": "Games/Hex Rails/Versions/v0.1.17/Hex Rails.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hex%20Rails/Versions/v0.1.17/Hex%20Rails.html"
         },
         {
           "version": "v0.1.16",
-          "href": "Games/Hex Rails/Versions/v0.1.16/Hex Rails.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hex%20Rails/Versions/v0.1.16/Hex%20Rails.html"
         },
         {
           "version": "v0.1.15",
-          "href": "Games/Hex Rails/Versions/v0.1.15/Hex Rails.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hex%20Rails/Versions/v0.1.15/Hex%20Rails.html"
         },
         {
           "version": "v0.1.14",
-          "href": "Games/Hex Rails/Versions/v0.1.14/Hex Rails.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hex%20Rails/Versions/v0.1.14/Hex%20Rails.html"
         },
         {
           "version": "v0.1.13",
-          "href": "Games/Hex Rails/Versions/v0.1.13/Hex Rails.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hex%20Rails/Versions/v0.1.13/Hex%20Rails.html"
         },
         {
           "version": "v0.1.12",
-          "href": "Games/Hex Rails/Versions/v0.1.12/Hex Rails.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hex%20Rails/Versions/v0.1.12/Hex%20Rails.html"
         },
         {
           "version": "v0.1.11",
-          "href": "Games/Hex Rails/Versions/v0.1.11/Hex Rails.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hex%20Rails/Versions/v0.1.11/Hex%20Rails.html"
         },
         {
           "version": "v0.1.10",
@@ -8438,8 +8446,8 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Bondwright Title Screenshot 2026-11-15 121619.png",
-        "Images/Bondwright In Game Screenshot 2026-11-15 121705.png"
+        "Images/Bondwright Title Screenshot 2026-11-15 121619.webp",
+        "Images/Bondwright In Game Screenshot 2026-11-15 121705.webp"
       ],
       "versions": [
         {
@@ -8456,31 +8464,31 @@
         },
         {
           "version": "v0.1.23",
-          "href": "Games/Bondwright/Versions/v0.1.23/Bondwright.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bondwright/Versions/v0.1.23/Bondwright.html"
         },
         {
           "version": "v0.1.22",
-          "href": "Games/Bondwright/Versions/v0.1.22/Bondwright.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bondwright/Versions/v0.1.22/Bondwright.html"
         },
         {
           "version": "v0.1.21",
-          "href": "Games/Bondwright/Versions/v0.1.21/Bondwright.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bondwright/Versions/v0.1.21/Bondwright.html"
         },
         {
           "version": "v0.1.20",
-          "href": "Games/Bondwright/Versions/v0.1.20/Bondwright.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bondwright/Versions/v0.1.20/Bondwright.html"
         },
         {
           "version": "v0.1.19",
-          "href": "Games/Bondwright/Versions/v0.1.19/Bondwright.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bondwright/Versions/v0.1.19/Bondwright.html"
         },
         {
           "version": "v0.1.18",
-          "href": "Games/Bondwright/Versions/v0.1.18/Bondwright.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bondwright/Versions/v0.1.18/Bondwright.html"
         },
         {
           "version": "v0.1.17",
-          "href": "Games/Bondwright/Versions/v0.1.17/Bondwright.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Bondwright/Versions/v0.1.17/Bondwright.html"
         },
         {
           "version": "v0.1.16",
@@ -8561,9 +8569,9 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Sprinkle Siege Title Screenshot 2026-11-16 112124.png",
-        "Images/Sprinkle Siege In Game 1 Screenshot 2026-11-16 112124.png",
-        "Images/Sprinkle Siege In Game 2 Screenshot 2026-11-16 112124.png"
+        "Images/Sprinkle Siege Title Screenshot 2026-11-16 112124.webp",
+        "Images/Sprinkle Siege In Game 1 Screenshot 2026-11-16 112124.webp",
+        "Images/Sprinkle Siege In Game 2 Screenshot 2026-11-16 112124.webp"
       ],
       "versions": [
         {
@@ -8580,31 +8588,31 @@
         },
         {
           "version": "v0.1.14",
-          "href": "Games/Sprinkle Siege/Versions/v0.1.14/Sprinkle Siege.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sprinkle%20Siege/Versions/v0.1.14/Sprinkle%20Siege.html"
         },
         {
           "version": "v0.1.13",
-          "href": "Games/Sprinkle Siege/Versions/v0.1.13/Sprinkle Siege.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sprinkle%20Siege/Versions/v0.1.13/Sprinkle%20Siege.html"
         },
         {
           "version": "v0.1.12",
-          "href": "Games/Sprinkle Siege/Versions/v0.1.12/Sprinkle Siege.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sprinkle%20Siege/Versions/v0.1.12/Sprinkle%20Siege.html"
         },
         {
           "version": "v0.1.11",
-          "href": "Games/Sprinkle Siege/Versions/v0.1.11/Sprinkle Siege.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sprinkle%20Siege/Versions/v0.1.11/Sprinkle%20Siege.html"
         },
         {
           "version": "v0.1.10",
-          "href": "Games/Sprinkle Siege/Versions/v0.1.10/Sprinkle Siege.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sprinkle%20Siege/Versions/v0.1.10/Sprinkle%20Siege.html"
         },
         {
           "version": "v0.1.9",
-          "href": "Games/Sprinkle Siege/Versions/v0.1.9/Sprinkle Siege.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sprinkle%20Siege/Versions/v0.1.9/Sprinkle%20Siege.html"
         },
         {
           "version": "v0.1.8",
-          "href": "Games/Sprinkle Siege/Versions/v0.1.8/Sprinkle Siege.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sprinkle%20Siege/Versions/v0.1.8/Sprinkle%20Siege.html"
         },
         {
           "version": "v0.1.7",
@@ -8649,9 +8657,9 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Mochi Pal Title Screenshot 2026-11-27 230151.png",
-        "Images/Mochi Pal In Game 1 Screenshot 2026-11-27 230151.png",
-        "Images/Mochi Pal In Game 2 Screenshot 2026-11-27 230151.png"
+        "Images/Mochi Pal Title Screenshot 2026-11-27 230151.webp",
+        "Images/Mochi Pal In Game 1 Screenshot 2026-11-27 230151.webp",
+        "Images/Mochi Pal In Game 2 Screenshot 2026-11-27 230151.webp"
       ],
       "versions": [
         {
@@ -8668,31 +8676,31 @@
         },
         {
           "version": "v0.1.12",
-          "href": "Games/Mochi Pal/Versions/v0.1.12/Mochi Pal.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Mochi%20Pal/Versions/v0.1.12/Mochi%20Pal.html"
         },
         {
           "version": "v0.1.11",
-          "href": "Games/Mochi Pal/Versions/v0.1.11/Mochi Pal.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Mochi%20Pal/Versions/v0.1.11/Mochi%20Pal.html"
         },
         {
           "version": "v0.1.10",
-          "href": "Games/Mochi Pal/Versions/v0.1.10/Mochi Pal.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Mochi%20Pal/Versions/v0.1.10/Mochi%20Pal.html"
         },
         {
           "version": "v0.1.9",
-          "href": "Games/Mochi Pal/Versions/v0.1.9/Mochi Pal.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Mochi%20Pal/Versions/v0.1.9/Mochi%20Pal.html"
         },
         {
           "version": "v0.1.8",
-          "href": "Games/Mochi Pal/Versions/v0.1.8/Mochi Pal.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Mochi%20Pal/Versions/v0.1.8/Mochi%20Pal.html"
         },
         {
           "version": "v0.1.7",
-          "href": "Games/Mochi Pal/Versions/v0.1.7/Mochi Pal.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Mochi%20Pal/Versions/v0.1.7/Mochi%20Pal.html"
         },
         {
           "version": "v0.1.6",
-          "href": "Games/Mochi Pal/Versions/v0.1.6/Mochi Pal.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Mochi%20Pal/Versions/v0.1.6/Mochi%20Pal.html"
         },
         {
           "version": "v0.1.5",
@@ -8729,10 +8737,10 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Rummage Title Screenshot 2026-12-27 174640.png",
-        "Images/Rummage In Game 1 Screenshot 2026-11-28 102204.png",
-        "Images/Rummage In Game 2 Screenshot 2026-12-14 093800.png",
-        "Images/Rummage In Game 3 Screenshot 2026-12-20 134717.png"
+        "Images/Rummage Title Screenshot 2026-12-27 174640.webp",
+        "Images/Rummage In Game 1 Screenshot 2026-11-28 102204.webp",
+        "Images/Rummage In Game 2 Screenshot 2026-12-14 093800.webp",
+        "Images/Rummage In Game 3 Screenshot 2026-12-20 134717.webp"
       ],
       "versions": [
         {
@@ -8749,31 +8757,31 @@
         },
         {
           "version": "v0.1.69",
-          "href": "Games/Rummage/Versions/v0.1.69/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.69/Rummage.html"
         },
         {
           "version": "v0.1.68",
-          "href": "Games/Rummage/Versions/v0.1.68/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.68/Rummage.html"
         },
         {
           "version": "v0.1.67",
-          "href": "Games/Rummage/Versions/v0.1.67/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.67/Rummage.html"
         },
         {
           "version": "v0.1.66",
-          "href": "Games/Rummage/Versions/v0.1.66/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.66/Rummage.html"
         },
         {
           "version": "v0.1.65",
-          "href": "Games/Rummage/Versions/v0.1.65/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.65/Rummage.html"
         },
         {
           "version": "v0.1.64",
-          "href": "Games/Rummage/Versions/v0.1.64/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.64/Rummage.html"
         },
         {
           "version": "v0.1.63",
-          "href": "Games/Rummage/Versions/v0.1.63/Rummage.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.63/Rummage.html"
         },
         {
           "version": "v0.1.62",
@@ -9038,9 +9046,9 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Cold Start Title Screenshot 2026-11-30 172500.png",
-        "Images/Cold Start In Game 1 Screenshot 2026-11-30 172510.png",
-        "Images/Cold Start In Game 2 Screenshot 2026-11-30 172520.png"
+        "Images/Cold Start Title Screenshot 2026-11-30 172500.webp",
+        "Images/Cold Start In Game 1 Screenshot 2026-11-30 172510.webp",
+        "Images/Cold Start In Game 2 Screenshot 2026-11-30 172520.webp"
       ],
       "versions": [
         {
@@ -9057,31 +9065,31 @@
         },
         {
           "version": "v0.1.34",
-          "href": "Games/Cold Start/Versions/v0.1.34/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.34/Cold%20Start.html"
         },
         {
           "version": "v0.1.33",
-          "href": "Games/Cold Start/Versions/v0.1.33/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.33/Cold%20Start.html"
         },
         {
           "version": "v0.1.32",
-          "href": "Games/Cold Start/Versions/v0.1.32/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.32/Cold%20Start.html"
         },
         {
           "version": "v0.1.31",
-          "href": "Games/Cold Start/Versions/v0.1.31/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.31/Cold%20Start.html"
         },
         {
           "version": "v0.1.30",
-          "href": "Games/Cold Start/Versions/v0.1.30/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.30/Cold%20Start.html"
         },
         {
           "version": "v0.1.29",
-          "href": "Games/Cold Start/Versions/v0.1.29/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.29/Cold%20Start.html"
         },
         {
           "version": "v0.1.28",
-          "href": "Games/Cold Start/Versions/v0.1.28/Cold Start.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Cold%20Start/Versions/v0.1.28/Cold%20Start.html"
         },
         {
           "version": "v0.1.27",
@@ -9206,10 +9214,10 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Board Up Title Screenshot 2026-12-07 085000.png",
-        "Images/Board Up In Game 1 Screenshot 2026-12-07 085010.png",
-        "Images/Board Up In Game 2 Screenshot 2026-12-07 085020.png",
-        "Images/Board Up In Game 3 Screenshot 2026-12-07 085030.png"
+        "Images/Board Up Title Screenshot 2026-12-07 085000.webp",
+        "Images/Board Up In Game 1 Screenshot 2026-12-07 085010.webp",
+        "Images/Board Up In Game 2 Screenshot 2026-12-07 085020.webp",
+        "Images/Board Up In Game 3 Screenshot 2026-12-07 085030.webp"
       ],
       "versions": [
         {
@@ -9226,31 +9234,31 @@
         },
         {
           "version": "v0.1.8",
-          "href": "Games/Board Up/Versions/v0.1.8/Board Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Board%20Up/Versions/v0.1.8/Board%20Up.html"
         },
         {
           "version": "v0.1.7",
-          "href": "Games/Board Up/Versions/v0.1.7/Board Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Board%20Up/Versions/v0.1.7/Board%20Up.html"
         },
         {
           "version": "v0.1.6",
-          "href": "Games/Board Up/Versions/v0.1.6/Board Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Board%20Up/Versions/v0.1.6/Board%20Up.html"
         },
         {
           "version": "v0.1.5",
-          "href": "Games/Board Up/Versions/v0.1.5/Board Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Board%20Up/Versions/v0.1.5/Board%20Up.html"
         },
         {
           "version": "v0.1.4",
-          "href": "Games/Board Up/Versions/v0.1.4/Board Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Board%20Up/Versions/v0.1.4/Board%20Up.html"
         },
         {
           "version": "v0.1.3",
-          "href": "Games/Board Up/Versions/v0.1.3/Board Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Board%20Up/Versions/v0.1.3/Board%20Up.html"
         },
         {
           "version": "v0.1.2",
-          "href": "Games/Board Up/Versions/v0.1.2/Board Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Board%20Up/Versions/v0.1.2/Board%20Up.html"
         },
         {
           "version": "v0.1.1",
@@ -9271,9 +9279,9 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Dumpling Den Title Screenshot 2026-12-12 145506.png",
-        "Images/Dumpling Den In Game 1 Screenshot 2026-12-12 150200.png",
-        "Images/Dumpling Den In Game 2 Screenshot 2026-12-12 150210.png"
+        "Images/Dumpling Den Title Screenshot 2026-12-12 145506.webp",
+        "Images/Dumpling Den In Game 1 Screenshot 2026-12-12 150200.webp",
+        "Images/Dumpling Den In Game 2 Screenshot 2026-12-12 150210.webp"
       ],
       "versions": [
         {
@@ -9299,9 +9307,9 @@
       "model": "Opus 5.5",
       "context": "Built in one Claude Code session: rules, sixteen holes, Time Trial, an editor and a Daily Green, with a bot that proves every hole can be beaten.",
       "images": [
-        "Images/Sir Puttington Title Screenshot 2026-12-26 204300.png",
-        "Images/Sir Puttington In Game 1 Screenshot 2026-12-26 204300.png",
-        "Images/Sir Puttington In Game 2 Screenshot 2026-12-26 204300.png"
+        "Images/Sir Puttington Title Screenshot 2026-12-26 204300.webp",
+        "Images/Sir Puttington In Game 1 Screenshot 2026-12-26 204300.webp",
+        "Images/Sir Puttington In Game 2 Screenshot 2026-12-26 204300.webp"
       ],
       "versions": [
         {
@@ -9318,31 +9326,31 @@
         },
         {
           "version": "v0.2.12",
-          "href": "Games/Sir Puttington/Versions/v0.2.12/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.12/Sir%20Puttington.html"
         },
         {
           "version": "v0.2.11",
-          "href": "Games/Sir Puttington/Versions/v0.2.11/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.11/Sir%20Puttington.html"
         },
         {
           "version": "v0.2.10",
-          "href": "Games/Sir Puttington/Versions/v0.2.10/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.10/Sir%20Puttington.html"
         },
         {
           "version": "v0.2.9",
-          "href": "Games/Sir Puttington/Versions/v0.2.9/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.9/Sir%20Puttington.html"
         },
         {
           "version": "v0.2.8",
-          "href": "Games/Sir Puttington/Versions/v0.2.8/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.8/Sir%20Puttington.html"
         },
         {
           "version": "v0.2.7",
-          "href": "Games/Sir Puttington/Versions/v0.2.7/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.7/Sir%20Puttington.html"
         },
         {
           "version": "v0.2.6",
-          "href": "Games/Sir Puttington/Versions/v0.2.6/Sir Puttington.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Sir%20Puttington/Versions/v0.2.6/Sir%20Puttington.html"
         },
         {
           "version": "v0.2.5",
@@ -9403,10 +9411,10 @@
       "model": "Opus 5.5",
       "context": "Planned in one Claude Code session and built in a second, in 12 releases, then grown to three districts in 10 more, with bots that run the rooftops and fight.",
       "images": [
-        "Images/Lantern Riot Title Screenshot 2026-12-20 014800.png",
-        "Images/Lantern Riot In Game 1 Screenshot 2026-12-20 014800.png",
-        "Images/Lantern Riot In Game 2 Screenshot 2026-12-20 014800.png",
-        "Images/Lantern Riot In Game 3 Screenshot 2026-12-20 014800.png"
+        "Images/Lantern Riot Title Screenshot 2026-12-20 014800.webp",
+        "Images/Lantern Riot In Game 1 Screenshot 2026-12-20 014800.webp",
+        "Images/Lantern Riot In Game 2 Screenshot 2026-12-20 014800.webp",
+        "Images/Lantern Riot In Game 3 Screenshot 2026-12-20 014800.webp"
       ],
       "versions": [
         {
@@ -9423,31 +9431,31 @@
         },
         {
           "version": "v0.1.26",
-          "href": "Games/Lantern Riot/Versions/v0.1.26/Lantern Riot.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.26/Lantern%20Riot.html"
         },
         {
           "version": "v0.1.25",
-          "href": "Games/Lantern Riot/Versions/v0.1.25/Lantern Riot.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.25/Lantern%20Riot.html"
         },
         {
           "version": "v0.1.24",
-          "href": "Games/Lantern Riot/Versions/v0.1.24/Lantern Riot.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.24/Lantern%20Riot.html"
         },
         {
           "version": "v0.1.23",
-          "href": "Games/Lantern Riot/Versions/v0.1.23/Lantern Riot.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.23/Lantern%20Riot.html"
         },
         {
           "version": "v0.1.22",
-          "href": "Games/Lantern Riot/Versions/v0.1.22/Lantern Riot.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.22/Lantern%20Riot.html"
         },
         {
           "version": "v0.1.21",
-          "href": "Games/Lantern Riot/Versions/v0.1.21/Lantern Riot.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.21/Lantern%20Riot.html"
         },
         {
           "version": "v0.1.20",
-          "href": "Games/Lantern Riot/Versions/v0.1.20/Lantern Riot.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Lantern%20Riot/Versions/v0.1.20/Lantern%20Riot.html"
         },
         {
           "version": "v0.1.19",
@@ -9540,10 +9548,10 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/This Side Up Title Screenshot 2026-12-21 223700.png",
-        "Images/This Side Up In Game 1 Screenshot 2026-12-21 223710.png",
-        "Images/This Side Up In Game 2 Screenshot 2026-12-21 223720.png",
-        "Images/This Side Up In Game 3 Screenshot 2026-12-21 223730.png"
+        "Images/This Side Up Title Screenshot 2026-12-21 223700.webp",
+        "Images/This Side Up In Game 1 Screenshot 2026-12-21 223710.webp",
+        "Images/This Side Up In Game 2 Screenshot 2026-12-21 223720.webp",
+        "Images/This Side Up In Game 3 Screenshot 2026-12-21 223730.webp"
       ],
       "versions": [
         {
@@ -9560,31 +9568,31 @@
         },
         {
           "version": "v0.1.8",
-          "href": "Games/This Side Up/Versions/v0.1.8/This Side Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/This%20Side%20Up/Versions/v0.1.8/This%20Side%20Up.html"
         },
         {
           "version": "v0.1.7",
-          "href": "Games/This Side Up/Versions/v0.1.7/This Side Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/This%20Side%20Up/Versions/v0.1.7/This%20Side%20Up.html"
         },
         {
           "version": "v0.1.6",
-          "href": "Games/This Side Up/Versions/v0.1.6/This Side Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/This%20Side%20Up/Versions/v0.1.6/This%20Side%20Up.html"
         },
         {
           "version": "v0.1.5",
-          "href": "Games/This Side Up/Versions/v0.1.5/This Side Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/This%20Side%20Up/Versions/v0.1.5/This%20Side%20Up.html"
         },
         {
           "version": "v0.1.4",
-          "href": "Games/This Side Up/Versions/v0.1.4/This Side Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/This%20Side%20Up/Versions/v0.1.4/This%20Side%20Up.html"
         },
         {
           "version": "v0.1.3",
-          "href": "Games/This Side Up/Versions/v0.1.3/This Side Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/This%20Side%20Up/Versions/v0.1.3/This%20Side%20Up.html"
         },
         {
           "version": "v0.1.2",
-          "href": "Games/This Side Up/Versions/v0.1.2/This Side Up.html"
+          "href": "https://builds.joshdelgado.fyi/Games/This%20Side%20Up/Versions/v0.1.2/This%20Side%20Up.html"
         },
         {
           "version": "v0.1.1",
@@ -9605,10 +9613,10 @@
       "model": "Opus 5.5",
       "context": "",
       "images": [
-        "Images/Handle With Panic Title Screenshot 2026-12-25 175000.png",
-        "Images/Handle With Panic In Game 1 Screenshot 2026-12-25 175000.png",
-        "Images/Handle With Panic In Game 2 Screenshot 2026-12-23 121000.png",
-        "Images/Handle With Panic Co-op Screenshot 2026-12-23 121000.png"
+        "Images/Handle With Panic Title Screenshot 2026-12-25 175000.webp",
+        "Images/Handle With Panic In Game 1 Screenshot 2026-12-25 175000.webp",
+        "Images/Handle With Panic In Game 2 Screenshot 2026-12-23 121000.webp",
+        "Images/Handle With Panic Co-op Screenshot 2026-12-23 121000.webp"
       ],
       "versions": [
         {
@@ -9625,31 +9633,31 @@
         },
         {
           "version": "v0.1.57",
-          "href": "Games/Nailed Down/Versions/v0.1.57/Nailed Down.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.57/Nailed%20Down.html"
         },
         {
           "version": "v0.1.56",
-          "href": "Games/Nailed Down/Versions/v0.1.56/Nailed Down.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.56/Nailed%20Down.html"
         },
         {
           "version": "v0.1.55",
-          "href": "Games/Nailed Down/Versions/v0.1.55/Nailed Down.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.55/Nailed%20Down.html"
         },
         {
           "version": "v0.1.54",
-          "href": "Games/Nailed Down/Versions/v0.1.54/Nailed Down.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.54/Nailed%20Down.html"
         },
         {
           "version": "v0.1.53",
-          "href": "Games/Nailed Down/Versions/v0.1.53/Nailed Down.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.53/Nailed%20Down.html"
         },
         {
           "version": "v0.1.52",
-          "href": "Games/Nailed Down/Versions/v0.1.52/Nailed Down.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.52/Nailed%20Down.html"
         },
         {
           "version": "v0.1.51",
-          "href": "Games/Nailed Down/Versions/v0.1.51/Nailed Down.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Nailed%20Down/Versions/v0.1.51/Nailed%20Down.html"
         },
         {
           "version": "v0.1.50",
@@ -9866,15 +9874,15 @@
       "model": "Opus 5.6",
       "context": "",
       "images": [
-        "Images/Heavy Stride Title Screenshot 2026-12-26.png",
-        "Images/Heavy Stride In Game 1 Screenshot 2026-12-27.png",
-        "Images/Heavy Stride In Game 2 Screenshot 2026-12-27.png",
-        "Images/Heavy Stride In Game 3 Screenshot 2026-12-27.png",
-        "Images/Heavy Stride Career Screenshot 2026-12-27.png",
-        "Images/Heavy Stride Salvage Screenshot 2026-12-27.png",
-        "Images/Heavy Stride Night Screenshot 2026-12-27.png",
-        "Images/Heavy Stride Snow Screenshot 2026-12-27.png",
-        "Images/Heavy Stride Phone Screenshot 2026-12-27.png"
+        "Images/Heavy Stride Title Screenshot 2026-12-26.webp",
+        "Images/Heavy Stride In Game 1 Screenshot 2026-12-27.webp",
+        "Images/Heavy Stride In Game 2 Screenshot 2026-12-27.webp",
+        "Images/Heavy Stride In Game 3 Screenshot 2026-12-27.webp",
+        "Images/Heavy Stride Career Screenshot 2026-12-27.webp",
+        "Images/Heavy Stride Salvage Screenshot 2026-12-27.webp",
+        "Images/Heavy Stride Night Screenshot 2026-12-27.webp",
+        "Images/Heavy Stride Snow Screenshot 2026-12-27.webp",
+        "Images/Heavy Stride Phone Screenshot 2026-12-27.webp"
       ],
       "versions": [
         {
@@ -9891,31 +9899,31 @@
         },
         {
           "version": "v0.1.26",
-          "href": "Games/Heavy Stride/Versions/v0.1.26/Heavy Stride.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Heavy%20Stride/Versions/v0.1.26/Heavy%20Stride.html"
         },
         {
           "version": "v0.1.25",
-          "href": "Games/Heavy Stride/Versions/v0.1.25/Heavy Stride.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Heavy%20Stride/Versions/v0.1.25/Heavy%20Stride.html"
         },
         {
           "version": "v0.1.24",
-          "href": "Games/Heavy Stride/Versions/v0.1.24/Heavy Stride.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Heavy%20Stride/Versions/v0.1.24/Heavy%20Stride.html"
         },
         {
           "version": "v0.1.23",
-          "href": "Games/Heavy Stride/Versions/v0.1.23/Heavy Stride.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Heavy%20Stride/Versions/v0.1.23/Heavy%20Stride.html"
         },
         {
           "version": "v0.1.22",
-          "href": "Games/Heavy Stride/Versions/v0.1.22/Heavy Stride.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Heavy%20Stride/Versions/v0.1.22/Heavy%20Stride.html"
         },
         {
           "version": "v0.1.21",
-          "href": "Games/Heavy Stride/Versions/v0.1.21/Heavy Stride.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Heavy%20Stride/Versions/v0.1.21/Heavy%20Stride.html"
         },
         {
           "version": "v0.1.20",
-          "href": "Games/Heavy Stride/Versions/v0.1.20/Heavy Stride.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Heavy%20Stride/Versions/v0.1.20/Heavy%20Stride.html"
         },
         {
           "version": "v0.1.19",
@@ -10008,10 +10016,10 @@
       "model": "Opus 5.6",
       "context": "",
       "images": [
-        "Images/Three Knocks Title Screenshot 2026-12-28.png",
-        "Images/Three Knocks In Game 1 Screenshot 2026-12-28.png",
-        "Images/Three Knocks In Game 2 Screenshot 2026-12-28.png",
-        "Images/Three Knocks In Game 3 Screenshot 2026-12-28.png"
+        "Images/Three Knocks Title Screenshot 2026-12-28.webp",
+        "Images/Three Knocks In Game 1 Screenshot 2026-12-28.webp",
+        "Images/Three Knocks In Game 2 Screenshot 2026-12-28.webp",
+        "Images/Three Knocks In Game 3 Screenshot 2026-12-28.webp"
       ],
       "versions": [
         {
@@ -10032,27 +10040,27 @@
         },
         {
           "version": "v0.1.5",
-          "href": "Games/Three Knocks/Versions/v0.1.5/Three Knocks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Three%20Knocks/Versions/v0.1.5/Three%20Knocks.html"
         },
         {
           "version": "v0.1.4",
-          "href": "Games/Three Knocks/Versions/v0.1.4/Three Knocks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Three%20Knocks/Versions/v0.1.4/Three%20Knocks.html"
         },
         {
           "version": "v0.1.3",
-          "href": "Games/Three Knocks/Versions/v0.1.3/Three Knocks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Three%20Knocks/Versions/v0.1.3/Three%20Knocks.html"
         },
         {
           "version": "v0.1.2",
-          "href": "Games/Three Knocks/Versions/v0.1.2/Three Knocks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Three%20Knocks/Versions/v0.1.2/Three%20Knocks.html"
         },
         {
           "version": "v0.1.1",
-          "href": "Games/Three Knocks/Versions/v0.1.1/Three Knocks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Three%20Knocks/Versions/v0.1.1/Three%20Knocks.html"
         },
         {
           "version": "v0.1.0",
-          "href": "Games/Three Knocks/Versions/v0.1.0/Three Knocks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Three%20Knocks/Versions/v0.1.0/Three%20Knocks.html"
         }
       ]
     }

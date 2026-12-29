@@ -196,6 +196,8 @@ def check(data):
         if p.get("hidden"):
             continue
         gaps = [g for g, bad in (("no screenshots", not p.get("images")),
+                                 ("PNG screenshots: run scripts/shrink_images.py",
+                                  any(i.endswith(".png") for i in p.get("images") or [])),
                                  ("placeholder description", p.get("description", "").endswith(", made in Godot.")),
                                  ("no model", not p.get("model"))) if bad]
         if gaps:

@@ -22,7 +22,7 @@ trap 'rmdir "$LOCK"' EXIT INT TERM
 git pull -q --rebase origin main
 python3 -I scripts/import_vibecoding_builds.py "$@"
 python3 -I scripts/build_version_logs.py
-# Move builds that fell out of each game's newest 10 to R2 (stops before commit if over 900 MB).
+# Move builds that fell out of each game's newest 3 to R2 (warns over 750 MB, stops before commit over 900 MB).
 if [ -f scripts/r2_config.json ]; then
     python3 -I scripts/archive_to_r2.py --apply
 fi
