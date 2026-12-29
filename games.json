@@ -1677,6 +1677,26 @@
       "series": "Dead City"
     },
     {
+      "title": "Horse Paddock",
+      "kind": "app",
+      "phone": true,
+      "folder": "Apps/Horse Paddock",
+      "description": "A realistic 3D horse to stroke, call over, feed carrots and ride from a walk to a gallop. Pick from eight coats, face markings, socks and five kinds of light. The whole horse is sculpted and animated by code, with real footfalls and a mane and tail that swing.",
+      "updated": "2026-12-28",
+      "model": "Claude Opus 5.6",
+      "context": "Wanted a realistic interactive 3D horse in three.js.",
+      "images": [
+        "Images/Horse Paddock Title Screenshot 2026-12-28.webp",
+        "Images/Horse Paddock In Use Screenshot 2026-12-28.webp"
+      ],
+      "versions": [
+        {
+          "version": "v0.1.0",
+          "href": "Apps/Horse Paddock/v0.1.0/index.html"
+        }
+      ]
+    },
+    {
       "title": "Tube Guy Simulator",
       "kind": "app",
       "folder": "Apps/Tube Guy Simulator",

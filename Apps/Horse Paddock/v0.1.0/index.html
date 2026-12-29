@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Horse Paddock</title>
+<meta name="description" content="A realistic 3D horse you can call, stroke, feed and ride out at any gait.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="3D view of a horse in a grassy paddock"></canvas>
+
+<div id="ui">
+  <header id="top"><h1>Horse Paddock</h1><p id="state" role="status"></p></header>
+
+  <aside id="panel" aria-label="Look" hidden>
+    <header><h2>Look</h2><button id="panel-close" class="icon" aria-label="Close">×</button></header>
+    <div class="scroll">
+      <h3>Coat</h3><div id="coats" class="coats"></div>
+      <h3>Face</h3><div id="faces" class="chips"></div>
+      <h3>White socks</h3><div id="socks" class="chips"></div>
+      <h3>Light</h3><div id="times" class="chips"></div>
+    </div>
+  </aside>
+
+  <p id="hint"></p>
+  <nav id="bar" aria-label="Horse">
+    <div id="gaits" class="seg" role="group" aria-label="Gait"></div>
+    <div class="acts">
+      <button id="b-carrot">Carrot</button>
+      <button id="b-graze">Graze</button>
+      <button id="b-rear">Rear</button>
+      <button id="b-whinny">Whinny</button>
+      <span class="gap"></span>
+      <button id="b-camera">View</button>
+      <button id="b-slow">Slow-mo</button>
+      <button id="b-panel">Look</button>
+      <button id="b-settings">Settings</button>
+    </div>
+  </nav>
+</div>
+<button id="b-show" hidden>Show controls</button>
+<div id="toast" role="status"></div>
+
+<dialog id="settings" aria-labelledby="set-h">
+  <header><h2 id="set-h">Settings</h2><button class="icon" id="settings-close" aria-label="Close">×</button></header>
+  <div class="scroll">
+    <h3>Sound</h3><div id="s-sound"></div>
+    <h3>Display</h3><div id="s-display"></div>
+    <h3>Controls</h3><div id="s-keys"></div>
+    <h3>Version log</h3><div id="log"></div>
+    <button id="reset-all" class="danger">Reset all settings</button>
+  </div>
+</dialog>
+<div id="load"><p>Bringing the horse in</p></div>
+<script type="module" src="main.js"></script>
+<noscript><p style="position:fixed;inset:40% 0 auto;text-align:center">This page needs JavaScript.</p></noscript>
+</body>
+</html>

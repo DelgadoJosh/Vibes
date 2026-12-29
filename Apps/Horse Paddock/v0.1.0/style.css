@@ -1,0 +1,38 @@
+:root { --ink: #f4f1e8; --dim: #c3c4b6; --bg: rgba(29, 33, 24, .8); --solid: #22271c; --line: rgba(255, 255, 255, .14); --on: #e8d9ae; --s: 1; color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #cbd6d6; color: var(--ink); font: 15px/1.35 "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+#view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; outline: none; }
+#view.pet { cursor: pointer; } #view.held { cursor: grabbing; } #view.carrot { cursor: crosshair; }
+#ui, #settings, #b-show { zoom: var(--s); }
+button { font: inherit; font-weight: 600; color: var(--ink); background: rgba(255, 255, 255, .1); border: 1px solid transparent; border-radius: 9px; padding: 8px 13px; min-height: 40px; cursor: pointer; white-space: nowrap; }
+button:hover { background: rgba(255, 255, 255, .2); }
+button[aria-pressed=true] { background: var(--on); color: #22271c; }
+button:focus-visible, input:focus-visible { outline: 3px solid #8fd0ff; outline-offset: 2px; }
+button.danger { background: none; border-color: #e58a7b; color: #ffb3a6; margin: 18px 0 4px; }
+button.icon { padding: 0; width: 40px; font-size: 24px; line-height: 1; background: none; }
+#panel, #bar, #b-show, dialog { background: var(--bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+#top { position: fixed; left: 18px; top: 14px; pointer-events: none; text-shadow: 0 1px 10px rgba(20, 28, 20, .65), 0 0 2px rgba(20, 28, 20, .6); }
+h1 { font-size: 19px; margin: 0; } #state { margin: 1px 0 0; font-size: 15px; font-variant-numeric: tabular-nums; }
+#bar { position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; gap: 8px; padding: 8px; border-radius: 15px; max-width: calc(100% - 20px); }
+.seg { display: flex; border-radius: 9px; background: rgba(0, 0, 0, .25); } .seg button { background: none; padding: 8px 11px; } .seg button:hover { background: rgba(255, 255, 255, .13); } .seg button[aria-pressed=true] { background: var(--on); }
+.acts { display: flex; gap: 6px; } .gap { width: 6px; flex: none; }
+#hint { position: fixed; left: 50%; bottom: 84px; transform: translateX(-50%); margin: 0; padding: 7px 13px; border-radius: 9px; background: rgba(29, 33, 24, .74); font-size: 14px; pointer-events: none; transition: opacity .6s; width: max-content; max-width: calc(100% - 28px); text-align: center; }
+#panel { position: fixed; right: 14px; top: 14px; width: 292px; max-height: calc(100% - 106px); border-radius: 13px; display: flex; flex-direction: column; }
+#panel[hidden], #bar[hidden] { display: none; }
+#panel header, dialog header { display: flex; justify-content: space-between; align-items: center; padding: 8px 8px 8px 16px; border-bottom: 1px solid var(--line); }
+h2 { font-size: 17px; margin: 0; } h3 { font-size: 15px; margin: 18px 0 8px; } .scroll > h3:first-child { margin-top: 10px; }
+.scroll { overflow-y: auto; padding: 4px 16px 16px; scrollbar-width: thin; overscroll-behavior: contain; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; } .chips button { padding: 5px 11px; min-height: 36px; font-size: 14px; font-weight: 500; }
+.coats { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; } .coats button { display: flex; align-items: center; gap: 9px; padding: 5px 9px; font-size: 14px; font-weight: 500; text-align: left; } .coats i { width: 24px; height: 24px; border-radius: 50%; background: var(--c); border: 1px solid rgba(255, 255, 255, .35); flex: none; }
+.slider { display: grid; grid-template-columns: 1fr auto; margin: 9px 0; font-size: 14px; } .slider output { color: var(--dim); font-variant-numeric: tabular-nums; } .slider input { grid-column: 1 / -1; width: 100%; height: 26px; margin: 0; accent-color: var(--on); cursor: pointer; }
+.line { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 46px; font-size: 14px; } .line { flex-wrap: wrap; } .line > span { flex: 1 1 0; min-width: min-content; } .line .chips { flex-wrap: nowrap; } .line .chips button { padding: 5px 10px; } .line small { display: block; color: var(--dim); font-size: 13px; }
+dialog { background: rgba(29, 33, 24, .94); color: var(--ink); border: 1px solid var(--line); border-radius: 14px; padding: 0; width: min(460px, calc(100% - 24px)); max-height: min(720px, 86%); } dialog[open] { display: flex; flex-direction: column; } dialog::backdrop { background: rgba(0, 0, 0, .4); }
+.key { font: 600 13px ui-monospace, Menlo, monospace; min-width: 92px; }
+#log ul { margin: 4px 0 12px; padding-left: 18px; font-size: 14px; color: var(--dim); }
+#toast { position: fixed; left: 50%; top: 18px; transform: translate(-50%, -90px); background: var(--solid); border-radius: 9px; padding: 9px 15px; transition: transform .25s; pointer-events: none; } #toast.on { transform: translate(-50%, 0); }
+#b-show { position: fixed; right: 14px; bottom: 14px; }
+#load { position: fixed; inset: 0; display: grid; place-items: center; background: #cbd6d6; color: #2d3426; font-size: 17px; text-align: center; padding: 24px; transition: opacity .7s; } #load.done { opacity: 0; pointer-events: none; }
+@media (max-width: 1080px) { #bar { flex-direction: column; align-items: center; } #hint { bottom: 132px; } #panel { max-height: calc(100% - 156px); } .acts, .seg { max-width: 100%; overflow-x: auto; scrollbar-width: none; } .acts button, .seg button { flex: none; } }
+@media (max-width: 640px) { #bar { left: 8px; right: 8px; transform: none; max-width: none; align-items: stretch; } .seg button { flex: 1 0 auto; padding: 8px 7px; } .gap { display: none; } .acts { display: grid; grid-template-columns: repeat(4, 1fr); } .acts button { padding: 8px 4px; } #hint { bottom: 178px; } #panel { left: 8px; right: 8px; top: auto; bottom: 174px; width: auto; max-height: 44%; } #top { left: 14px; top: 10px; } }
+@media (max-height: 480px) { #hint { display: none; } #bar { flex-direction: row; overflow-x: auto; scrollbar-width: none; justify-content: flex-start; gap: 5px; padding: 6px; } .acts, .seg { overflow: visible; max-width: none; } .acts { gap: 4px; } .gap { display: none; } .acts button, .seg button { padding: 8px 7px; font-size: 13px; } #panel { max-height: calc(100% - 96px); } }
+@media (prefers-reduced-motion: reduce) { #toast, #hint, #load { transition: none; } }
