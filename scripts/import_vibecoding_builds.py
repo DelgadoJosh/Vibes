@@ -86,6 +86,7 @@ SOURCES = {
     "Heavy Stride": {},
     "Three Knocks": {},
     "Thin Air": {},
+    "Hold Till Dawn": {},
     "Delivery Driver": {"skip": True},
     "Grand Hearth": {"skip": True},  # Vintage Story mod shipped as a zip, not a web build  # single flat build, already on the site as Dangerous Delivery Driver
 }
