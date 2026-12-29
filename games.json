@@ -9513,7 +9513,8 @@
       "genre": "Cozy and quick",
       "phone": true,
       "multiplayer": true,
-      "mobile": true
+      "mobile": true,
+      "starter": 8
     },
     {
       "title": "Lantern Riot",

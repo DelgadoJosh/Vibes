@@ -281,17 +281,13 @@
             gap: 14px;
             margin-top: 14px;
         }
-        /* Sized for seven starters: the big first tile makes the rows come out even at every width. */
-        .tiles.starters .tile:first-child { grid-column: span 2; }
         @media (min-width: 768px) {
             .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-            .tiles.starters .tile:first-child { grid-column: span 3; }
+            /* Two or four across, so eight starters fill their rows at every width. */
+            .tiles.starters { grid-template-columns: repeat(4, minmax(0, 1fr)); }
         }
         @media (min-width: 992px) {
             .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-            .tiles.starters { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-            .tiles.starters .tile:first-child { grid-column: span 2; grid-row: span 2; }
-            .tiles.starters .tile:first-child img { flex: 1; min-height: 0; }
             .tiles.newest { grid-template-columns: repeat(6, minmax(0, 1fr)); }
         }
         .tile {
@@ -372,13 +368,13 @@
         }
     </style>
 </head>
-<body>
+<body class="by-type">
     <div class="container">
         <h1>Vibes</h1>
         <div class="text-center mb-3">
             <div class="btn-group btn-group-sm sort-toggle" role="group" aria-label="Page layout">
-                <button type="button" class="btn btn-outline-secondary" data-layout="classic">Classic layout</button>
                 <button type="button" class="btn btn-outline-secondary" data-layout="types">By type</button>
+                <button type="button" class="btn btn-outline-secondary" data-layout="classic">Classic layout</button>
             </div>
         </div>
         <div class="classic-only text-center">
@@ -574,7 +570,7 @@
         const nameOf = p => p.shortName || p.title;
         const byUpdated = (a, b) => (b.p.updated || "").localeCompare(a.p.updated || "") || b.i - a.i;
         const flags = new Set();
-        let layout = "classic";
+        let layout = "types";
 
         function tile({p, i}, {text = true} = {}) {
             // Title menus look alike this small, so show the first gameplay shot (images are title first).
@@ -655,7 +651,7 @@
 
         // The layout is remembered per browser; ?layout=types or ?layout=classic in the link wins for that visit.
         function setLayout(name) {
-            layout = name === "types" ? "types" : "classic";
+            layout = name === "classic" ? "classic" : "types";
             const types = layout === "types";
             document.body.classList.toggle("by-type", types);
             document.querySelectorAll("[data-layout]").forEach(b => {
