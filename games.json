@@ -10272,6 +10272,10 @@
       ],
       "versions": [
         {
+          "version": "v0.1.7",
+          "href": "Games/Thin Air/Versions/v0.1.7/Thin Air.html"
+        },
+        {
           "version": "v0.1.6",
           "href": "Games/Thin Air/Versions/v0.1.6/Thin Air.html"
         },
@@ -10281,7 +10285,7 @@
         },
         {
           "version": "v0.1.4",
-          "href": "Games/Thin Air/Versions/v0.1.4/Thin Air.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Thin%20Air/Versions/v0.1.4/Thin%20Air.html"
         },
         {
           "version": "v0.1.3",
