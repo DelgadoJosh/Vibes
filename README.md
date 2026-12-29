@@ -20,6 +20,16 @@ The home page has two layouts, picked with a switch at the top: **Classic** and 
 
 The home page's model filter builds one toggle per distinct `model` string at load time (a leading "Claude " is ignored, so "Claude Opus 5.5" and "Opus 5.5" share a toggle; an empty model shows as "Unknown"). Each viewer's turned-off models are saved in localStorage under `vibes-models-off`, so new models show by default.
 
+## Links to the latest version
+
+`https://delgadojosh.github.io/Vibes/<name>` always opens the newest version of a game or app, e.g. [`/Vibes/bloomworks`](https://delgadojosh.github.io/Vibes/bloomworks) or [`/Vibes/ashfall`](https://delgadojosh.github.io/Vibes/ashfall). Each card has a "Copy link to latest version" button.
+
+- `<name>` is the `title`, `shortName` or last part of `folder`, ignoring case, spaces and punctuation. A `?query` or `#hash` is passed on to the game.
+- Nothing to update per game or release: GitHub Pages serves `404.html` for unknown addresses, and it opens `versions[0]` from `games.json`, so keep versions newest first. Renaming a `title` breaks links that used the old one, unless it still matches `shortName` or `folder`.
+- The server answers these with status 404 before the page forwards, so browsers work but chat apps may show no preview card, and `curl` sees a 404.
+- `python3 -m http.server` doesn't serve `404.html`, so these links don't work in a local preview.
+- A real folder wins over this: `psst/index.html` is Psst's own forwarder, which also reads `games.json`.
+
 ## Screenshots
 
 Claude can take them in the desktop app's browser pane. Every game should have a title shot plus one to three gameplay shots, named `<Game> Title Screenshot YYYY-MM-DD HHMMSS.webp` and `<Game> In Game [N] Screenshot YYYY-MM-DD HHMMSS.webp` (`N` only when there's more than one).

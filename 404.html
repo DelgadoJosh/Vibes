@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibes</title>
+    <style>
+        body { margin: 20vh auto 0; padding: 0 1.5rem; max-width: 32rem; background: #121212; color: #e0e0e0; font-family: Roboto, system-ui, sans-serif; text-align: center; }
+        a { color: #bb86fc; }
+    </style>
+</head>
+<body>
+    <p id="message">Opening the latest version&hellip;</p>
+    <p><a id="home" href="/Vibes/">See all games and apps</a></p>
+    <script>
+        // Always-latest links. GitHub Pages serves this page for any address that isn't a file, so
+        // /Vibes/<name> is looked up in games.json and sent to that project's newest version.
+        // <name> is the title, shortName or folder name; case, spaces and punctuation don't matter.
+        // ?query and #hash are passed on to the game.
+        const base = location.pathname.startsWith("/Vibes/") ? "/Vibes/" : "/";
+        document.getElementById("home").href = base;
+        const say = text => { document.getElementById("message").textContent = text; };
+        const key = s => (s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+
+        let path = location.pathname.slice(base.length).replace(/\/+$/, "");
+        try { path = decodeURIComponent(path); } catch {}
+        const name = path.includes("/") ? "" : key(path);
+
+        if (!name) {
+            say("There's no page at this address.");
+        } else {
+            // no-cache: check for a newer games.json every time, so a new release shows up at once.
+            fetch(base + "games.json", {cache: "no-cache"})
+                .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+                .then(({projects}) => {
+                    const names = [p => p.title, p => p.shortName, p => p.folder.split("/").pop()];
+                    const project = names.map(f => projects.find(p => key(f(p)) === name)).find(Boolean);
+                    if (!project) return say(`There's no game or app called "${path}".`);
+                    const url = new URL(project.versions[0].href, location.origin + base);
+                    url.search = location.search;
+                    url.hash = location.hash;
+                    location.replace(url);
+                })
+                .catch(() => say("Couldn't load the list of games. Try reloading."));
+        }
+    </script>
+</body>
+</html>

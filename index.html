@@ -140,6 +140,12 @@
         .link-accent:hover {
             color: #03dac6;
         }
+        .copy-link {
+            background: none;
+            border: none;
+            padding: 0;
+            font-size: 0.875rem;
+        }
         .context-toggle {
             background: none;
             border: none;
@@ -428,6 +434,21 @@
         const slug = t => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
         const fmtDate = iso => new Date(iso + "T00:00:00").toLocaleDateString("en-US", {month: "short", day: "numeric", year: "numeric"});
 
+        // Always opens the newest version: 404.html looks the name up in games.json.
+        const latestLink = p => new URL(slug((p.shortName || p.title).replace(/['\u2019]/g, "")), new URL(".", location.href)).href;
+
+        document.addEventListener("click", async e => {
+            const btn = e.target.closest("[data-copy-link]");
+            if (!btn) return;
+            try {
+                await navigator.clipboard.writeText(btn.dataset.copyLink);
+                btn.textContent = "Link copied";
+                setTimeout(() => { btn.textContent = "Copy link to latest version"; }, 2000);
+            } catch {
+                prompt("Link to the latest version:", btn.dataset.copyLink);
+            }
+        });
+
         function playControl(p) {
             const verb = p.kind === "app" ? "Open App" : "Play Now";
             if (p.versions.length === 1) {
@@ -493,6 +514,7 @@
                         <div class="mt-auto pt-3">
                             ${playControl(p)}
                             <a href="${esc(p.historyPage || "versions.html#" + slug(p.title))}" class="d-block text-center mt-3 link-accent">Version history</a>
+                            <button type="button" class="copy-link link-accent d-block mx-auto mt-2" data-copy-link="${esc(latestLink(p))}" title="${esc(latestLink(p))}" aria-live="polite">Copy link to latest version</button>
                         </div>
                     </div>
                 </div>
