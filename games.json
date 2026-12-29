@@ -10355,7 +10355,7 @@
       "genre": "Strategy and factories",
       "folder": "Games/Hold Till Dawn",
       "description": "A real-time strategy game in an infected valley. Hordes come from every nest at night, and the sun burns them at dawn, so by day you build, rescue survivors and lead squads out to burn nests, and get home before dark.",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "model": "Opus 5.6",
       "context": "",
       "images": [
@@ -10366,16 +10366,32 @@
       ],
       "versions": [
         {
+          "version": "v0.1.10",
+          "href": "Games/Hold Till Dawn/Versions/v0.1.10/Hold Till Dawn.html"
+        },
+        {
+          "version": "v0.1.9",
+          "href": "Games/Hold Till Dawn/Versions/v0.1.9/Hold Till Dawn.html"
+        },
+        {
+          "version": "v0.1.8",
+          "href": "Games/Hold Till Dawn/Versions/v0.1.8/Hold Till Dawn.html"
+        },
+        {
+          "version": "v0.1.7",
+          "href": "https://builds.joshdelgado.fyi/Games/Hold%20Till%20Dawn/Versions/v0.1.7/Hold%20Till%20Dawn.html"
+        },
+        {
           "version": "v0.1.6",
-          "href": "Games/Hold Till Dawn/Versions/v0.1.6/Hold Till Dawn.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hold%20Till%20Dawn/Versions/v0.1.6/Hold%20Till%20Dawn.html"
         },
         {
           "version": "v0.1.5",
-          "href": "Games/Hold Till Dawn/Versions/v0.1.5/Hold Till Dawn.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hold%20Till%20Dawn/Versions/v0.1.5/Hold%20Till%20Dawn.html"
         },
         {
           "version": "v0.1.4",
-          "href": "Games/Hold Till Dawn/Versions/v0.1.4/Hold Till Dawn.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hold%20Till%20Dawn/Versions/v0.1.4/Hold%20Till%20Dawn.html"
         },
         {
           "version": "v0.1.3",
