@@ -10194,11 +10194,17 @@
       "title": "Thin Air",
       "kind": "game",
       "folder": "Games/Thin Air",
-      "description": "Thin Air, made in Godot.",
+      "description": "A first-person survival game aboard a small, failing spaceship. You've got four heavy cables and not enough power to go around, so staying warm and breathing means choosing what to unplug and walking over to do it. Each room holds its own air, and nothing on the screen tells you how much is left. An early build: one stretch of about ten minutes, with mouse and keyboard.",
       "updated": "2026-12-28",
-      "model": "",
+      "model": "Opus 5.6",
+      "genre": "Survival and looting",
       "context": "",
-      "images": [],
+      "images": [
+        "Images/Thin Air Title Screenshot 2026-12-28.webp",
+        "Images/Thin Air In Game 1 Screenshot 2026-12-28.webp",
+        "Images/Thin Air In Game 2 Screenshot 2026-12-28.webp",
+        "Images/Thin Air In Game 3 Screenshot 2026-12-28.webp"
+      ],
       "versions": [
         {
           "version": "v0.1.3",
