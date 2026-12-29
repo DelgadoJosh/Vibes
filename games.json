@@ -1682,7 +1682,7 @@
       "phone": true,
       "folder": "Apps/Slipgrid",
       "description": "A brass space-time globe for special relativity. Turn the crank to change your speed and every event slides along its own curve, while light stays put. Add travelers with clocks, light flashes and rulers, ride along with any of them, or take eight short lessons, from whose “now” is it to the twins.",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "model": "Claude Opus 5.6",
       "context": "Wanted a “space-time globe” like the one in the minutephysics special relativity playlist.",
       "images": [
@@ -1690,6 +1690,10 @@
         "Images/Slipgrid In Use Screenshot 2026-12-28.webp"
       ],
       "versions": [
+        {
+          "version": "v0.1.1",
+          "href": "Apps/Slipgrid/v0.1.1/index.html"
+        },
         {
           "version": "v0.1.0",
           "href": "Apps/Slipgrid/v0.1.0/index.html"
