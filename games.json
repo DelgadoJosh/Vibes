@@ -10200,6 +10200,10 @@
       ],
       "versions": [
         {
+          "version": "v0.5.4",
+          "href": "Games/Three Knocks/Versions/v0.5.4/Three Knocks.html"
+        },
+        {
           "version": "v0.5.3",
           "href": "Games/Three Knocks/Versions/v0.5.3/Three Knocks.html"
         },
@@ -10209,7 +10213,7 @@
         },
         {
           "version": "v0.5.1",
-          "href": "Games/Three Knocks/Versions/v0.5.1/Three Knocks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Three%20Knocks/Versions/v0.5.1/Three%20Knocks.html"
         },
         {
           "version": "v0.5.0",
