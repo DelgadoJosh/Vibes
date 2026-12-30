@@ -10514,16 +10514,24 @@
       ],
       "versions": [
         {
+          "version": "v0.1.15",
+          "href": "Games/Hold Till Dawn/Versions/v0.1.15/Hold Till Dawn.html"
+        },
+        {
+          "version": "v0.1.14",
+          "href": "Games/Hold Till Dawn/Versions/v0.1.14/Hold Till Dawn.html"
+        },
+        {
           "version": "v0.1.13",
           "href": "Games/Hold Till Dawn/Versions/v0.1.13/Hold Till Dawn.html"
         },
         {
           "version": "v0.1.12",
-          "href": "Games/Hold Till Dawn/Versions/v0.1.12/Hold Till Dawn.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hold%20Till%20Dawn/Versions/v0.1.12/Hold%20Till%20Dawn.html"
         },
         {
           "version": "v0.1.11",
-          "href": "Games/Hold Till Dawn/Versions/v0.1.11/Hold Till Dawn.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hold%20Till%20Dawn/Versions/v0.1.11/Hold%20Till%20Dawn.html"
         },
         {
           "version": "v0.1.10",
