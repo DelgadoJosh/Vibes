@@ -10209,7 +10209,7 @@
       "kind": "game",
       "folder": "Games/Three Knocks",
       "description": "A first-person horror game inside a walk-around mining drill. You're alone in a cramped cab deep underground with a debt to dig off, a radar, a night desk on the terminal, and nothing on the screen to tell you how any of it works. Your radar ping is a knock on the rock, and something down there knocks back. Four shifts and four endings, with mouse and keys.",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "model": "Opus 5.6",
       "context": "",
       "images": [
@@ -10220,6 +10220,10 @@
       ],
       "versions": [
         {
+          "version": "v0.7.13",
+          "href": "Games/Three Knocks/Versions/v0.7.13/Three Knocks.html"
+        },
+        {
           "version": "v0.7.12",
           "href": "Games/Three Knocks/Versions/v0.7.12/Three Knocks.html"
         },
@@ -10229,7 +10233,7 @@
         },
         {
           "version": "v0.7.10",
-          "href": "Games/Three Knocks/Versions/v0.7.10/Three Knocks.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Three%20Knocks/Versions/v0.7.10/Three%20Knocks.html"
         },
         {
           "version": "v0.7.9",
