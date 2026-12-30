@@ -10505,6 +10505,10 @@
       ],
       "versions": [
         {
+          "version": "v0.1.13",
+          "href": "Games/Hold Till Dawn/Versions/v0.1.13/Hold Till Dawn.html"
+        },
+        {
           "version": "v0.1.12",
           "href": "Games/Hold Till Dawn/Versions/v0.1.12/Hold Till Dawn.html"
         },
@@ -10514,7 +10518,7 @@
         },
         {
           "version": "v0.1.10",
-          "href": "Games/Hold Till Dawn/Versions/v0.1.10/Hold Till Dawn.html"
+          "href": "https://builds.joshdelgado.fyi/Games/Hold%20Till%20Dawn/Versions/v0.1.10/Hold%20Till%20Dawn.html"
         },
         {
           "version": "v0.1.9",
