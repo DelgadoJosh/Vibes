@@ -611,9 +611,9 @@
             </div>`;
         }
 
-        // Newest first, but games of one series stay together, at the place of the series' newest game.
+        // Ranked games first (Josh's picks, "rank" in games.json), then newest first. Games of one series stay together, at the place of the series' first game.
         function seriesTogether(list) {
-            const sorted = [...list].sort(byUpdated);
+            const sorted = [...list].sort((a, b) => (a.p.rank || Infinity) - (b.p.rank || Infinity) || byUpdated(a, b));
             const key = x => x.p.series || "#" + x.i;
             return [...new Set(sorted.map(key))].flatMap(k => sorted.filter(x => key(x) === k));
         }

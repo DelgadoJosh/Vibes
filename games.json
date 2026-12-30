@@ -36,6 +36,7 @@
           "href": "https://builds.joshdelgado.fyi/Games/Puyo%27s%20Revenge/Versions/v1.0.0/Godot%20Inventory%20Manager%20v1.0.0.html"
         }
       ],
+      "rank": 5,
       "genre": "Puzzle"
     },
     {
@@ -3312,6 +3313,7 @@
           "href": "https://builds.joshdelgado.fyi/Games/Bloomworks/Versions/v0.1.0/Cooking%20Factory.html"
         }
       ],
+      "rank": 1,
       "genre": "Strategy and factories",
       "phone": true,
       "multiplayer": true,
@@ -6492,6 +6494,7 @@
           "href": "https://builds.joshdelgado.fyi/Games/Siege%20Lines/Versions/v0.1.0/Siege%20Lines.html"
         }
       ],
+      "rank": 3,
       "genre": "Strategy and factories",
       "phone": true,
       "multiplayer": true
@@ -6770,6 +6773,7 @@
           "href": "https://builds.joshdelgado.fyi/Games/Purrfect%20Snip/Versions/v0.1.0/Purrfect%20Snip.html"
         }
       ],
+      "rank": 3,
       "genre": "Puzzle",
       "phone": true,
       "mobile": true
@@ -7808,6 +7812,7 @@
           "href": "https://builds.joshdelgado.fyi/Games/Pillow%20Fort%20Panic/Versions/v0.1.0/Pillow%20Fort%20Panic.html"
         }
       ],
+      "rank": 2,
       "genre": "Strategy and factories",
       "phone": true,
       "starter": 9
@@ -7958,6 +7963,7 @@
           "href": "https://builds.joshdelgado.fyi/Games/Gravy%20Boat/Versions/v0.1.0/Gravy%20Boat.html"
         }
       ],
+      "rank": 2,
       "genre": "Puzzle",
       "phone": true,
       "mobile": true
@@ -8166,6 +8172,7 @@
           "href": "https://builds.joshdelgado.fyi/Games/Bunny%20Patch/Versions/v0.1.0/Bunny%20Patch.html"
         }
       ],
+      "rank": 4,
       "genre": "Puzzle",
       "phone": true,
       "mobile": true
@@ -8581,6 +8588,7 @@
           "href": "https://builds.joshdelgado.fyi/Games/Hex%20Rails/Versions/v0.1.0/Hex%20Rails.html"
         }
       ],
+      "rank": 1,
       "genre": "Puzzle",
       "phone": true
     },
@@ -10489,6 +10497,7 @@
     {
       "title": "Hold Till Dawn",
       "kind": "game",
+      "rank": 4,
       "genre": "Strategy and factories",
       "folder": "Games/Hold Till Dawn",
       "description": "A real-time strategy game on two maps: an infected valley, and a city where zombies wait out the day in the shade of the towers. Hordes come from every nest at night, and the sun burns them at dawn, so by day you build, rescue survivors and lead squads out to burn nests, and get home before dark.",
