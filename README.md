@@ -14,7 +14,7 @@ All card content lives in [`games.json`](games.json); `index.html` renders it. E
 - `updated`, `historyPage` (optional), `versions` (newest first; optional `label` per version)
 - `genre` (games) – the group in the "By type" layout. The list is `GROUPS` in `index.html`; `Apps` puts it with the apps, and a game without one shows under "Not sorted yet"
 - `starter` (optional number) – puts it in "Start here", in that order. The rows are sized for nine (`.tiles.starters` in `index.html`). `mobile: true` also lists it under "Mobile friendly" (Josh's picks). `phone: true` (has touch controls) and `multiplayer: true` (online or same-device) feed the filters. `series` keeps related games side by side. `shortName` is the name shown on the By type tiles (Deadblock 3D 2 shows as Ashfall); links and scripts still use `title`
-- `rank` (optional number) – puts it first in its own group, in that order; the rest of the group follows newest first
+- `rank` (optional number) – puts it first in its own group, in that order; the rest of the group follows newest first. A ranked game leaves its `series` (Ashfall is first, the other Deadblocks stay further down)
 - `hidden: true` (optional) – leaves the card off the home page and the version logs, but its files are still deployed
 
 The home page has two layouts, picked with a switch at the top: **Classic** and **By type** (the default: Start here, New and updated, Mobile friendly, then groups of small cards that open the full card). The choice is saved in localStorage under `vibes-layout`; `?layout=types` or `?layout=classic` opens one directly.

@@ -1513,6 +1513,7 @@
           "href": "https://builds.joshdelgado.fyi/Games/Deadblock%203D%202%20-%20Ashfall/Versions/v0.1.0/Deadblock%203D%202%20%E2%80%94%20Ashfall.html"
         }
       ],
+      "rank": 1,
       "genre": "Survival and looting",
       "phone": true,
       "multiplayer": true,
@@ -4822,6 +4823,7 @@
           "href": "https://builds.joshdelgado.fyi/Games/Infection%20Cleaner/Versions/v0.1.0/Infection%20Cleaner.html"
         }
       ],
+      "rank": 3,
       "genre": "Survival and looting",
       "phone": true
     },
@@ -9198,6 +9200,7 @@
           "href": "https://builds.joshdelgado.fyi/Games/Rummage/Versions/v0.1.0/Rummage.html"
         }
       ],
+      "rank": 4,
       "genre": "Survival and looting",
       "phone": true
     },
@@ -10459,6 +10462,7 @@
       "description": "A first-person survival game aboard a small, failing spaceship. You've got four heavy cables and not enough power to go around, so staying warm and breathing means choosing what to unplug and walking over to do it. Each room holds its own air, and nothing on the screen tells you how much is left. An early build: one stretch of about ten minutes, with mouse and keyboard.",
       "updated": "2026-12-28",
       "model": "Opus 5.6",
+      "rank": 2,
       "genre": "Survival and looting",
       "context": "",
       "images": [
